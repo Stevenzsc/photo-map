@@ -24,6 +24,13 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - Canon EOS R7 (camera): [Canon EOS R7.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R7.jpg), Henry Söderlund, CC BY 2.0; background removed.
 - Canon EOS R8 (camera): [Canon EOS R8 27 may 2023a.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R8_27_may_2023a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
 - Canon PowerShot G7 X Mark II (camera): [Canon PowerShot G7 X Mark II.jpg](https://commons.wikimedia.org/wiki/File:Canon_PowerShot_G7_X_Mark_II.jpg), Urban Versis 32, CC BY-SA 4.0; background removed.
+- DJI Air 2S (camera): [DJI Air 2S.jpg](https://commons.wikimedia.org/wiki/File:DJI_Air_2S.jpg), Bidgee, CC BY-SA 3.0 au; background removed.
+- DJI Mavic 2 Pro (camera): [DJI L1P Mavic 2 Pro (2-2-2024).jpg](https://commons.wikimedia.org/wiki/File:DJI_L1P_Mavic_2_Pro_(2-2-2024).jpg), ZLEA, CC BY-SA 4.0; background removed.
+- DJI Mavic 3 (camera): [DJI - Drohne Mavic 3.JPG](https://commons.wikimedia.org/wiki/File:DJI_-_Drohne_Mavic_3.JPG), C.Stadler/Bwag, CC BY-SA 4.0; background removed.
+- DJI Mavic Air 2 (camera): [DJI - Drohne Mavic Air 2.JPG](https://commons.wikimedia.org/wiki/File:DJI_-_Drohne_Mavic_Air_2.JPG), C.Stadler/Bwag, CC BY-SA 4.0; background removed.
+- DJI Mini 2 (camera): [DJI Mini 2.jpg](https://commons.wikimedia.org/wiki/File:DJI_Mini_2.jpg), Florian Fuchs, CC BY-SA 4.0; background removed.
+- DJI Mini 3 Pro (camera): [DJI Mini 3 Pro A.jpg](https://commons.wikimedia.org/wiki/File:DJI_Mini_3_Pro_A.jpg), YikyuenG, CC BY-SA 4.0; background removed.
+- DJI Mini 4 Pro (camera): [2024 Dron DJI Mini 4 Pro (01).jpg](https://commons.wikimedia.org/wiki/File:2024_Dron_DJI_Mini_4_Pro_(01).jpg), Jacek Halicki, CC BY-SA 4.0; background removed.
 - Fujifilm GFX100 (camera): [Fujifilm GFX100 26 oct 2019c.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_GFX100_26_oct_2019c.jpg), 昼落ち, CC BY-SA 4.0; background removed.
 - Fujifilm GFX100 II (camera): [Fujifilm GFX100 II 2 dec 2023e.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_GFX100_II_2_dec_2023e.jpg), 昼落ち, CC BY 4.0; background removed.
 - Fujifilm GFX100S II (camera): [Fujifilm GFX100S II 25 may 2024a.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_GFX100S_II_25_may_2024a.jpg), 昼落ち, CC0; background removed.
@@ -45,6 +52,11 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - Fujifilm X-T3 (camera): [Fujifilm X-T3 7 sep 2018g.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-T3_7_sep_2018g.jpg), 昼落ち, CC BY-SA 4.0; background removed.
 - Fujifilm X-T30 II (camera): [Fujifilm X-T30 II.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-T30_II.jpg), Henry Söderlund, CC BY 2.0; background removed.
 - Fujifilm X-T5 (camera): [Fujifilm-X-T5.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm-X-T5.jpg), Aps1729, CC0; background removed.
+- GoPro HERO10 Black (camera): [GoPro Hero 10 Black with battery door open.jpg](https://commons.wikimedia.org/wiki/File:GoPro_Hero_10_Black_with_battery_door_open.jpg), 4300streetcar, CC BY 4.0; background removed.
+- GoPro HERO11 Black (camera): [GoPro Hero 8 Black and Hero 11 Black.JPG](https://commons.wikimedia.org/wiki/File:GoPro_Hero_8_Black_and_Hero_11_Black.JPG), Benlisquare, CC BY-SA 4.0; background removed.
+- GoPro HERO5 Black (camera): [GoPro Hero5 Black.jpg](https://commons.wikimedia.org/wiki/File:GoPro_Hero5_Black.jpg), Фред-Продавец звёзд, CC BY-SA 4.0; background removed.
+- GoPro HERO6 Black (camera): [IMG-1991 GoPro Hero6 Black.jpg](https://commons.wikimedia.org/wiki/File:IMG-1991_GoPro_Hero6_Black.jpg), fixedandfrailing, CC BY-SA 2.0; background removed.
+- GoPro HERO8 Black (camera): [GoPro Hero 8 Black and Hero 11 Black.JPG](https://commons.wikimedia.org/wiki/File:GoPro_Hero_8_Black_and_Hero_11_Black.JPG), Benlisquare, CC BY-SA 4.0; background removed.
 - Apple iPhone 12 mini (camera): [IPhone 12 mini.jpg](https://commons.wikimedia.org/wiki/File:IPhone_12_mini.jpg), Ssu, CC BY-SA 4.0; background removed.
 - Apple iPhone 12 Pro Max (camera): [IPhone-12-Pro-Max(Blue).jpg](https://commons.wikimedia.org/wiki/File:IPhone-12-Pro-Max(Blue).jpg), KeySpace, CC BY-SA 4.0; background removed.
 - Apple iPhone 13 Pro (camera): [Back of the iPhone 13 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_13_Pro.jpg), Hajoon0102, CC BY-SA 4.0; background removed.
@@ -62,6 +74,16 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - Apple iPhone SE (3rd generation) (camera): [Back of the iPhone SE (3rd generation).jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_SE_(3rd_generation).jpg), Hajoon0102, CC BY-SA 4.0; background removed.
 - Apple iPhone X (camera): [Apple iPhone X - back (8111).jpg](https://commons.wikimedia.org/wiki/File:Apple_iPhone_X_-_back_(8111).jpg), Gregory Varnum, CC BY-SA 4.0; background removed.
 - Apple iPhone XR (camera): [IPhone XR.jpg](https://commons.wikimedia.org/wiki/File:IPhone_XR.jpg), Asdaiang14453, CC BY-SA 4.0; background removed.
+- Leica D-Lux 7 (camera): [Leica D-Lux 7.jpg](https://commons.wikimedia.org/wiki/File:Leica_D-Lux_7.jpg), Ferencvizi, CC BY-SA 4.0; background removed.
+- Leica M10 (camera): [Leica M10 black.jpg](https://commons.wikimedia.org/wiki/File:Leica_M10_black.jpg), Decltype, CC BY-SA 4.0; background removed.
+- Leica M10-P (camera): [Leica M10-P (Typ 3656) schwarz.jpg](https://commons.wikimedia.org/wiki/File:Leica_M10-P_(Typ_3656)_schwarz.jpg), Ferencvizi, CC BY-SA 4.0; background removed.
+- Leica M10-R (camera): [Leica M10R with f2.8 len.jpg](https://commons.wikimedia.org/wiki/File:Leica_M10R_with_f2.8_len.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
+- Leica M11 (camera): [Leica M11 with Summicron-M 50mm F2 lens.jpg](https://commons.wikimedia.org/wiki/File:Leica_M11_with_Summicron-M_50mm_F2_lens.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
+- Leica Q2 (camera): [Leica Q2 (L1000042).jpg](https://commons.wikimedia.org/wiki/File:Leica_Q2_(L1000042).jpg), Ferencvizi, CC BY-SA 4.0; background removed.
+- Leica Q3 (camera): [Leica Q3.jpg](https://commons.wikimedia.org/wiki/File:Leica_Q3.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
+- Leica SL2 (camera): [Leica SL2.jpg](https://commons.wikimedia.org/wiki/File:Leica_SL2.jpg), Jack Baty, CC BY-SA 2.0; background removed.
+- Leica SL2-S (camera): [Leica SL2-S Typ-Nr. 9584.jpg](https://commons.wikimedia.org/wiki/File:Leica_SL2-S_Typ-Nr._9584.jpg), Ferencvizi, CC BY-SA 4.0; background removed.
+- Leica SL3 (camera): [Leica SL3 Typ 5404.jpg](https://commons.wikimedia.org/wiki/File:Leica_SL3_Typ_5404.jpg), Ferencvizi, CC BY-SA 4.0; background removed.
 - Nikon Coolpix P1000 (camera): [Nikon COOLPIX P1000.jpg](https://commons.wikimedia.org/wiki/File:Nikon_COOLPIX_P1000.jpg), UBURobertoBH, CC BY-SA 4.0; background removed.
 - Nikon Coolpix P950 (camera): [Nikon-COOLPIX-P950 RuinDig 07.jpg](https://commons.wikimedia.org/wiki/File:Nikon-COOLPIX-P950_RuinDig_07.jpg), RuinDig/Yuki Uchida, CC BY 4.0; background removed.
 - Nikon D3500 (camera): [Nikon D3500.jpg](https://commons.wikimedia.org/wiki/File:Nikon_D3500.jpg), Christian Galán Lenti, CC BY-SA 4.0; background removed.
@@ -85,6 +107,15 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - Nikon Z 9 (camera): [Nikon Z 9 11 jun 2022a.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_9_11_jun_2022a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
 - Nikon Z f (camera): [Nikon Z f 8 nov 2023a.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_f_8_nov_2023a.jpg), 昼落ち, CC0; background removed.
 - Nikon Z fc (camera): [Nikon Z fc 3 aug 2021a.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_fc_3_aug_2021a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Olympus OM-D E-M10 Mark III (camera): [Olympus OM-D E-M10 Mark III 27 Mar 2019b.jpg](https://commons.wikimedia.org/wiki/File:Olympus_OM-D_E-M10_Mark_III_27_Mar_2019b.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Olympus OM-D E-M10 Mark IV (camera): [Olympus OM-D E-M10 Mark IV 24 Oct 2020c.jpg](https://commons.wikimedia.org/wiki/File:Olympus_OM-D_E-M10_Mark_IV_24_Oct_2020c.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Olympus OM-D E-M1 Mark III (camera): [Olympus OM-D E-M1 Mark III 4 mar 2020a.jpg](https://commons.wikimedia.org/wiki/File:Olympus_OM-D_E-M1_Mark_III_4_mar_2020a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Olympus PEN E-P7 (camera): [Olympus PEN E-P7 14 Jul 2021a.jpg](https://commons.wikimedia.org/wiki/File:Olympus_PEN_E-P7_14_Jul_2021a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Olympus PEN-F (camera): [Olympus PEN F.jpg](https://commons.wikimedia.org/wiki/File:Olympus_PEN_F.jpg), Skyring, CC BY-SA 4.0; background removed.
+- Olympus Tough TG-6 (camera): [Olympus Tough TG-6 front view.jpg](https://commons.wikimedia.org/wiki/File:Olympus_Tough_TG-6_front_view.jpg), JayCubby, CC BY-SA 4.0; background removed.
+- OM System OM-1 (camera): [OM System OM-1 19 mar 2022a.jpg](https://commons.wikimedia.org/wiki/File:OM_System_OM-1_19_mar_2022a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- OM System OM-1 Mark II (camera): [OM System OM-1 Mark II 9 mar 2024c.jpg](https://commons.wikimedia.org/wiki/File:OM_System_OM-1_Mark_II_9_mar_2024c.jpg), 昼落ち, CC0; background removed.
+- OM System OM-3 (camera): [OM System OM-3 28 feb 2025a.jpg](https://commons.wikimedia.org/wiki/File:OM_System_OM-3_28_feb_2025a.jpg), 昼落ち, CC0; background removed.
 - Panasonic Lumix G1 (camera): [Lumix G1 IMG 2426.jpg](https://commons.wikimedia.org/wiki/File:Lumix_G1_IMG_2426.jpg), Rama, CC BY-SA 2.0 fr; background removed.
 - Panasonic Lumix G100 (camera): [Panasonic Lumix G100 2.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_G100_2.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
 - Panasonic Lumix G2 (camera): [Micro Four Thirds Panasonic Lumix DMC-G2 with Konica Hexanon AR 40mm F1.8 lens.jpg](https://commons.wikimedia.org/wiki/File:Micro_Four_Thirds_Panasonic_Lumix_DMC-G2_with_Konica_Hexanon_AR_40mm_F1.8_lens.jpg), Madeleine Ball, CC BY-SA 2.0; background removed.
@@ -111,6 +142,11 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - Panasonic Lumix GX1 (camera): [Panasonic Lumix DMC-GX1 n01.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GX1_n01.jpg), Marie-Lan Nguyen, CC BY 2.5; background removed.
 - Panasonic Lumix GX7 (camera): [Lumix GX7.jpg](https://commons.wikimedia.org/wiki/File:Lumix_GX7.jpg), Henry Söderlund, CC BY 2.0; background removed.
 - Panasonic Lumix GX85 (camera): [Panasonic Lumix DMC-GX85.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GX85.jpg), Adryan R. Villanueva, CC BY-SA 4.0; background removed.
+- Pentax K-70 (camera): [Pentax K-70 jm19980.jpg](https://commons.wikimedia.org/wiki/File:Pentax_K-70_jm19980.jpg), joergens.mi, CC BY-SA 3.0; background removed.
+- Pentax KF (camera): [Pentax KF 10 dec 2022a.jpg](https://commons.wikimedia.org/wiki/File:Pentax_KF_10_dec_2022a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Ricoh GR III (camera): [Ricoh GR III (5).jpg](https://commons.wikimedia.org/wiki/File:Ricoh_GR_III_(5).jpg), Stephan van Helden, CC BY-SA 4.0; background removed.
+- Ricoh GR IIIx (camera): [RICOH GR IIIx. (53599799544).jpg](https://commons.wikimedia.org/wiki/File:RICOH_GR_IIIx._(53599799544).jpg), MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN, CC BY 2.0; background removed.
+- Sigma fp (camera): [Sigma fp 26 oct 2019a.jpg](https://commons.wikimedia.org/wiki/File:Sigma_fp_26_oct_2019a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
 - Sony Alpha 1 (camera): [Sony A1 - front view - by Henry Söderlund Freigestellt.png](https://commons.wikimedia.org/wiki/File:Sony_A1_-_front_view_-_by_Henry_S%C3%B6derlund_Freigestellt.png), Henry Söderlund, CC BY 2.0; background removed.
 - Sony Alpha 1 II (camera): [Sony a1 II.jpg](https://commons.wikimedia.org/wiki/File:Sony_a1_II.jpg), BobSmith810, CC BY 4.0; background removed.
 - Sony Alpha 6300 (camera): [Sony Alpha ILCE-6300 front-left 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Sony_Alpha_ILCE-6300_front-left_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
