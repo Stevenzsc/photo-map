@@ -4,6 +4,7 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 
 - Canon EOS-1D X Mark II (camera): [Canon EOS-1D X Mark II.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS-1D_X_Mark_II.jpg), Harrison Jones, CC BY-SA 4.0; background removed.
 - Canon EOS-1D X Mark III (camera): [Canon EOS-1DX Mark III.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS-1DX_Mark_III.jpg), Harrison Jones, CC BY-SA 4.0; background removed.
+- Canon EOS 2000D (camera): [Front view of Canon EOS Rebel T7 or 2000D.jpg](https://commons.wikimedia.org/wiki/File:Front_view_of_Canon_EOS_Rebel_T7_or_2000D.jpg), Greyfiveys, CC BY-SA 4.0; background removed.
 - Canon EOS 250D (camera): [Canon EOS 250D 4.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_250D_4.jpg), Vera de Kok, CC0; background removed.
 - Canon EOS 5D Mark IV (camera): [Canon EOS-5D-Mark-IV-01.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS-5D-Mark-IV-01.jpg), CEphoto, Uwe Aranas, CC BY-SA 3.0; background removed.
 - Canon EOS 6D Mark II (camera): [Canon EOS 6D Mark II by EF50mm F1.2L USM.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_6D_Mark_II_by_EF50mm_F1.2L_USM.jpg), 根川大橋 (Negawa Ohashi), CC BY-SA 4.0; background removed.
@@ -14,11 +15,18 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - Canon EOS M100 (camera): [Canon EOS M100 black 02.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M100_black_02.jpg), Marcel Rogge, CC BY-SA 4.0; background removed.
 - Canon EOS M200 (camera): [Canon EOS M200.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M200.jpg), Henry Söderlund from Helsinki, Finland, CC BY 2.0; background removed.
 - Canon EOS M5 (camera): [Canon EOS M5 front-left 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M5_front-left_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
+- Canon EOS M50 (camera): [Canon EOS M50 black 01.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M50_black_01.jpg), Marcel Rogge, CC BY-SA 4.0; background removed.
+- Canon EOS M50 Mark II (camera): [Canon EOS M50 Mark II.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M50_Mark_II.jpg), Dinkun Chen, CC BY-SA 4.0; background removed.
+- Canon EOS M6 (camera): [Canon EOS M6 EVF front-left 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M6_EVF_front-left_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
 - Canon EOS M6 Mark II (camera): [Canon EOS M6 Mark II, 01.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M6_Mark_II,_01.jpg), Malopez 21, CC BY-SA 4.0; background removed.
 - Canon EOS R (camera): [Canon EOS R.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R.jpg), [Tycho] talk , http://shansov.net, CC0; background removed.
+- Canon EOS R10 (camera): [Canon r10 and 90d.png](https://commons.wikimedia.org/wiki/File:Canon_r10_and_90d.png), Aciarium &amp; bez_uk, CC BY-SA 4.0; background removed.
+- Canon EOS R100 (camera): [Canon EOS R100, back.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R100,_back.jpg), FreeMediaKid!, CC BY 4.0; background removed.
 - Canon EOS R3 (camera): [Canon EOS R3.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R3.jpg), Harrison Jones, CC BY-SA 4.0; background removed.
 - Canon EOS R5 (camera): [Canon EOS R5.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R5.jpg), Harrison Jones, CC BY-SA 4.0; background removed.
 - Canon EOS R50 (camera): [Canon EOS R50, White, 3.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R50,_White,_3.jpg), Kent Madsen, CC BY-SA 2.0; background removed.
+- Canon EOS R5 Mark II (camera): [Canon EOS R5 Mark II (front, no body cap).jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R5_Mark_II_(front,_no_body_cap).jpg), D. Benjamin Miller, CC0; background removed.
+- Canon EOS R6 (camera): [Canon R6 und RF 85 2,0-8067.jpg](https://commons.wikimedia.org/wiki/File:Canon_R6_und_RF_85_2,0-8067.jpg), GodeNehler, CC BY-SA 4.0; background removed.
 - Canon EOS R6 Mark II (camera): [Canon EOS R6 Mark II 9 jan 2023d.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_9_jan_2023d.jpg), 昼落ち, CC BY-SA 4.0; background removed.
 - Canon EOS R6 Mark III (camera): [Canon EOS R6 Mark III 26 nov 2025b.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_III_26_nov_2025b.jpg), 昼落ち, CC0; background removed.
 - Canon EOS R7 (camera): [Canon EOS R7.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R7.jpg), Henry Söderlund, CC BY 2.0; background removed.
@@ -57,20 +65,40 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - GoPro HERO5 Black (camera): [GoPro Hero5 Black.jpg](https://commons.wikimedia.org/wiki/File:GoPro_Hero5_Black.jpg), Фред-Продавец звёзд, CC BY-SA 4.0; background removed.
 - GoPro HERO6 Black (camera): [IMG-1991 GoPro Hero6 Black.jpg](https://commons.wikimedia.org/wiki/File:IMG-1991_GoPro_Hero6_Black.jpg), fixedandfrailing, CC BY-SA 2.0; background removed.
 - GoPro HERO8 Black (camera): [GoPro Hero 8 Black and Hero 11 Black.JPG](https://commons.wikimedia.org/wiki/File:GoPro_Hero_8_Black_and_Hero_11_Black.JPG), Benlisquare, CC BY-SA 4.0; background removed.
+- Hasselblad X1D II 50C (camera): [Hasselblad x1d ii 50c.jpg](https://commons.wikimedia.org/wiki/File:Hasselblad_x1d_ii_50c.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
 - Apple iPhone 12 mini (camera): [IPhone 12 mini.jpg](https://commons.wikimedia.org/wiki/File:IPhone_12_mini.jpg), Ssu, CC BY-SA 4.0; background removed.
+- Apple iPhone 12 Pro (camera): [IPhone 12 Pro backside.jpg](https://commons.wikimedia.org/wiki/File:IPhone_12_Pro_backside.jpg), 茅野ふたば, CC BY-SA 4.0; background removed.
 - Apple iPhone 12 Pro Max (camera): [IPhone-12-Pro-Max(Blue).jpg](https://commons.wikimedia.org/wiki/File:IPhone-12-Pro-Max(Blue).jpg), KeySpace, CC BY-SA 4.0; background removed.
 - Apple iPhone 13 Pro (camera): [Back of the iPhone 13 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_13_Pro.jpg), Hajoon0102, CC BY-SA 4.0; background removed.
 - Apple iPhone 14 Plus (camera): [A blue iPhone 14 Plus.jpg](https://commons.wikimedia.org/wiki/File:A_blue_iPhone_14_Plus.jpg), Kskhh, CC BY-SA 4.0; background removed.
 - Apple iPhone 14 Pro (camera): [Back of the iPhone 14 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_14_Pro.jpg), Hajoon0102, CC BY-SA 4.0; background removed.
+- Apple iPhone 14 Pro Max (camera): [Deep Purple iPhone 14 Pro Max front photo.jpg](https://commons.wikimedia.org/wiki/File:Deep_Purple_iPhone_14_Pro_Max_front_photo.jpg), Nishino Asuka, CC BY-SA 4.0; background removed.
 - Apple iPhone 15 (camera): [Back of iPhone 15.jpg](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_15.jpg), ThePhotoGraphIc, CC BY-SA 4.0; background removed.
+- Apple iPhone 15 Plus (camera): [IPhone 15 Plus.jpeg](https://commons.wikimedia.org/wiki/File:IPhone_15_Plus.jpeg), Ka Kit Pang, CC BY-SA 4.0; background removed.
+- Apple iPhone 15 Pro (camera): [IPhone 15 pro.png](https://commons.wikimedia.org/wiki/File:IPhone_15_pro.png), Ka Kit Pang, CC BY-SA 4.0; background removed.
+- Apple iPhone 15 Pro Max (camera): [IPhone 15 pro max.png](https://commons.wikimedia.org/wiki/File:IPhone_15_pro_max.png), Ka Kit Pang, CC BY-SA 4.0; background removed.
+- Apple iPhone 16 (camera): [IPhone 16 Ultramarine Rear.png](https://commons.wikimedia.org/wiki/File:IPhone_16_Ultramarine_Rear.png), Padgriffin, CC BY 4.0; background removed.
+- Apple iPhone 16e (camera): [IPhone 16e.png](https://commons.wikimedia.org/wiki/File:IPhone_16e.png), Hinothi1, CC BY-SA 4.0; background removed.
 - Apple iPhone 16 Pro (camera): [IPhone 16 Pro - black.jpg](https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_-_black.jpg), Farragutful, CC BY-SA 4.0; background removed.
 - Apple iPhone 16 Pro Max (camera): [IPhone 16 Pro Max Desert Titanium Rear.png](https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Max_Desert_Titanium_Rear.png), Padgriffin, CC BY 4.0; background removed.
+- Apple iPhone 17 (camera): [Sage iPhone 17.jpg](https://commons.wikimedia.org/wiki/File:Sage_iPhone_17.jpg), Ahmad Ali Karim, CC0; background removed.
 - Apple iPhone 17 Pro (camera): [IPhone 17 Pro (2025-12-28).jpg](https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_(2025-12-28).jpg), Olgierd Rudak, CC0; background removed.
+- Apple iPhone 17 Pro Max (camera): [Silver iPhone 17 Pro Max.jpg](https://commons.wikimedia.org/wiki/File:Silver_iPhone_17_Pro_Max.jpg), Ahmad Ali Karim, CC0; background removed.
+- Apple iPhone 3G (camera): [IPhone 3G rear.jpg](https://commons.wikimedia.org/wiki/File:IPhone_3G_rear.jpg), puatron, CC BY 2.0; background removed.
 - Apple iPhone 3GS (camera): [IPhone 3G S back.jpg](https://commons.wikimedia.org/wiki/File:IPhone_3G_S_back.jpg), gillyberlin, CC BY 2.0; background removed.
+- Apple iPhone 4 (camera): [IPhone 4 - back.jpg](https://commons.wikimedia.org/wiki/File:IPhone_4_-_back.jpg), K2025, CC0; background removed.
+- Apple iPhone 4S (camera): [IPhone 4s.jpg](https://commons.wikimedia.org/wiki/File:IPhone_4s.jpg), iGeeksBlog, CC BY-SA 4.0; background removed.
+- Apple iPhone 5 (camera): [IPhone 5.jpeg](https://commons.wikimedia.org/wiki/File:IPhone_5.jpeg), User:vbgoz, CC BY-SA 3.0; background removed.
+- Apple iPhone 5c (camera): [IPhone 5C - back.jpg](https://commons.wikimedia.org/wiki/File:IPhone_5C_-_back.jpg), K2025, CC0; background removed.
 - Apple iPhone 5s (camera): [S5 אייפון, iphone 5s.jpg](https://commons.wikimedia.org/wiki/File:S5_%D7%90%D7%99%D7%99%D7%A4%D7%95%D7%9F,_iphone_5s.jpg), Aviv malul, CC BY-SA 4.0; background removed.
+- Apple iPhone 6 (camera): [IPhone 6 alle Farben.jpg](https://commons.wikimedia.org/wiki/File:IPhone_6_alle_Farben.jpg), Punkt64, CC BY-SA 4.0; background removed.
+- Apple iPhone 6 Plus (camera): [IPhone6Plus.png](https://commons.wikimedia.org/wiki/File:IPhone6Plus.png), KLPeople, CC BY-SA 4.0; background removed.
 - Apple iPhone 6s (camera): [IPhone 6s - rear view-92671.jpg](https://commons.wikimedia.org/wiki/File:IPhone_6s_-_rear_view-92671.jpg), Raimond Spekking, CC BY-SA 4.0; background removed.
 - Apple iPhone 7 (camera): [IPhone 7 (2).jpg](https://commons.wikimedia.org/wiki/File:IPhone_7_(2).jpg), cicwdn on Pixabay, CC0; background removed.
+- Apple iPhone 7 Plus (camera): [IPhone 7 Plus Rose Gold 128GB 05.jpg](https://commons.wikimedia.org/wiki/File:IPhone_7_Plus_Rose_Gold_128GB_05.jpg), Indrajit Das, CC BY-SA 4.0; background removed.
 - Apple iPhone 8 Plus (camera): [IPhone 8 Plus (SpaceGray).jpg](https://commons.wikimedia.org/wiki/File:IPhone_8_Plus_(SpaceGray).jpg), Zoom-Zoomers.ts, CC BY-SA 4.0; background removed.
+- Apple iPhone Air (camera): [Light Gold iPhone Air.jpg](https://commons.wikimedia.org/wiki/File:Light_Gold_iPhone_Air.jpg), Ahmad Ali Karim, CC0; background removed.
+- Apple iPhone SE (camera): [IPhone SE rose gold rear.png](https://commons.wikimedia.org/wiki/File:IPhone_SE_rose_gold_rear.png), Алексей Ведерников, CC BY 3.0; background removed.
 - Apple iPhone SE (3rd generation) (camera): [Back of the iPhone SE (3rd generation).jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_SE_(3rd_generation).jpg), Hajoon0102, CC BY-SA 4.0; background removed.
 - Apple iPhone X (camera): [Apple iPhone X - back (8111).jpg](https://commons.wikimedia.org/wiki/File:Apple_iPhone_X_-_back_(8111).jpg), Gregory Varnum, CC BY-SA 4.0; background removed.
 - Apple iPhone XR (camera): [IPhone XR.jpg](https://commons.wikimedia.org/wiki/File:IPhone_XR.jpg), Asdaiang14453, CC BY-SA 4.0; background removed.
@@ -135,6 +163,7 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - Panasonic Lumix GH2 (camera): [Panasonic-lumix-DMC-GH2K.jpg](https://commons.wikimedia.org/wiki/File:Panasonic-lumix-DMC-GH2K.jpg), Danny Choo, CC BY-SA 2.0; background removed.
 - Panasonic Lumix GH3 (camera): [Lumix DMC-GH3.jpg](https://commons.wikimedia.org/wiki/File:Lumix_DMC-GH3.jpg), Motopark, CC BY-SA 3.0; background removed.
 - Panasonic Lumix GH4 (camera): [Panasonic Lumix DMC-GH4 front-right 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GH4_front-right_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
+- Panasonic Lumix GH5 (camera): [Panasonic.Lumix.DC-GH5.jpg](https://commons.wikimedia.org/wiki/File:Panasonic.Lumix.DC-GH5.jpg), Bautsch, CC0; background removed.
 - Panasonic Lumix GH5 II (camera): [Panasonic Lumix GH5 II.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_GH5_II.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
 - Panasonic Lumix GH6 (camera): [Panasonic Lumix DC-GH6.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DC-GH6.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
 - Panasonic Lumix GM1 (camera): [Panasonic Lumix DMC-GM1 06.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GM1_06.jpg), chinnian from Singapore, CC BY-SA 2.0; background removed.
@@ -168,26 +197,45 @@ Gear photos bundled in the app come from Wikimedia Commons under the licences li
 - Sony ZV-E1 (camera): [Sony ZV-E1 with Sony FE 28-60mm F4-5.6 - by Henry Söderlund (52854053098).jpg](https://commons.wikimedia.org/wiki/File:Sony_ZV-E1_with_Sony_FE_28-60mm_F4-5.6_-_by_Henry_S%C3%B6derlund_(52854053098).jpg), Henry Söderlund, CC BY 2.0; background removed.
 - Panasonic Leica DG Macro-Elmarit 45mm F2.8 (lens): [Panasonic Leica DG Macro-Elmarit 45mm f2.8 ASPH OIS.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Leica_DG_Macro-Elmarit_45mm_f2.8_ASPH_OIS.jpg), Marie-Lan Nguyen, CC BY 2.5; background removed.
 - Panasonic Leica DG Nocticron 42.5mm F1.2 (lens): [Leica DG Nocticron 42.5mm F1.2 01.jpg](https://commons.wikimedia.org/wiki/File:Leica_DG_Nocticron_42.5mm_F1.2_01.jpg), 456 Photo, CC BY 2.0; background removed.
+- Panasonic Leica DG Summilux 15mm F1.7 (lens): [Leica DG Summilux15 mm.jpg](https://commons.wikimedia.org/wiki/File:Leica_DG_Summilux15_mm.jpg), Jean-François Azens, CC BY-SA 4.0; background removed.
 - Panasonic Leica DG Summilux 25mm F1.4 (lens): [Panasonic Leica DG Summilux 25mm f1.4.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Leica_DG_Summilux_25mm_f1.4.jpg), Adryan R. Villanueva, CC BY-SA 4.0; background removed.
+- Panasonic Leica DG Summilux 9mm F1.7 (lens): [Panasonic Leica DG Summilux 9mm F 1.7 ASPH (52177101281).jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Leica_DG_Summilux_9mm_F_1.7_ASPH_(52177101281).jpg), Henry Söderlund from Helsinki, Finland, CC BY 2.0; background removed.
+- Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3 (lens): [Panasonic Leica 100-400mm F 4-6,3 Power OIS front PSD.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Leica_100-400mm_F_4-6,3_Power_OIS_front_PSD.jpg), Ermell, CC BY-SA 4.0; background removed.
+- Panasonic Leica DG Vario-Elmarit 8-18mm F2.8-4 (lens): [Leica.DG.8-18mm.jpg](https://commons.wikimedia.org/wiki/File:Leica.DG.8-18mm.jpg), Bautsch, CC0; background removed.
 - Panasonic Lumix G 14mm F2.5 (lens): [LUMIX G 14mm-F2.5 ASPH. (6574627925).jpg](https://commons.wikimedia.org/wiki/File:LUMIX_G_14mm-F2.5_ASPH._(6574627925).jpg), huzu1959 from Saitama, Japan, CC BY 2.0; background removed.
 - Panasonic Lumix G 20mm F1.7 (lens): [Lumix Optik Lumix G 20mm F1.7 1290511.jpg](https://commons.wikimedia.org/wiki/File:Lumix_Optik_Lumix_G_20mm_F1.7_1290511.jpg), Ermell, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G 20mm F1.7 II (lens): [Lumix G 20 F1.7 II.jpg](https://commons.wikimedia.org/wiki/File:Lumix_G_20_F1.7_II.jpg), Henry Söderlund, CC BY 2.0; background removed.
 - Panasonic Lumix G 25mm F1.7 (lens): [Lumix G 25mm F1.7 lens (cropped).jpg](https://commons.wikimedia.org/wiki/File:Lumix_G_25mm_F1.7_lens_(cropped).jpg), 之乎, CC BY-SA 4.0; background removed.
 - Panasonic Lumix G Macro 30mm F2.8 (lens): [Lumix G Macro 30mm f2.8 ASPH OIS.jpg](https://commons.wikimedia.org/wiki/File:Lumix_G_Macro_30mm_f2.8_ASPH_OIS.jpg), André de Saint-Paul, CC BY-SA 4.0; background removed.
 - Panasonic Lumix G Vario 100-300mm F4-5.6 (lens): [Panasonic Lumix G Vario HD 100-300mm F4.0-5.6- Mega O.I.S.-20140211-RM-175404.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_G_Vario_HD_100-300mm_F4.0-5.6-_Mega_O.I.S.-20140211-RM-175404.jpg), Reinhold Möller Ermell, CC BY-SA 4.0; background removed.
 - Panasonic Lumix G Vario 14-140mm F3.5-5.6 (lens): [Panasonic Lumix G Vario HD 14-140mm F3.5-5.6 Asph Power OIS-20140211-RM-175249.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_G_Vario_HD_14-140mm_F3.5-5.6_Asph_Power_OIS-20140211-RM-175249.jpg), Reinhold Möller Ermell, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G Vario 45-150mm F4-5.6 (lens): [Panasonic 45-150mm 01.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_45-150mm_01.jpg), Takeaway, CC BY-SA 3.0; background removed.
+- Panasonic Lumix G Vario 7-14mm F4 (lens): [LUMIX G VARIO 7-14mm-F4.0 ASPH. (10884710734).jpg](https://commons.wikimedia.org/wiki/File:LUMIX_G_VARIO_7-14mm-F4.0_ASPH._(10884710734).jpg), huzu1959 from Saitama, Japan, CC BY 2.0; background removed.
 - Panasonic Lumix G Vario HD 14-140mm F4-5.8 (lens): [Lumix G Vario HD 14-140mm F4.0-5.8 ASPH Mega OIS, -16 november 2013 a.jpg](https://commons.wikimedia.org/wiki/File:Lumix_G_Vario_HD_14-140mm_F4.0-5.8_ASPH_Mega_OIS,_-16_november_2013_a.jpg), Hiroshi UZU, CC BY 2.0; background removed.
 - Apple iPhone 12 mini (phonelens): [IPhone 12 mini.jpg](https://commons.wikimedia.org/wiki/File:IPhone_12_mini.jpg), Ssu, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 12 Pro (phonelens): [IPhone 12 Pro backside.jpg](https://commons.wikimedia.org/wiki/File:IPhone_12_Pro_backside.jpg), 茅野ふたば, CC BY-SA 4.0; background removed.
 - Apple iPhone 12 Pro Max (phonelens): [IPhone-12-Pro-Max(Blue).jpg](https://commons.wikimedia.org/wiki/File:IPhone-12-Pro-Max(Blue).jpg), KeySpace, CC BY-SA 4.0; close-up crop of the camera area.
 - Apple iPhone 13 Pro (phonelens): [Back of the iPhone 13 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_13_Pro.jpg), Hajoon0102, CC BY-SA 4.0; close-up crop of the camera area.
 - Apple iPhone 14 Plus (phonelens): [A blue iPhone 14 Plus.jpg](https://commons.wikimedia.org/wiki/File:A_blue_iPhone_14_Plus.jpg), Kskhh, CC BY-SA 4.0; close-up crop of the camera area.
 - Apple iPhone 14 Pro (phonelens): [Back of the iPhone 14 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_14_Pro.jpg), Hajoon0102, CC BY-SA 4.0; close-up crop of the camera area.
 - Apple iPhone 15 (phonelens): [Back of iPhone 15.jpg](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_15.jpg), ThePhotoGraphIc, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 15 Plus (phonelens): [IPhone 15 Plus.jpeg](https://commons.wikimedia.org/wiki/File:IPhone_15_Plus.jpeg), Ka Kit Pang, CC BY-SA 4.0; background removed.
+- Apple iPhone 15 Pro (phonelens): [IPhone 15 pro.png](https://commons.wikimedia.org/wiki/File:IPhone_15_pro.png), Ka Kit Pang, CC BY-SA 4.0; background removed.
 - Apple iPhone 15 Pro Max (phonelens): [IPhone 15 Pro Max Camera.jpg](https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_Max_Camera.jpg), Ayamano2021, CC BY 4.0; background removed.
 - Apple iPhone 16 (phonelens): [Camera of iPhone 16.jpg](https://commons.wikimedia.org/wiki/File:Camera_of_iPhone_16.jpg), Kyu3a, CC BY-SA 4.0; background removed.
 - Apple iPhone 16 Pro (phonelens): [IPhone 16 Pro - black.jpg](https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_-_black.jpg), Farragutful, CC BY-SA 4.0; close-up crop of the camera area.
 - Apple iPhone 16 Pro Max (phonelens): [IPhone 16 Pro Max Desert Titanium Rear.png](https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Max_Desert_Titanium_Rear.png), Padgriffin, CC BY 4.0; close-up crop of the camera area.
+- Apple iPhone 17 (phonelens): [Sage iPhone 17.jpg](https://commons.wikimedia.org/wiki/File:Sage_iPhone_17.jpg), Ahmad Ali Karim, CC0; background removed.
+- Apple iPhone 17 Pro Max (phonelens): [Silver iPhone 17 Pro Max.jpg](https://commons.wikimedia.org/wiki/File:Silver_iPhone_17_Pro_Max.jpg), Ahmad Ali Karim, CC0; background removed.
+- Apple iPhone 3G (phonelens): [IPhone 3G rear.jpg](https://commons.wikimedia.org/wiki/File:IPhone_3G_rear.jpg), puatron, CC BY 2.0; background removed.
+- Apple iPhone 4 (phonelens): [IPhone 4 - back.jpg](https://commons.wikimedia.org/wiki/File:IPhone_4_-_back.jpg), K2025, CC0; background removed.
+- Apple iPhone 5 (phonelens): [IPhone 5.jpeg](https://commons.wikimedia.org/wiki/File:IPhone_5.jpeg), User:vbgoz, CC BY-SA 3.0; background removed.
+- Apple iPhone 5c (phonelens): [IPhone 5C - back.jpg](https://commons.wikimedia.org/wiki/File:IPhone_5C_-_back.jpg), K2025, CC0; background removed.
+- Apple iPhone 6 (phonelens): [IPhone 6 alle Farben.jpg](https://commons.wikimedia.org/wiki/File:IPhone_6_alle_Farben.jpg), Punkt64, CC BY-SA 4.0; background removed.
 - Apple iPhone 6s (phonelens): [IPhone 6s - rear view-92671.jpg](https://commons.wikimedia.org/wiki/File:IPhone_6s_-_rear_view-92671.jpg), Raimond Spekking, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 7 Plus (phonelens): [IPhone 7 Plus Rose Gold 128GB 05.jpg](https://commons.wikimedia.org/wiki/File:IPhone_7_Plus_Rose_Gold_128GB_05.jpg), Indrajit Das, CC BY-SA 4.0; background removed.
 - Apple iPhone 8 Plus (phonelens): [IPhone 8 Plus (SpaceGray).jpg](https://commons.wikimedia.org/wiki/File:IPhone_8_Plus_(SpaceGray).jpg), Zoom-Zoomers.ts, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone Air (phonelens): [Light Gold iPhone Air.jpg](https://commons.wikimedia.org/wiki/File:Light_Gold_iPhone_Air.jpg), Ahmad Ali Karim, CC0; background removed.
 - Apple iPhone SE (3rd generation) (phonelens): [Back of the iPhone SE (3rd generation).jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_SE_(3rd_generation).jpg), Hajoon0102, CC BY-SA 4.0; close-up crop of the camera area.
 - Apple iPhone X (phonelens): [Apple iPhone X - back (8111).jpg](https://commons.wikimedia.org/wiki/File:Apple_iPhone_X_-_back_(8111).jpg), Gregory Varnum, CC BY-SA 4.0; close-up crop of the camera area.
 - Apple iPhone XR (phonelens): [IPhone XR.jpg](https://commons.wikimedia.org/wiki/File:IPhone_XR.jpg), Asdaiang14453, CC BY-SA 4.0; close-up crop of the camera area.
