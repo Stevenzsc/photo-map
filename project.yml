@@ -1,0 +1,39 @@
+name: PhotoMap
+options:
+  bundleIdPrefix: com.stevenzsc
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  PhotoMap:
+    type: application
+    platform: iOS
+    sources:
+      - path: PhotoMap
+    info:
+      path: Support/Info.plist
+      properties:
+        CFBundleDisplayName: 影踪
+        CFBundleDevelopmentRegion: zh-Hans
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSPhotoLibraryUsageDescription: 影踪需要读取你的照片，按拍摄地点在地图上显示热度，并读取照片里的相机和镜头信息。所有处理都在本机完成。
+        NSLocationWhenInUseUsageDescription: 用于在地图上显示你当前的位置。
+        PHPhotoLibraryPreventAutomaticLimitedAccessAlert: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.stevenzsc.photomap
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+    scheme: {}
