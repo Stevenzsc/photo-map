@@ -1,0 +1,43 @@
+name: Gear photo candidates
+
+# Downloads freely licensed gear photos from Wikimedia Commons, removes the background,
+# and pushes the results to gear-candidates/<group> branches for manual review.
+on:
+  workflow_dispatch:
+    inputs:
+      groups:
+        description: "JSON list of groups"
+        default: '["panasonic-body","panasonic-lens","iphone","iphone-lens","canon","nikon","sony","fujifilm","other"]'
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        group: ${{ fromJSON(github.event.inputs.groups) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: pip install -q "rembg[cpu]" pillow
+      - name: Fetch and cut out
+        run: python tools/gear/fetch_candidates.py tools/gear/catalog.json out ${{ matrix.group }}
+      - name: Review sheets
+        run: python tools/gear/sheets.py out tools/gear/catalog.json 12
+      - name: Push to review branch
+        run: |
+          cd out
+          git init -q -b main
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Gear candidates: ${{ matrix.group }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" main:gear-candidates/${{ matrix.group }}

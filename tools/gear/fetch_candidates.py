@@ -1,6 +1,6 @@
 """Download candidate gear photos from Wikimedia Commons (free licences only),
 remove the background with rembg, and write review sheets.
-Usage: python fetch_candidates.py catalog.json outdir [id-prefix-filter]"""
+Usage: python fetch_candidates.py catalog.json outdir [group]"""
 import io, json, os, re, sys, time, urllib.parse, urllib.request
 from PIL import Image, ImageDraw, ImageFont
 
@@ -12,16 +12,25 @@ BAD = ["sample", "taken", "shotwith", "photoby", "box", "manual", "logo", "diagr
 def squash(s):
     return re.sub(r"[^0-9a-z]", "", s.lower().replace("α", "alpha"))
 
-def get(url, tries=3):
+def get(url, tries=8):
+    import urllib.error
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=40) as r:
-                return r.read()
-        except Exception as e:
+                data = r.read()
+            if b"cirrussearch-too-busy" in data[:400]:
+                raise RuntimeError("search busy")
+            return data
+        except urllib.error.HTTPError as e:
             if i == tries - 1:
                 raise
-            time.sleep(2 + 3 * i)
+            wait = int(e.headers.get("Retry-After") or 0) if e.code == 429 else 0
+            time.sleep(max(wait, 3 + 4 * i))
+        except Exception:
+            if i == tries - 1:
+                raise
+            time.sleep(3 + 4 * i)
 
 def api(params):
     params = dict(params, format="json", formatversion="2")
@@ -73,7 +82,7 @@ def search(entry):
             break
     # Shorter titles (closer to the model name) first
     found.sort(key=lambda c: len(squash(c["title"])))
-    return found[:4]
+    return found[:3]
 
 def cutout(img, session):
     from rembg import remove
@@ -94,7 +103,7 @@ def camera_closeup(cut):
 def main():
     catalog = json.load(open(sys.argv[1]))
     outdir = sys.argv[2]
-    prefix = sys.argv[3] if len(sys.argv) > 3 else ""
+    group = sys.argv[3] if len(sys.argv) > 3 else ""
     os.makedirs(outdir, exist_ok=True)
     from rembg import new_session
     session = new_session(os.environ.get("REMBG_MODEL", "isnet-general-use"))
@@ -103,7 +112,7 @@ def main():
     if os.path.exists(resfile):
         results = json.load(open(resfile))
     for e in catalog:
-        if not e["id"].startswith(prefix) or e["id"] in results:
+        if (group and e.get("group") != group) or e["id"] in results:
             continue
         cands = []
         try:
@@ -123,7 +132,7 @@ def main():
         results[e["id"]] = cands
         print(e["id"], len(cands), flush=True)
         json.dump(results, open(resfile, "w"), ensure_ascii=False, indent=1)
-        time.sleep(0.5)
+        time.sleep(1.0)
 
 if __name__ == "__main__":
     main()

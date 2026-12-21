@@ -192,9 +192,17 @@ for brand, models in others.items():
     for display, exif in models:
         cam(brand, display, exif, [f"{brand} {display}"])
 
+def group(e):
+    if e["kind"] == "phonelens": return "iphone-lens"
+    if e["brand"] == "Apple": return "iphone"
+    if e["brand"] == "Panasonic": return "panasonic-" + ("lens" if e["kind"] == "lens" else "body")
+    if e["brand"] in ("Canon", "Nikon", "Sony", "Fujifilm"): return e["brand"].lower()
+    return "other"
+for e in entries:
+    e["group"] = group(e)
 ids = [e["id"] for e in entries]
 dups = {i for i in ids if ids.count(i) > 1}
 assert not dups, dups
 json.dump(entries, open(sys.argv[1], "w"), ensure_ascii=False, indent=1)
 from collections import Counter
-print(len(entries), Counter(e["kind"] for e in entries))
+print(len(entries), Counter(e["group"] for e in entries))

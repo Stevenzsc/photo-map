@@ -10,7 +10,8 @@
   "queries": [
    "Panasonic Lumix G1",
    "Lumix G1"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh1",
@@ -23,7 +24,8 @@
   "queries": [
    "Panasonic Lumix GH1",
    "Lumix GH1"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgf1",
@@ -36,7 +38,8 @@
   "queries": [
    "Panasonic Lumix GF1",
    "Lumix GF1"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg2",
@@ -49,7 +52,8 @@
   "queries": [
    "Panasonic Lumix G2",
    "Lumix G2"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg10",
@@ -62,7 +66,8 @@
   "queries": [
    "Panasonic Lumix G10",
    "Lumix G10"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh2",
@@ -75,7 +80,8 @@
   "queries": [
    "Panasonic Lumix GH2",
    "Lumix GH2"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgf2",
@@ -88,7 +94,8 @@
   "queries": [
    "Panasonic Lumix GF2",
    "Lumix GF2"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg3",
@@ -101,7 +108,8 @@
   "queries": [
    "Panasonic Lumix G3",
    "Lumix G3"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgf3",
@@ -114,7 +122,8 @@
   "queries": [
    "Panasonic Lumix GF3",
    "Lumix GF3"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgx1",
@@ -127,7 +136,8 @@
   "queries": [
    "Panasonic Lumix GX1",
    "Lumix GX1"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgf5",
@@ -140,7 +150,8 @@
   "queries": [
    "Panasonic Lumix GF5",
    "Lumix GF5"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg5",
@@ -153,7 +164,8 @@
   "queries": [
    "Panasonic Lumix G5",
    "Lumix G5"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh3",
@@ -166,7 +178,8 @@
   "queries": [
    "Panasonic Lumix GH3",
    "Lumix GH3"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgf6",
@@ -179,7 +192,8 @@
   "queries": [
    "Panasonic Lumix GF6",
    "Lumix GF6"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg6",
@@ -192,7 +206,8 @@
   "queries": [
    "Panasonic Lumix G6",
    "Lumix G6"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgx7",
@@ -205,7 +220,8 @@
   "queries": [
    "Panasonic Lumix GX7",
    "Lumix GX7"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgm1",
@@ -219,7 +235,8 @@
   "queries": [
    "Panasonic Lumix GM1",
    "Lumix GM1"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh4",
@@ -233,7 +250,8 @@
   "queries": [
    "Panasonic Lumix GH4",
    "Lumix GH4"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgm5",
@@ -246,7 +264,8 @@
   "queries": [
    "Panasonic Lumix GM5",
    "Lumix GM5"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgf7",
@@ -259,7 +278,8 @@
   "queries": [
    "Panasonic Lumix GF7",
    "Lumix GF7"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg7",
@@ -272,7 +292,8 @@
   "queries": [
    "Panasonic Lumix G7",
    "Lumix G7"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgx8",
@@ -285,7 +306,8 @@
   "queries": [
    "Panasonic Lumix GX8",
    "Lumix GX8"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgf8",
@@ -298,7 +320,8 @@
   "queries": [
    "Panasonic Lumix GF8",
    "Lumix GF8"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgx85",
@@ -313,7 +336,8 @@
   "queries": [
    "Panasonic Lumix GX85",
    "Lumix GX85"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg85",
@@ -328,7 +352,8 @@
   "queries": [
    "Panasonic Lumix G85",
    "Lumix G85"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgx850",
@@ -343,7 +368,8 @@
   "queries": [
    "Panasonic Lumix GX850",
    "Lumix GX850"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh5",
@@ -356,7 +382,8 @@
   "queries": [
    "Panasonic Lumix GH5",
    "Lumix GH5"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg9",
@@ -369,7 +396,8 @@
   "queries": [
    "Panasonic Lumix G9",
    "Lumix G9"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgx9",
@@ -383,7 +411,8 @@
   "queries": [
    "Panasonic Lumix GX9",
    "Lumix GX9"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh5s",
@@ -396,7 +425,8 @@
   "queries": [
    "Panasonic Lumix GH5S",
    "Lumix GH5S"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgf10",
@@ -411,7 +441,8 @@
   "queries": [
    "Panasonic Lumix GF10",
    "Lumix GF10"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg95",
@@ -427,7 +458,8 @@
   "queries": [
    "Panasonic Lumix G95",
    "Lumix G95"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg100",
@@ -442,7 +474,8 @@
   "queries": [
    "Panasonic Lumix G100",
    "Lumix G100"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixbgh1",
@@ -455,7 +488,8 @@
   "queries": [
    "Panasonic Lumix BGH1",
    "Lumix BGH1"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh5ii",
@@ -468,7 +502,8 @@
   "queries": [
    "Panasonic Lumix GH5 II",
    "Lumix GH5 II"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh6",
@@ -481,7 +516,8 @@
   "queries": [
    "Panasonic Lumix GH6",
    "Lumix GH6"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg9ii",
@@ -494,7 +530,8 @@
   "queries": [
    "Panasonic Lumix G9 II",
    "Lumix G9 II"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixgh7",
@@ -507,7 +544,8 @@
   "queries": [
    "Panasonic Lumix GH7",
    "Lumix GH7"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg97",
@@ -521,7 +559,8 @@
   "queries": [
    "Panasonic Lumix G97",
    "Lumix G97"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "cam-panasoniclumixg7dmcg70",
@@ -534,7 +573,8 @@
   "queries": [
    "Panasonic Lumix G7 (DMC-G70)",
    "Lumix G7 (DMC-G70)"
-  ]
+  ],
+  "group": "panasonic-body"
  },
  {
   "id": "lens-lumixgvario1445mmf3556",
@@ -548,7 +588,8 @@
    "Panasonic Lumix G Vario 14-45mm F3.5-5.6",
    "Panasonic Lumix G Vario 14-45mm F3.5-5.6",
    "Lumix G Vario 14-45mm F3.5-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario45200mmf456",
@@ -562,7 +603,8 @@
    "Panasonic Lumix G Vario 45-200mm F4-5.6",
    "Panasonic Lumix G Vario 45-200mm F4-5.6",
    "Lumix G Vario 45-200mm F4-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario45200mmf456ii",
@@ -576,7 +618,8 @@
    "Panasonic Lumix G Vario 45-200mm F4-5.6 II",
    "Panasonic Lumix G Vario 45-200mm F4-5.6",
    "Lumix G Vario 45-200mm F4-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario714mmf4",
@@ -590,7 +633,8 @@
    "Panasonic Lumix G Vario 7-14mm F4",
    "Panasonic Lumix G Vario 7-14mm F4",
    "Lumix G Vario 7-14mm F4"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvariohd14140mmf458",
@@ -604,7 +648,8 @@
    "Panasonic Lumix G Vario HD 14-140mm F4-5.8",
    "Panasonic Lumix G Vario HD 14-140mm F4-5.8",
    "Lumix G Vario HD 14-140mm F4-5.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario14140mmf3556",
@@ -618,7 +663,8 @@
    "Panasonic Lumix G Vario 14-140mm F3.5-5.6",
    "Panasonic Lumix G Vario 14-140mm F3.5-5.6",
    "Lumix G Vario 14-140mm F3.5-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario14140mmf3556ii",
@@ -632,7 +678,8 @@
    "Panasonic Lumix G Vario 14-140mm F3.5-5.6 II",
    "Panasonic Lumix G Vario 14-140mm F3.5-5.6",
    "Lumix G Vario 14-140mm F3.5-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixg20mmf17",
@@ -646,7 +693,8 @@
    "Panasonic Lumix G 20mm F1.7",
    "Panasonic Lumix G 20mm F1.7",
    "Lumix G 20mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixg20mmf17ii",
@@ -660,7 +708,8 @@
    "Panasonic Lumix G 20mm F1.7 II",
    "Panasonic Lumix G 20mm F1.7",
    "Lumix G 20mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgmacroelmarit45mmf28",
@@ -674,7 +723,8 @@
    "Panasonic Leica DG Macro-Elmarit 45mm F2.8",
    "Panasonic Leica DG Macro-Elmarit 45mm F2.8",
    "Leica DG Macro-Elmarit 45mm F2.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixg14mmf25",
@@ -688,7 +738,8 @@
    "Panasonic Lumix G 14mm F2.5",
    "Panasonic Lumix G 14mm F2.5",
    "Lumix G 14mm F2.5"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixg14mmf25ii",
@@ -702,7 +753,8 @@
    "Panasonic Lumix G 14mm F2.5 II",
    "Panasonic Lumix G 14mm F2.5",
    "Lumix G 14mm F2.5"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario1442mmf3556",
@@ -716,7 +768,8 @@
    "Panasonic Lumix G Vario 14-42mm F3.5-5.6",
    "Panasonic Lumix G Vario 14-42mm F3.5-5.6",
    "Lumix G Vario 14-42mm F3.5-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario1442mmf3556ii",
@@ -730,7 +783,8 @@
    "Panasonic Lumix G Vario 14-42mm F3.5-5.6 II",
    "Panasonic Lumix G Vario 14-42mm F3.5-5.6",
    "Lumix G Vario 14-42mm F3.5-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgxvariopz1442mmf3556",
@@ -744,7 +798,8 @@
    "Panasonic Lumix G X Vario PZ 14-42mm F3.5-5.6",
    "Panasonic Lumix G X Vario PZ 14-42mm F3.5-5.6",
    "Lumix G X Vario PZ 14-42mm F3.5-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario100300mmf456",
@@ -758,7 +813,8 @@
    "Panasonic Lumix G Vario 100-300mm F4-5.6",
    "Panasonic Lumix G Vario 100-300mm F4-5.6",
    "Lumix G Vario 100-300mm F4-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario100300mmf456ii",
@@ -772,7 +828,8 @@
    "Panasonic Lumix G Vario 100-300mm F4-5.6 II",
    "Panasonic Lumix G Vario 100-300mm F4-5.6",
    "Lumix G Vario 100-300mm F4-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgfisheye8mmf35",
@@ -787,7 +844,8 @@
    "Panasonic Lumix G Fisheye 8mm F3.5",
    "Panasonic Lumix G Fisheye 8mm F3.5",
    "Lumix G Fisheye 8mm F3.5"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgsummilux25mmf14",
@@ -801,7 +859,8 @@
    "Panasonic Leica DG Summilux 25mm F1.4",
    "Panasonic Leica DG Summilux 25mm F1.4",
    "Leica DG Summilux 25mm F1.4"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgsummilux25mmf14ii",
@@ -815,7 +874,8 @@
    "Panasonic Leica DG Summilux 25mm F1.4 II",
    "Panasonic Leica DG Summilux 25mm F1.4",
    "Leica DG Summilux 25mm F1.4"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgxvario1235mmf28",
@@ -829,7 +889,8 @@
    "Panasonic Lumix G X Vario 12-35mm F2.8",
    "Panasonic Lumix G X Vario 12-35mm F2.8",
    "Lumix G X Vario 12-35mm F2.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgxvario1235mmf28ii",
@@ -843,7 +904,8 @@
    "Panasonic Lumix G X Vario 12-35mm F2.8 II",
    "Panasonic Lumix G X Vario 12-35mm F2.8",
    "Lumix G X Vario 12-35mm F2.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgxvario35100mmf28",
@@ -857,7 +919,8 @@
    "Panasonic Lumix G X Vario 35-100mm F2.8",
    "Panasonic Lumix G X Vario 35-100mm F2.8",
    "Lumix G X Vario 35-100mm F2.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgxvario35100mmf28ii",
@@ -871,7 +934,8 @@
    "Panasonic Lumix G X Vario 35-100mm F2.8 II",
    "Panasonic Lumix G X Vario 35-100mm F2.8",
    "Lumix G X Vario 35-100mm F2.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario35100mmf456",
@@ -885,7 +949,8 @@
    "Panasonic Lumix G Vario 35-100mm F4-5.6",
    "Panasonic Lumix G Vario 35-100mm F4-5.6",
    "Lumix G Vario 35-100mm F4-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgxvariopz45175mmf456",
@@ -899,7 +964,8 @@
    "Panasonic Lumix G X Vario PZ 45-175mm F4-5.6",
    "Panasonic Lumix G X Vario PZ 45-175mm F4-5.6",
    "Lumix G X Vario PZ 45-175mm F4-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario45150mmf456",
@@ -913,7 +979,8 @@
    "Panasonic Lumix G Vario 45-150mm F4-5.6",
    "Panasonic Lumix G Vario 45-150mm F4-5.6",
    "Lumix G Vario 45-150mm F4-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario1232mmf3556",
@@ -927,7 +994,8 @@
    "Panasonic Lumix G Vario 12-32mm F3.5-5.6",
    "Panasonic Lumix G Vario 12-32mm F3.5-5.6",
    "Lumix G Vario 12-32mm F3.5-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgvario1260mmf3556",
@@ -941,7 +1009,8 @@
    "Panasonic Lumix G Vario 12-60mm F3.5-5.6",
    "Panasonic Lumix G Vario 12-60mm F3.5-5.6",
    "Lumix G Vario 12-60mm F3.5-5.6"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixg25mmf17",
@@ -955,7 +1024,8 @@
    "Panasonic Lumix G 25mm F1.7",
    "Panasonic Lumix G 25mm F1.7",
    "Lumix G 25mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixg425mmf17",
@@ -969,7 +1039,8 @@
    "Panasonic Lumix G 42.5mm F1.7",
    "Panasonic Lumix G 42.5mm F1.7",
    "Lumix G 42.5mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixgmacro30mmf28",
@@ -983,7 +1054,8 @@
    "Panasonic Lumix G Macro 30mm F2.8",
    "Panasonic Lumix G Macro 30mm F2.8",
    "Lumix G Macro 30mm F2.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-lumixg9mmf17",
@@ -997,7 +1069,8 @@
    "Panasonic Lumix G 9mm F1.7",
    "Panasonic Lumix G 9mm F1.7",
    "Lumix G 9mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgsummilux15mmf17",
@@ -1011,7 +1084,8 @@
    "Panasonic Leica DG Summilux 15mm F1.7",
    "Panasonic Leica DG Summilux 15mm F1.7",
    "Leica DG Summilux 15mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgsummilux12mmf14",
@@ -1025,7 +1099,8 @@
    "Panasonic Leica DG Summilux 12mm F1.4",
    "Panasonic Leica DG Summilux 12mm F1.4",
    "Leica DG Summilux 12mm F1.4"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgsummilux9mmf17",
@@ -1039,7 +1114,8 @@
    "Panasonic Leica DG Summilux 9mm F1.7",
    "Panasonic Leica DG Summilux 9mm F1.7",
    "Leica DG Summilux 9mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgnocticron425mmf12",
@@ -1053,7 +1129,8 @@
    "Panasonic Leica DG Nocticron 42.5mm F1.2",
    "Panasonic Leica DG Nocticron 42.5mm F1.2",
    "Leica DG Nocticron 42.5mm F1.2"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgvarioelmar100400mmf463",
@@ -1067,7 +1144,8 @@
    "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3",
    "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3",
    "Leica DG Vario-Elmar 100-400mm F4-6.3"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgvarioelmar100400mmf463ii",
@@ -1081,7 +1159,8 @@
    "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3 II",
    "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3",
    "Leica DG Vario-Elmar 100-400mm F4-6.3"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgvarioelmarit1260mmf284",
@@ -1095,7 +1174,8 @@
    "Panasonic Leica DG Vario-Elmarit 12-60mm F2.8-4",
    "Panasonic Leica DG Vario-Elmarit 12-60mm F2.8-4",
    "Leica DG Vario-Elmarit 12-60mm F2.8-4"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgvarioelmarit818mmf284",
@@ -1109,7 +1189,8 @@
    "Panasonic Leica DG Vario-Elmarit 8-18mm F2.8-4",
    "Panasonic Leica DG Vario-Elmarit 8-18mm F2.8-4",
    "Leica DG Vario-Elmarit 8-18mm F2.8-4"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgvarioelmarit50200mmf284",
@@ -1123,7 +1204,8 @@
    "Panasonic Leica DG Vario-Elmarit 50-200mm F2.8-4",
    "Panasonic Leica DG Vario-Elmarit 50-200mm F2.8-4",
    "Leica DG Vario-Elmarit 50-200mm F2.8-4"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgelmarit200mmf28",
@@ -1137,7 +1219,8 @@
    "Panasonic Leica DG Elmarit 200mm F2.8",
    "Panasonic Leica DG Elmarit 200mm F2.8",
    "Leica DG Elmarit 200mm F2.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgvariosummilux1025mmf17",
@@ -1151,7 +1234,8 @@
    "Panasonic Leica DG Vario-Summilux 10-25mm F1.7",
    "Panasonic Leica DG Vario-Summilux 10-25mm F1.7",
    "Leica DG Vario-Summilux 10-25mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgvariosummilux2550mmf17",
@@ -1165,7 +1249,8 @@
    "Panasonic Leica DG Vario-Summilux 25-50mm F1.7",
    "Panasonic Leica DG Vario-Summilux 25-50mm F1.7",
    "Leica DG Vario-Summilux 25-50mm F1.7"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "lens-leicadgvarioelmarit1235mmf28",
@@ -1179,7 +1264,8 @@
    "Panasonic Leica DG Vario-Elmarit 12-35mm F2.8",
    "Panasonic Leica DG Vario-Elmarit 12-35mm F2.8",
    "Leica DG Vario-Elmarit 12-35mm F2.8"
-  ]
+  ],
+  "group": "panasonic-lens"
  },
  {
   "id": "cam-iphone",
@@ -1192,7 +1278,8 @@
   "queries": [
    "iPhone back",
    "iPhone"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone",
@@ -1206,7 +1293,8 @@
    "iPhone camera",
    "iPhone rear camera",
    "iPhone back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone3g",
@@ -1219,7 +1307,8 @@
   "queries": [
    "iPhone 3G back",
    "iPhone 3G"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone3g",
@@ -1233,7 +1322,8 @@
    "iPhone 3G camera",
    "iPhone 3G rear camera",
    "iPhone 3G back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone3gs",
@@ -1246,7 +1336,8 @@
   "queries": [
    "iPhone 3GS back",
    "iPhone 3GS"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone3gs",
@@ -1260,7 +1351,8 @@
    "iPhone 3GS camera",
    "iPhone 3GS rear camera",
    "iPhone 3GS back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone4",
@@ -1273,7 +1365,8 @@
   "queries": [
    "iPhone 4 back",
    "iPhone 4"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone4",
@@ -1287,7 +1380,8 @@
    "iPhone 4 camera",
    "iPhone 4 rear camera",
    "iPhone 4 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone4s",
@@ -1300,7 +1394,8 @@
   "queries": [
    "iPhone 4S back",
    "iPhone 4S"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone4s",
@@ -1314,7 +1409,8 @@
    "iPhone 4S camera",
    "iPhone 4S rear camera",
    "iPhone 4S back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone5",
@@ -1327,7 +1423,8 @@
   "queries": [
    "iPhone 5 back",
    "iPhone 5"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone5",
@@ -1341,7 +1438,8 @@
    "iPhone 5 camera",
    "iPhone 5 rear camera",
    "iPhone 5 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone5c",
@@ -1354,7 +1452,8 @@
   "queries": [
    "iPhone 5c back",
    "iPhone 5c"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone5c",
@@ -1368,7 +1467,8 @@
    "iPhone 5c camera",
    "iPhone 5c rear camera",
    "iPhone 5c back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone5s",
@@ -1381,7 +1481,8 @@
   "queries": [
    "iPhone 5s back",
    "iPhone 5s"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone5s",
@@ -1395,7 +1496,8 @@
    "iPhone 5s camera",
    "iPhone 5s rear camera",
    "iPhone 5s back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone6",
@@ -1408,7 +1510,8 @@
   "queries": [
    "iPhone 6 back",
    "iPhone 6"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone6",
@@ -1422,7 +1525,8 @@
    "iPhone 6 camera",
    "iPhone 6 rear camera",
    "iPhone 6 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone6plus",
@@ -1435,7 +1539,8 @@
   "queries": [
    "iPhone 6 Plus back",
    "iPhone 6 Plus"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone6plus",
@@ -1449,7 +1554,8 @@
    "iPhone 6 Plus camera",
    "iPhone 6 Plus rear camera",
    "iPhone 6 Plus back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone6s",
@@ -1462,7 +1568,8 @@
   "queries": [
    "iPhone 6s back",
    "iPhone 6s"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone6s",
@@ -1476,7 +1583,8 @@
    "iPhone 6s camera",
    "iPhone 6s rear camera",
    "iPhone 6s back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone6splus",
@@ -1489,7 +1597,8 @@
   "queries": [
    "iPhone 6s Plus back",
    "iPhone 6s Plus"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone6splus",
@@ -1503,7 +1612,8 @@
    "iPhone 6s Plus camera",
    "iPhone 6s Plus rear camera",
    "iPhone 6s Plus back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphonese",
@@ -1516,7 +1626,8 @@
   "queries": [
    "iPhone SE back",
    "iPhone SE"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphonese",
@@ -1530,7 +1641,8 @@
    "iPhone SE camera",
    "iPhone SE rear camera",
    "iPhone SE back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone7",
@@ -1543,7 +1655,8 @@
   "queries": [
    "iPhone 7 back",
    "iPhone 7"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone7",
@@ -1557,7 +1670,8 @@
    "iPhone 7 camera",
    "iPhone 7 rear camera",
    "iPhone 7 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone7plus",
@@ -1570,7 +1684,8 @@
   "queries": [
    "iPhone 7 Plus back",
    "iPhone 7 Plus"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone7plus",
@@ -1584,7 +1699,8 @@
    "iPhone 7 Plus camera",
    "iPhone 7 Plus rear camera",
    "iPhone 7 Plus back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone8",
@@ -1597,7 +1713,8 @@
   "queries": [
    "iPhone 8 back",
    "iPhone 8"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone8",
@@ -1611,7 +1728,8 @@
    "iPhone 8 camera",
    "iPhone 8 rear camera",
    "iPhone 8 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone8plus",
@@ -1624,7 +1742,8 @@
   "queries": [
    "iPhone 8 Plus back",
    "iPhone 8 Plus"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone8plus",
@@ -1638,7 +1757,8 @@
    "iPhone 8 Plus camera",
    "iPhone 8 Plus rear camera",
    "iPhone 8 Plus back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphonex",
@@ -1651,7 +1771,8 @@
   "queries": [
    "iPhone X back",
    "iPhone X"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphonex",
@@ -1665,7 +1786,8 @@
    "iPhone X camera",
    "iPhone X rear camera",
    "iPhone X back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphonexr",
@@ -1678,7 +1800,8 @@
   "queries": [
    "iPhone XR back",
    "iPhone XR"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphonexr",
@@ -1692,7 +1815,8 @@
    "iPhone XR camera",
    "iPhone XR rear camera",
    "iPhone XR back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphonexs",
@@ -1705,7 +1829,8 @@
   "queries": [
    "iPhone XS back",
    "iPhone XS"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphonexs",
@@ -1719,7 +1844,8 @@
    "iPhone XS camera",
    "iPhone XS rear camera",
    "iPhone XS back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphonexsmax",
@@ -1732,7 +1858,8 @@
   "queries": [
    "iPhone XS Max back",
    "iPhone XS Max"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphonexsmax",
@@ -1746,7 +1873,8 @@
    "iPhone XS Max camera",
    "iPhone XS Max rear camera",
    "iPhone XS Max back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone11",
@@ -1759,7 +1887,8 @@
   "queries": [
    "iPhone 11 back",
    "iPhone 11"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone11",
@@ -1773,7 +1902,8 @@
    "iPhone 11 camera",
    "iPhone 11 rear camera",
    "iPhone 11 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone11pro",
@@ -1786,7 +1916,8 @@
   "queries": [
    "iPhone 11 Pro back",
    "iPhone 11 Pro"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone11pro",
@@ -1800,7 +1931,8 @@
    "iPhone 11 Pro camera",
    "iPhone 11 Pro rear camera",
    "iPhone 11 Pro back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone11promax",
@@ -1813,7 +1945,8 @@
   "queries": [
    "iPhone 11 Pro Max back",
    "iPhone 11 Pro Max"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone11promax",
@@ -1827,7 +1960,8 @@
    "iPhone 11 Pro Max camera",
    "iPhone 11 Pro Max rear camera",
    "iPhone 11 Pro Max back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphonese2ndgeneration",
@@ -1840,7 +1974,8 @@
   "queries": [
    "iPhone SE (2nd generation) back",
    "iPhone SE (2nd generation)"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphonese2ndgeneration",
@@ -1854,7 +1989,8 @@
    "iPhone SE (2nd generation) camera",
    "iPhone SE (2nd generation) rear camera",
    "iPhone SE (2nd generation) back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone12mini",
@@ -1867,7 +2003,8 @@
   "queries": [
    "iPhone 12 mini back",
    "iPhone 12 mini"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone12mini",
@@ -1881,7 +2018,8 @@
    "iPhone 12 mini camera",
    "iPhone 12 mini rear camera",
    "iPhone 12 mini back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone12",
@@ -1894,7 +2032,8 @@
   "queries": [
    "iPhone 12 back",
    "iPhone 12"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone12",
@@ -1908,7 +2047,8 @@
    "iPhone 12 camera",
    "iPhone 12 rear camera",
    "iPhone 12 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone12pro",
@@ -1921,7 +2061,8 @@
   "queries": [
    "iPhone 12 Pro back",
    "iPhone 12 Pro"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone12pro",
@@ -1935,7 +2076,8 @@
    "iPhone 12 Pro camera",
    "iPhone 12 Pro rear camera",
    "iPhone 12 Pro back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone12promax",
@@ -1948,7 +2090,8 @@
   "queries": [
    "iPhone 12 Pro Max back",
    "iPhone 12 Pro Max"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone12promax",
@@ -1962,7 +2105,8 @@
    "iPhone 12 Pro Max camera",
    "iPhone 12 Pro Max rear camera",
    "iPhone 12 Pro Max back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone13mini",
@@ -1975,7 +2119,8 @@
   "queries": [
    "iPhone 13 mini back",
    "iPhone 13 mini"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone13mini",
@@ -1989,7 +2134,8 @@
    "iPhone 13 mini camera",
    "iPhone 13 mini rear camera",
    "iPhone 13 mini back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone13",
@@ -2002,7 +2148,8 @@
   "queries": [
    "iPhone 13 back",
    "iPhone 13"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone13",
@@ -2016,7 +2163,8 @@
    "iPhone 13 camera",
    "iPhone 13 rear camera",
    "iPhone 13 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone13pro",
@@ -2029,7 +2177,8 @@
   "queries": [
    "iPhone 13 Pro back",
    "iPhone 13 Pro"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone13pro",
@@ -2043,7 +2192,8 @@
    "iPhone 13 Pro camera",
    "iPhone 13 Pro rear camera",
    "iPhone 13 Pro back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone13promax",
@@ -2056,7 +2206,8 @@
   "queries": [
    "iPhone 13 Pro Max back",
    "iPhone 13 Pro Max"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone13promax",
@@ -2070,7 +2221,8 @@
    "iPhone 13 Pro Max camera",
    "iPhone 13 Pro Max rear camera",
    "iPhone 13 Pro Max back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphonese3rdgeneration",
@@ -2083,7 +2235,8 @@
   "queries": [
    "iPhone SE (3rd generation) back",
    "iPhone SE (3rd generation)"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphonese3rdgeneration",
@@ -2097,7 +2250,8 @@
    "iPhone SE (3rd generation) camera",
    "iPhone SE (3rd generation) rear camera",
    "iPhone SE (3rd generation) back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone14",
@@ -2110,7 +2264,8 @@
   "queries": [
    "iPhone 14 back",
    "iPhone 14"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone14",
@@ -2124,7 +2279,8 @@
    "iPhone 14 camera",
    "iPhone 14 rear camera",
    "iPhone 14 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone14plus",
@@ -2137,7 +2293,8 @@
   "queries": [
    "iPhone 14 Plus back",
    "iPhone 14 Plus"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone14plus",
@@ -2151,7 +2308,8 @@
    "iPhone 14 Plus camera",
    "iPhone 14 Plus rear camera",
    "iPhone 14 Plus back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone14pro",
@@ -2164,7 +2322,8 @@
   "queries": [
    "iPhone 14 Pro back",
    "iPhone 14 Pro"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone14pro",
@@ -2178,7 +2337,8 @@
    "iPhone 14 Pro camera",
    "iPhone 14 Pro rear camera",
    "iPhone 14 Pro back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone14promax",
@@ -2191,7 +2351,8 @@
   "queries": [
    "iPhone 14 Pro Max back",
    "iPhone 14 Pro Max"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone14promax",
@@ -2205,7 +2366,8 @@
    "iPhone 14 Pro Max camera",
    "iPhone 14 Pro Max rear camera",
    "iPhone 14 Pro Max back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone15",
@@ -2218,7 +2380,8 @@
   "queries": [
    "iPhone 15 back",
    "iPhone 15"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone15",
@@ -2232,7 +2395,8 @@
    "iPhone 15 camera",
    "iPhone 15 rear camera",
    "iPhone 15 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone15plus",
@@ -2245,7 +2409,8 @@
   "queries": [
    "iPhone 15 Plus back",
    "iPhone 15 Plus"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone15plus",
@@ -2259,7 +2424,8 @@
    "iPhone 15 Plus camera",
    "iPhone 15 Plus rear camera",
    "iPhone 15 Plus back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone15pro",
@@ -2272,7 +2438,8 @@
   "queries": [
    "iPhone 15 Pro back",
    "iPhone 15 Pro"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone15pro",
@@ -2286,7 +2453,8 @@
    "iPhone 15 Pro camera",
    "iPhone 15 Pro rear camera",
    "iPhone 15 Pro back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone15promax",
@@ -2299,7 +2467,8 @@
   "queries": [
    "iPhone 15 Pro Max back",
    "iPhone 15 Pro Max"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone15promax",
@@ -2313,7 +2482,8 @@
    "iPhone 15 Pro Max camera",
    "iPhone 15 Pro Max rear camera",
    "iPhone 15 Pro Max back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone16",
@@ -2326,7 +2496,8 @@
   "queries": [
    "iPhone 16 back",
    "iPhone 16"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone16",
@@ -2340,7 +2511,8 @@
    "iPhone 16 camera",
    "iPhone 16 rear camera",
    "iPhone 16 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone16plus",
@@ -2353,7 +2525,8 @@
   "queries": [
    "iPhone 16 Plus back",
    "iPhone 16 Plus"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone16plus",
@@ -2367,7 +2540,8 @@
    "iPhone 16 Plus camera",
    "iPhone 16 Plus rear camera",
    "iPhone 16 Plus back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone16pro",
@@ -2380,7 +2554,8 @@
   "queries": [
    "iPhone 16 Pro back",
    "iPhone 16 Pro"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone16pro",
@@ -2394,7 +2569,8 @@
    "iPhone 16 Pro camera",
    "iPhone 16 Pro rear camera",
    "iPhone 16 Pro back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone16promax",
@@ -2407,7 +2583,8 @@
   "queries": [
    "iPhone 16 Pro Max back",
    "iPhone 16 Pro Max"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone16promax",
@@ -2421,7 +2598,8 @@
    "iPhone 16 Pro Max camera",
    "iPhone 16 Pro Max rear camera",
    "iPhone 16 Pro Max back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone16e",
@@ -2434,7 +2612,8 @@
   "queries": [
    "iPhone 16e back",
    "iPhone 16e"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone16e",
@@ -2448,7 +2627,8 @@
    "iPhone 16e camera",
    "iPhone 16e rear camera",
    "iPhone 16e back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone17",
@@ -2461,7 +2641,8 @@
   "queries": [
    "iPhone 17 back",
    "iPhone 17"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone17",
@@ -2475,7 +2656,8 @@
    "iPhone 17 camera",
    "iPhone 17 rear camera",
    "iPhone 17 back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphoneair",
@@ -2488,7 +2670,8 @@
   "queries": [
    "iPhone Air back",
    "iPhone Air"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphoneair",
@@ -2502,7 +2685,8 @@
    "iPhone Air camera",
    "iPhone Air rear camera",
    "iPhone Air back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone17pro",
@@ -2515,7 +2699,8 @@
   "queries": [
    "iPhone 17 Pro back",
    "iPhone 17 Pro"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone17pro",
@@ -2529,7 +2714,8 @@
    "iPhone 17 Pro camera",
    "iPhone 17 Pro rear camera",
    "iPhone 17 Pro back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-iphone17promax",
@@ -2542,7 +2728,8 @@
   "queries": [
    "iPhone 17 Pro Max back",
    "iPhone 17 Pro Max"
-  ]
+  ],
+  "group": "iphone"
  },
  {
   "id": "phonelens-iphone17promax",
@@ -2556,7 +2743,8 @@
    "iPhone 17 Pro Max camera",
    "iPhone 17 Pro Max rear camera",
    "iPhone 17 Pro Max back"
-  ]
+  ],
+  "group": "iphone-lens"
  },
  {
   "id": "cam-canoneos1dxmarkii",
@@ -2568,7 +2756,8 @@
   ],
   "queries": [
    "Canon EOS-1D X Mark II"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos1dxmarkiii",
@@ -2580,7 +2769,8 @@
   ],
   "queries": [
    "Canon EOS-1D X Mark III"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr1",
@@ -2592,7 +2782,8 @@
   ],
   "queries": [
    "Canon EOS R1"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr3",
@@ -2604,7 +2795,8 @@
   ],
   "queries": [
    "Canon EOS R3"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr5",
@@ -2616,7 +2808,8 @@
   ],
   "queries": [
    "Canon EOS R5"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr5markii",
@@ -2628,7 +2821,8 @@
   ],
   "queries": [
    "Canon EOS R5 Mark II"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr6",
@@ -2640,7 +2834,8 @@
   ],
   "queries": [
    "Canon EOS R6"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr6markii",
@@ -2652,7 +2847,8 @@
   ],
   "queries": [
    "Canon EOS R6 Mark II"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr6markiii",
@@ -2664,7 +2860,8 @@
   ],
   "queries": [
    "Canon EOS R6 Mark III"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr",
@@ -2676,7 +2873,8 @@
   ],
   "queries": [
    "Canon EOS R"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosrp",
@@ -2688,7 +2886,8 @@
   ],
   "queries": [
    "Canon EOS RP"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr8",
@@ -2700,7 +2899,8 @@
   ],
   "queries": [
    "Canon EOS R8"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr7",
@@ -2712,7 +2912,8 @@
   ],
   "queries": [
    "Canon EOS R7"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr10",
@@ -2724,7 +2925,8 @@
   ],
   "queries": [
    "Canon EOS R10"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr50",
@@ -2736,7 +2938,8 @@
   ],
   "queries": [
    "Canon EOS R50"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr100",
@@ -2748,7 +2951,8 @@
   ],
   "queries": [
    "Canon EOS R100"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosr50v",
@@ -2760,7 +2964,8 @@
   ],
   "queries": [
    "Canon EOS R50 V"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos5dmarkiv",
@@ -2772,7 +2977,8 @@
   ],
   "queries": [
    "Canon EOS 5D Mark IV"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos6dmarkii",
@@ -2784,7 +2990,8 @@
   ],
   "queries": [
    "Canon EOS 6D Mark II"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos90d",
@@ -2796,7 +3003,8 @@
   ],
   "queries": [
    "Canon EOS 90D"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos80d",
@@ -2808,7 +3016,8 @@
   ],
   "queries": [
    "Canon EOS 80D"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos77d",
@@ -2821,7 +3030,8 @@
   ],
   "queries": [
    "Canon EOS 77D"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos800d",
@@ -2835,7 +3045,8 @@
   ],
   "queries": [
    "Canon EOS 800D"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos850d",
@@ -2849,7 +3060,8 @@
   ],
   "queries": [
    "Canon EOS 850D"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos250d",
@@ -2863,7 +3075,8 @@
   ],
   "queries": [
    "Canon EOS 250D"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneos2000d",
@@ -2877,7 +3090,8 @@
   ],
   "queries": [
    "Canon EOS 2000D"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosm5",
@@ -2889,7 +3103,8 @@
   ],
   "queries": [
    "Canon EOS M5"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosm6",
@@ -2901,7 +3116,8 @@
   ],
   "queries": [
    "Canon EOS M6"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosm6markii",
@@ -2913,7 +3129,8 @@
   ],
   "queries": [
    "Canon EOS M6 Mark II"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosm50",
@@ -2926,7 +3143,8 @@
   ],
   "queries": [
    "Canon EOS M50"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosm50markii",
@@ -2939,7 +3157,8 @@
   ],
   "queries": [
    "Canon EOS M50 Mark II"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosm200",
@@ -2951,7 +3170,8 @@
   ],
   "queries": [
    "Canon EOS M200"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canoneosm100",
@@ -2963,7 +3183,8 @@
   ],
   "queries": [
    "Canon EOS M100"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canonpowershotg7xmarkii",
@@ -2975,7 +3196,8 @@
   ],
   "queries": [
    "Canon PowerShot G7 X Mark II"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canonpowershotg7xmarkiii",
@@ -2987,7 +3209,8 @@
   ],
   "queries": [
    "Canon PowerShot G7 X Mark III"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canonpowershotg5xmarkii",
@@ -2999,7 +3222,8 @@
   ],
   "queries": [
    "Canon PowerShot G5 X Mark II"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-canonpowershotg1xmarkiii",
@@ -3011,7 +3235,8 @@
   ],
   "queries": [
    "Canon PowerShot G1 X Mark III"
-  ]
+  ],
+  "group": "canon"
  },
  {
   "id": "cam-nikonz9",
@@ -3023,7 +3248,8 @@
   ],
   "queries": [
    "Nikon Z 9"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz8",
@@ -3035,7 +3261,8 @@
   ],
   "queries": [
    "Nikon Z 8"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz7",
@@ -3047,7 +3274,8 @@
   ],
   "queries": [
    "Nikon Z 7"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz7ii",
@@ -3059,7 +3287,8 @@
   ],
   "queries": [
    "Nikon Z 7II"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz6",
@@ -3071,7 +3300,8 @@
   ],
   "queries": [
    "Nikon Z 6"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz6ii",
@@ -3083,7 +3313,8 @@
   ],
   "queries": [
    "Nikon Z 6II"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz6iii",
@@ -3095,7 +3326,8 @@
   ],
   "queries": [
    "Nikon Z 6III"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz5",
@@ -3107,7 +3339,8 @@
   ],
   "queries": [
    "Nikon Z 5"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz5ii",
@@ -3119,7 +3352,8 @@
   ],
   "queries": [
    "Nikon Z5II"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonzf",
@@ -3131,7 +3365,8 @@
   ],
   "queries": [
    "Nikon Z f"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonzfc",
@@ -3143,7 +3378,8 @@
   ],
   "queries": [
    "Nikon Z fc"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz50",
@@ -3155,7 +3391,8 @@
   ],
   "queries": [
    "Nikon Z 50"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz50ii",
@@ -3167,7 +3404,8 @@
   ],
   "queries": [
    "Nikon Z50II"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikonz30",
@@ -3179,7 +3417,8 @@
   ],
   "queries": [
    "Nikon Z 30"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikond850",
@@ -3191,7 +3430,8 @@
   ],
   "queries": [
    "Nikon D850"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikond780",
@@ -3203,7 +3443,8 @@
   ],
   "queries": [
    "Nikon D780"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikond500",
@@ -3215,7 +3456,8 @@
   ],
   "queries": [
    "Nikon D500"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikond7500",
@@ -3227,7 +3469,8 @@
   ],
   "queries": [
    "Nikon D7500"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikond5600",
@@ -3239,7 +3482,8 @@
   ],
   "queries": [
    "Nikon D5600"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikond3500",
@@ -3251,7 +3495,8 @@
   ],
   "queries": [
    "Nikon D3500"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikond6",
@@ -3263,7 +3508,8 @@
   ],
   "queries": [
    "Nikon D6"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikond5",
@@ -3275,7 +3521,8 @@
   ],
   "queries": [
    "Nikon D5"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikoncoolpixp1000",
@@ -3287,7 +3534,8 @@
   ],
   "queries": [
    "Nikon Coolpix P1000"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-nikoncoolpixp950",
@@ -3299,7 +3547,8 @@
   ],
   "queries": [
    "Nikon Coolpix P950"
-  ]
+  ],
+  "group": "nikon"
  },
  {
   "id": "cam-sonyalpha1",
@@ -3311,7 +3560,8 @@
   ],
   "queries": [
    "Sony Alpha 1"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha1ii",
@@ -3323,7 +3573,8 @@
   ],
   "queries": [
    "Sony Alpha 1 II"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha9",
@@ -3335,7 +3586,8 @@
   ],
   "queries": [
    "Sony Alpha 9"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha9ii",
@@ -3347,7 +3599,8 @@
   ],
   "queries": [
    "Sony Alpha 9 II"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha9iii",
@@ -3359,7 +3612,8 @@
   ],
   "queries": [
    "Sony Alpha 9 III"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7iii",
@@ -3371,7 +3625,8 @@
   ],
   "queries": [
    "Sony Alpha 7 III"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7iv",
@@ -3383,7 +3638,8 @@
   ],
   "queries": [
    "Sony Alpha 7 IV"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7v",
@@ -3395,7 +3651,8 @@
   ],
   "queries": [
    "Sony Alpha 7 V"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7riii",
@@ -3408,7 +3665,8 @@
   ],
   "queries": [
    "Sony Alpha 7R III"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7riv",
@@ -3421,7 +3679,8 @@
   ],
   "queries": [
    "Sony Alpha 7R IV"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7rv",
@@ -3433,7 +3692,8 @@
   ],
   "queries": [
    "Sony Alpha 7R V"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7siii",
@@ -3445,7 +3705,8 @@
   ],
   "queries": [
    "Sony Alpha 7S III"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7c",
@@ -3457,7 +3718,8 @@
   ],
   "queries": [
    "Sony Alpha 7C"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7cii",
@@ -3469,7 +3731,8 @@
   ],
   "queries": [
    "Sony Alpha 7C II"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha7cr",
@@ -3481,7 +3744,8 @@
   ],
   "queries": [
    "Sony Alpha 7CR"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha6100",
@@ -3493,7 +3757,8 @@
   ],
   "queries": [
    "Sony Alpha 6100"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha6300",
@@ -3505,7 +3770,8 @@
   ],
   "queries": [
    "Sony Alpha 6300"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha6400",
@@ -3517,7 +3783,8 @@
   ],
   "queries": [
    "Sony Alpha 6400"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha6500",
@@ -3529,7 +3796,8 @@
   ],
   "queries": [
    "Sony Alpha 6500"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha6600",
@@ -3541,7 +3809,8 @@
   ],
   "queries": [
    "Sony Alpha 6600"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyalpha6700",
@@ -3553,7 +3822,8 @@
   ],
   "queries": [
    "Sony Alpha 6700"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyzve10",
@@ -3565,7 +3835,8 @@
   ],
   "queries": [
    "Sony ZV-E10"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyzve10ii",
@@ -3577,7 +3848,8 @@
   ],
   "queries": [
    "Sony ZV-E10 II"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyzve1",
@@ -3589,7 +3861,8 @@
   ],
   "queries": [
    "Sony ZV-E1"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyzv1",
@@ -3601,7 +3874,8 @@
   ],
   "queries": [
    "Sony ZV-1"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyzv1ii",
@@ -3613,7 +3887,8 @@
   ],
   "queries": [
    "Sony ZV-1 II"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyzv1f",
@@ -3625,7 +3900,8 @@
   ],
   "queries": [
    "Sony ZV-1F"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyrx100v",
@@ -3638,7 +3914,8 @@
   ],
   "queries": [
    "Sony RX100 V"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyrx100vi",
@@ -3650,7 +3927,8 @@
   ],
   "queries": [
    "Sony RX100 VI"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyrx100vii",
@@ -3662,7 +3940,8 @@
   ],
   "queries": [
    "Sony RX100 VII"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyrx10iv",
@@ -3674,7 +3953,8 @@
   ],
   "queries": [
    "Sony RX10 IV"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-sonyrx1riii",
@@ -3686,7 +3966,8 @@
   ],
   "queries": [
    "Sony RX1R III"
-  ]
+  ],
+  "group": "sony"
  },
  {
   "id": "cam-fujifilmxt2",
@@ -3698,7 +3979,8 @@
   ],
   "queries": [
    "Fujifilm X-T2"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt3",
@@ -3710,7 +3992,8 @@
   ],
   "queries": [
    "Fujifilm X-T3"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt4",
@@ -3722,7 +4005,8 @@
   ],
   "queries": [
    "Fujifilm X-T4"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt5",
@@ -3734,7 +4018,8 @@
   ],
   "queries": [
    "Fujifilm X-T5"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt20",
@@ -3746,7 +4031,8 @@
   ],
   "queries": [
    "Fujifilm X-T20"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt30",
@@ -3758,7 +4044,8 @@
   ],
   "queries": [
    "Fujifilm X-T30"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt30ii",
@@ -3770,7 +4057,8 @@
   ],
   "queries": [
    "Fujifilm X-T30 II"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt50",
@@ -3782,7 +4070,8 @@
   ],
   "queries": [
    "Fujifilm X-T50"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt100",
@@ -3794,7 +4083,8 @@
   ],
   "queries": [
    "Fujifilm X-T100"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxt200",
@@ -3806,7 +4096,8 @@
   ],
   "queries": [
    "Fujifilm X-T200"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxh1",
@@ -3818,7 +4109,8 @@
   ],
   "queries": [
    "Fujifilm X-H1"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxh2",
@@ -3830,7 +4122,8 @@
   ],
   "queries": [
    "Fujifilm X-H2"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxh2s",
@@ -3842,7 +4135,8 @@
   ],
   "queries": [
    "Fujifilm X-H2S"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxpro2",
@@ -3854,7 +4148,8 @@
   ],
   "queries": [
    "Fujifilm X-Pro2"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxpro3",
@@ -3866,7 +4161,8 @@
   ],
   "queries": [
    "Fujifilm X-Pro3"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxe3",
@@ -3878,7 +4174,8 @@
   ],
   "queries": [
    "Fujifilm X-E3"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxe4",
@@ -3890,7 +4187,8 @@
   ],
   "queries": [
    "Fujifilm X-E4"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxe5",
@@ -3902,7 +4200,8 @@
   ],
   "queries": [
    "Fujifilm X-E5"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxs10",
@@ -3914,7 +4213,8 @@
   ],
   "queries": [
    "Fujifilm X-S10"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxs20",
@@ -3926,7 +4226,8 @@
   ],
   "queries": [
    "Fujifilm X-S20"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxm5",
@@ -3938,7 +4239,8 @@
   ],
   "queries": [
    "Fujifilm X-M5"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxa5",
@@ -3950,7 +4252,8 @@
   ],
   "queries": [
    "Fujifilm X-A5"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmxa7",
@@ -3962,7 +4265,8 @@
   ],
   "queries": [
    "Fujifilm X-A7"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmx100f",
@@ -3974,7 +4278,8 @@
   ],
   "queries": [
    "Fujifilm X100F"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmx100v",
@@ -3986,7 +4291,8 @@
   ],
   "queries": [
    "Fujifilm X100V"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmx100vi",
@@ -3998,7 +4304,8 @@
   ],
   "queries": [
    "Fujifilm X100VI"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmgfx50s",
@@ -4010,7 +4317,8 @@
   ],
   "queries": [
    "Fujifilm GFX 50S"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmgfx50r",
@@ -4022,7 +4330,8 @@
   ],
   "queries": [
    "Fujifilm GFX 50R"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmgfx100",
@@ -4034,7 +4343,8 @@
   ],
   "queries": [
    "Fujifilm GFX100"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmgfx100s",
@@ -4046,7 +4356,8 @@
   ],
   "queries": [
    "Fujifilm GFX100S"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmgfx100ii",
@@ -4058,7 +4369,8 @@
   ],
   "queries": [
    "Fujifilm GFX100 II"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmgfx100sii",
@@ -4070,7 +4382,8 @@
   ],
   "queries": [
    "Fujifilm GFX100S II"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-fujifilmgfx100rf",
@@ -4082,7 +4395,8 @@
   ],
   "queries": [
    "Fujifilm GFX100RF"
-  ]
+  ],
+  "group": "fujifilm"
  },
  {
   "id": "cam-omsystemom1",
@@ -4094,7 +4408,8 @@
   ],
   "queries": [
    "OM System OM-1"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-omsystemom1markii",
@@ -4106,7 +4421,8 @@
   ],
   "queries": [
    "OM System OM-1 Mark II"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-omsystemom3",
@@ -4118,7 +4434,8 @@
   ],
   "queries": [
    "OM System OM-3"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-omsystemom5",
@@ -4130,7 +4447,8 @@
   ],
   "queries": [
    "OM System OM-5"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympusomdem1markii",
@@ -4142,7 +4460,8 @@
   ],
   "queries": [
    "Olympus OM-D E-M1 Mark II"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympusomdem1markiii",
@@ -4154,7 +4473,8 @@
   ],
   "queries": [
    "Olympus OM-D E-M1 Mark III"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympusomdem1x",
@@ -4166,7 +4486,8 @@
   ],
   "queries": [
    "Olympus OM-D E-M1X"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympusomdem5markiii",
@@ -4178,7 +4499,8 @@
   ],
   "queries": [
    "Olympus OM-D E-M5 Mark III"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympusomdem10markiii",
@@ -4190,7 +4512,8 @@
   ],
   "queries": [
    "Olympus OM-D E-M10 Mark III"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympusomdem10markiv",
@@ -4202,7 +4525,8 @@
   ],
   "queries": [
    "Olympus OM-D E-M10 Mark IV"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympuspenf",
@@ -4214,7 +4538,8 @@
   ],
   "queries": [
    "Olympus PEN-F"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympuspenepl9",
@@ -4226,7 +4551,8 @@
   ],
   "queries": [
    "Olympus PEN E-PL9"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympuspenepl10",
@@ -4238,7 +4564,8 @@
   ],
   "queries": [
    "Olympus PEN E-PL10"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympuspenep7",
@@ -4250,7 +4577,8 @@
   ],
   "queries": [
    "Olympus PEN E-P7"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympustoughtg6",
@@ -4262,7 +4590,8 @@
   ],
   "queries": [
    "Olympus Tough TG-6"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-olympustoughtg7",
@@ -4274,7 +4603,8 @@
   ],
   "queries": [
    "Olympus Tough TG-7"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicaq2",
@@ -4286,7 +4616,8 @@
   ],
   "queries": [
    "Leica Q2"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicaq3",
@@ -4298,7 +4629,8 @@
   ],
   "queries": [
    "Leica Q3"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicaq343",
@@ -4310,7 +4642,8 @@
   ],
   "queries": [
    "Leica Q3 43"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicam10",
@@ -4322,7 +4655,8 @@
   ],
   "queries": [
    "Leica M10"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicam10r",
@@ -4334,7 +4668,8 @@
   ],
   "queries": [
    "Leica M10-R"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicam10p",
@@ -4346,7 +4681,8 @@
   ],
   "queries": [
    "Leica M10-P"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicam11",
@@ -4358,7 +4694,8 @@
   ],
   "queries": [
    "Leica M11"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicam11p",
@@ -4370,7 +4707,8 @@
   ],
   "queries": [
    "Leica M11-P"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicasl2",
@@ -4382,7 +4720,8 @@
   ],
   "queries": [
    "Leica SL2"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicasl2s",
@@ -4394,7 +4733,8 @@
   ],
   "queries": [
    "Leica SL2-S"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicasl3",
@@ -4406,7 +4746,8 @@
   ],
   "queries": [
    "Leica SL3"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicacl",
@@ -4418,7 +4759,8 @@
   ],
   "queries": [
    "Leica CL"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicadlux7",
@@ -4430,7 +4772,8 @@
   ],
   "queries": [
    "Leica D-Lux 7"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-leicadlux8",
@@ -4442,7 +4785,8 @@
   ],
   "queries": [
    "Leica D-Lux 8"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-ricohgriii",
@@ -4454,7 +4798,8 @@
   ],
   "queries": [
    "Ricoh GR III"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-ricohgriiix",
@@ -4466,7 +4811,8 @@
   ],
   "queries": [
    "Ricoh GR IIIx"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-ricohgriv",
@@ -4478,7 +4824,8 @@
   ],
   "queries": [
    "Ricoh GR IV"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-pentaxk1markii",
@@ -4490,7 +4837,8 @@
   ],
   "queries": [
    "Pentax K-1 Mark II"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-pentaxk3markiii",
@@ -4502,7 +4850,8 @@
   ],
   "queries": [
    "Pentax K-3 Mark III"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-pentaxkf",
@@ -4514,7 +4863,8 @@
   ],
   "queries": [
    "Pentax KF"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-pentaxk70",
@@ -4526,7 +4876,8 @@
   ],
   "queries": [
    "Pentax K-70"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-sigmafp",
@@ -4538,7 +4889,8 @@
   ],
   "queries": [
    "Sigma fp"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-sigmafpl",
@@ -4550,7 +4902,8 @@
   ],
   "queries": [
    "Sigma fp L"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-sigmabf",
@@ -4562,7 +4915,8 @@
   ],
   "queries": [
    "Sigma BF"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-hasselbladx1d50c",
@@ -4574,7 +4928,8 @@
   ],
   "queries": [
    "Hasselblad X1D-50c"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-hasselbladx1dii50c",
@@ -4586,7 +4941,8 @@
   ],
   "queries": [
    "Hasselblad X1D II 50C"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-hasselbladx2d100c",
@@ -4598,7 +4954,8 @@
   ],
   "queries": [
    "Hasselblad X2D 100C"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-hasselblad907x50c",
@@ -4610,7 +4967,8 @@
   ],
   "queries": [
    "Hasselblad 907X 50C"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-djimavic2pro",
@@ -4622,7 +4980,8 @@
   ],
   "queries": [
    "DJI Mavic 2 Pro"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-djimavic3",
@@ -4634,7 +4993,8 @@
   ],
   "queries": [
    "DJI Mavic 3"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-djimavicair2",
@@ -4646,7 +5006,8 @@
   ],
   "queries": [
    "DJI Mavic Air 2"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-djiair2s",
@@ -4658,7 +5019,8 @@
   ],
   "queries": [
    "DJI Air 2S"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-djimini2",
@@ -4670,7 +5032,8 @@
   ],
   "queries": [
    "DJI Mini 2"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-djimini3pro",
@@ -4682,7 +5045,8 @@
   ],
   "queries": [
    "DJI Mini 3 Pro"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-djimini4pro",
@@ -4694,7 +5058,8 @@
   ],
   "queries": [
    "DJI Mini 4 Pro"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-djiphantom4pro",
@@ -4706,7 +5071,8 @@
   ],
   "queries": [
    "DJI Phantom 4 Pro"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero5black",
@@ -4718,7 +5084,8 @@
   ],
   "queries": [
    "GoPro HERO5 Black"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero6black",
@@ -4730,7 +5097,8 @@
   ],
   "queries": [
    "GoPro HERO6 Black"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero7black",
@@ -4742,7 +5110,8 @@
   ],
   "queries": [
    "GoPro HERO7 Black"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero8black",
@@ -4754,7 +5123,8 @@
   ],
   "queries": [
    "GoPro HERO8 Black"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero9black",
@@ -4766,7 +5136,8 @@
   ],
   "queries": [
    "GoPro HERO9 Black"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero10black",
@@ -4778,7 +5149,8 @@
   ],
   "queries": [
    "GoPro HERO10 Black"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero11black",
@@ -4790,7 +5162,8 @@
   ],
   "queries": [
    "GoPro HERO11 Black"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero12black",
@@ -4802,7 +5175,8 @@
   ],
   "queries": [
    "GoPro HERO12 Black"
-  ]
+  ],
+  "group": "other"
  },
  {
   "id": "cam-goprohero13black",
@@ -4814,6 +5188,7 @@
   ],
   "queries": [
    "GoPro HERO13 Black"
-  ]
+  ],
+  "group": "other"
  }
 ]
