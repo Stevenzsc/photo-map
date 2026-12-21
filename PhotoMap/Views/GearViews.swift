@@ -18,8 +18,8 @@ struct GearScreen: View {
             List {
                 Section {
                     Picker("类型", selection: $kind) {
-                        Text("相机 \(store.cameras.count)").tag(GearStat.Kind.camera)
-                        Text("镜头 \(store.lenses.count)").tag(GearStat.Kind.lens)
+                        Text(L("相机 %@", String(store.cameras.count))).tag(GearStat.Kind.camera)
+                        Text(L("镜头 %@", String(store.lenses.count))).tag(GearStat.Kind.lens)
                     }
                     .pickerStyle(.segmented)
                     .listRowBackground(Color.clear)
@@ -35,7 +35,7 @@ struct GearScreen: View {
                 }
                 Section {
                     if list.isEmpty {
-                        Text(store.indexedCount == 0 ? "正在读取照片的相机和镜头信息…" : "没有找到器材")
+                        Text(store.indexedCount == 0 ? L("正在读取照片的相机和镜头信息…") : L("没有找到器材"))
                             .foregroundStyle(.secondary)
                     }
                     ForEach(list) { stat in
@@ -44,10 +44,10 @@ struct GearScreen: View {
                         }
                     }
                 } header: {
-                    Text(kind == .camera ? "按使用次数排序的相机" : "按使用次数排序的镜头")
+                    Text(kind == .camera ? L("按使用次数排序的相机") : L("按使用次数排序的镜头"))
                 }
             }
-            .searchable(text: $query, prompt: kind == .camera ? "搜索相机" : "搜索镜头")
+            .searchable(text: $query, prompt: kind == .camera ? L("搜索相机") : L("搜索镜头"))
             .navigationTitle("器材")
             .appDestinations()
         }
@@ -59,7 +59,7 @@ struct GearRow: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            stat.icon
+            GearPhotoView(stat: stat)
                 .frame(width: 66, height: 44)
             VStack(alignment: .leading, spacing: 2) {
                 Text(stat.name).font(.body.weight(.medium)).lineLimit(2)
@@ -76,7 +76,7 @@ struct GearRow: View {
 
     private var subtitle: String {
         let type = stat.kind == .camera ? stat.cameraKind.label : stat.lensKind.label
-        if let last = stat.lastDate { return "\(type) · 最近 \(Fmt.day(last))" }
+        if let last = stat.lastDate { return L("%@ · 最近 %@", type, Fmt.day(last)) }
         return type
     }
 }
@@ -95,7 +95,7 @@ struct GearDetailView: View {
                 VStack(spacing: 10) {
                     Group {
                         if let stat {
-                            stat.icon
+                            GearPhotoView(stat: stat)
                         } else if route.kind == .camera {
                             CameraIcon(kind: .unknown, brand: nil)
                         } else {
@@ -105,6 +105,10 @@ struct GearDetailView: View {
                     .frame(width: 210, height: 140)
                     .padding(12)
                     .background(Color(.secondarySystemBackground), in: RoundedRectangle(cornerRadius: 20))
+
+                    if let stat {
+                        GearPhotoCredit(stat: stat)
+                    }
 
                     Text(route.name).font(.title2.weight(.bold)).multilineTextAlignment(.center)
                     if let stat {
@@ -116,9 +120,9 @@ struct GearDetailView: View {
 
                 if let stat {
                     HStack(spacing: 8) {
-                        statCell("照片", Fmt.count(stat.count))
-                        statCell("首次使用", stat.firstDate.map(Fmt.month) ?? "-")
-                        statCell("最近使用", stat.lastDate.map(Fmt.month) ?? "-")
+                        statCell(L("照片"), Fmt.count(stat.count))
+                        statCell(L("首次使用"), stat.firstDate.map(Fmt.month) ?? "-")
+                        statCell(L("最近使用"), stat.lastDate.map(Fmt.month) ?? "-")
                     }
                 }
 
@@ -141,13 +145,13 @@ struct GearDetailView: View {
 
                 if !partners.isEmpty {
                     VStack(alignment: .leading, spacing: 6) {
-                        Text(route.kind == .camera ? "常搭配的镜头" : "用过这支镜头的相机").font(.headline)
+                        Text(route.kind == .camera ? L("常搭配的镜头") : L("用过这支镜头的相机")).font(.headline)
                         ForEach(partners, id: \.0) { pair in
                             NavigationLink(value: GearRoute(kind: route.kind == .camera ? .lens : .camera, name: pair.0)) {
                                 HStack {
                                     Text(pair.0).lineLimit(1)
                                     Spacer()
-                                    Text("\(Fmt.count(pair.1)) 张").foregroundStyle(.secondary).monospacedDigit()
+                                    Text(L("%@ 张", Fmt.count(pair.1))).foregroundStyle(.secondary).monospacedDigit()
                                     Image(systemName: "chevron.right").font(.caption).foregroundStyle(.tertiary)
                                 }
                                 .padding(.vertical, 6)
@@ -177,6 +181,11 @@ struct GearDetailView: View {
         }
         .navigationTitle(route.name)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            if let stat {
+                ToolbarItem(placement: .topBarTrailing) { GearPhotoMenu(stat: stat) }
+            }
+        }
         .task(id: store.filteredVersion) { compute() }
     }
 
@@ -257,8 +266,8 @@ struct StatsView: View {
                 LabeledContent("照片总数", value: Fmt.count(store.items.count))
                 LabeledContent("有拍摄地点", value: Fmt.count(withLocation))
                 LabeledContent("已读取器材信息", value: Fmt.count(store.indexedCount))
-                LabeledContent("相机", value: "\(store.cameras.count) 台")
-                LabeledContent("镜头", value: "\(store.lenses.count) 支")
+                LabeledContent("相机", value: L("%@ 台", String(store.cameras.count)))
+                LabeledContent("镜头", value: L("%@ 支", String(store.lenses.count)))
             }
             Section("等效焦距分布") {
                 Chart(focalBuckets) { b in

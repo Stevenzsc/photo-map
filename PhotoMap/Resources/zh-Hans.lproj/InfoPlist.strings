@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "影踪";
+"NSPhotoLibraryUsageDescription" = "影踪需要读取你的照片，按拍摄地点在地图上显示热度，并读取照片里的相机和镜头信息。照片只在本机处理。";
+"NSLocationWhenInUseUsageDescription" = "用于在地图上显示你当前的位置。";

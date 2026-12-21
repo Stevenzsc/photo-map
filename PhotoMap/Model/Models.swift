@@ -95,13 +95,13 @@ enum CameraKind: String, Hashable {
 
     var label: String {
         switch self {
-        case .phone: return "手机"
-        case .mirrorless: return "无反相机"
-        case .dslr: return "单反相机"
-        case .compact: return "便携相机"
-        case .drone: return "无人机"
-        case .action: return "运动相机"
-        case .unknown: return "相机"
+        case .phone: return L("手机")
+        case .mirrorless: return L("无反相机")
+        case .dslr: return L("单反相机")
+        case .compact: return L("便携相机")
+        case .drone: return L("无人机")
+        case .action: return L("运动相机")
+        case .unknown: return L("相机")
         }
     }
 }
@@ -111,12 +111,12 @@ enum LensKind: String, Hashable {
 
     var label: String {
         switch self {
-        case .phone: return "手机镜头"
-        case .wide: return "广角定焦"
-        case .standard: return "标准定焦"
-        case .tele: return "长焦定焦"
-        case .zoom: return "变焦镜头"
-        case .unknown: return "镜头"
+        case .phone: return L("手机镜头")
+        case .wide: return L("广角定焦")
+        case .standard: return L("标准定焦")
+        case .tele: return L("长焦定焦")
+        case .zoom: return L("变焦镜头")
+        case .unknown: return L("镜头")
         }
     }
 }
@@ -191,4 +191,5 @@ enum Prefs {
     static let allowICloud = "allowICloud"
     static let heatRadius = "heatRadius"
     static let mapStyle = "mapStyle"
+    static let autoGearPhotos = "autoGearPhotos"
 }

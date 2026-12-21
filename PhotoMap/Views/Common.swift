@@ -85,7 +85,7 @@ struct FilterChips: View {
                         chip("camera.aperture", l) { store.filter.lens = nil }
                     }
                     if store.filter.favoritesOnly {
-                        chip("heart.fill", "收藏") { store.filter.favoritesOnly = false }
+                        chip("heart.fill", L("收藏")) { store.filter.favoritesOnly = false }
                     }
                     if store.filter.startDate != nil || store.filter.endDate != nil {
                         chip("calendar", dateText) {
@@ -99,8 +99,8 @@ struct FilterChips: View {
     }
 
     private var dateText: String {
-        let a = store.filter.startDate.map(Fmt.day) ?? "最早"
-        let b = store.filter.endDate.map(Fmt.day) ?? "现在"
+        let a = store.filter.startDate.map(Fmt.day) ?? L("最早")
+        let b = store.filter.endDate.map(Fmt.day) ?? L("现在")
         return "\(a) - \(b)"
     }
 
@@ -128,7 +128,7 @@ struct IndexingBanner: View {
             HStack(spacing: 8) {
                 ProgressView(value: Double(indexing.done), total: Double(max(indexing.total, 1)))
                     .frame(width: 60)
-                Text("正在读取器材信息 \(indexing.done)/\(indexing.total)")
+                Text(L("正在读取器材信息 %@/%@", String(indexing.done), String(indexing.total)))
                     .font(.caption)
                     .foregroundStyle(.secondary)
                     .monospacedDigit()

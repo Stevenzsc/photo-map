@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "PhotoMap";
+"NSPhotoLibraryUsageDescription" = "PhotoMap reads your photos to show where they were taken on a heatmap and to read camera and lens info. Everything stays on your phone.";
+"NSLocationWhenInUseUsageDescription" = "Used to show your current location on the map.";

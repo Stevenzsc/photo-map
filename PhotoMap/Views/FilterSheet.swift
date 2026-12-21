@@ -16,14 +16,14 @@ struct FilterSheet: View {
                     Picker("相机", selection: $draft.camera) {
                         Text("全部相机").tag(String?.none)
                         ForEach(store.cameras) { g in
-                            Text("\(g.name)（\(g.count)）").tag(String?.some(g.name))
+                            Text(verbatim: "\(g.name) (\(g.count))").tag(String?.some(g.name))
                         }
                     }
                     .pickerStyle(.navigationLink)
                     Picker("镜头", selection: $draft.lens) {
                         Text("全部镜头").tag(String?.none)
                         ForEach(store.lenses) { g in
-                            Text("\(g.name)（\(g.count)）").tag(String?.some(g.name))
+                            Text(verbatim: "\(g.name) (\(g.count))").tag(String?.some(g.name))
                         }
                     }
                     .pickerStyle(.navigationLink)

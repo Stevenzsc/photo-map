@@ -40,7 +40,7 @@ struct MapScreen: View {
                            onSelectCluster: { ids in
                                let set = Set(ids)
                                let ordered = store.filtered.filter { set.contains($0.id) }.map(\.id)
-                               path.append(GridRoute(ids: ordered, title: "\(Fmt.count(ordered.count)) 张照片"))
+                               path.append(GridRoute(ids: ordered, title: L("%@ 张照片", Fmt.count(ordered.count))))
                            })
                 .ignoresSafeArea(edges: .top)
                 .overlay(alignment: .top) { topBar }
@@ -74,19 +74,19 @@ struct MapScreen: View {
 
     private var sideButtons: some View {
         VStack(spacing: 0) {
-            mapButton(mode == .heat ? "photo.stack" : "flame", label: mode == .heat ? "照片" : "热度") {
+            mapButton(mode == .heat ? "photo.stack" : "flame", label: mode == .heat ? L("照片") : L("热度")) {
                 mode = mode == .heat ? .pins : .heat
             }
             Divider().frame(width: 44)
-            mapButton(mapStyle == 0 ? "globe.asia.australia" : "map", label: "图层") {
+            mapButton(mapStyle == 0 ? "globe.asia.australia" : "map", label: L("图层")) {
                 mapStyle = (mapStyle + 1) % 3
             }
             Divider().frame(width: 44)
-            mapButton("arrow.up.left.and.arrow.down.right", label: "全部") {
+            mapButton("arrow.up.left.and.arrow.down.right", label: L("全部")) {
                 controller.fit(points: points)
             }
             Divider().frame(width: 44)
-            mapButton("location", label: "定位") {
+            mapButton("location", label: L("定位")) {
                 controller.locateUser()
             }
         }
@@ -107,11 +107,11 @@ struct MapScreen: View {
     private var bottomCard: some View {
         Button {
             guard !visibleIDs.isEmpty else { return }
-            path.append(GridRoute(ids: visibleIDs, title: "此区域的照片"))
+            path.append(GridRoute(ids: visibleIDs, title: L("此区域的照片")))
         } label: {
             VStack(spacing: 4) {
                 Capsule().fill(Color.secondary.opacity(0.5)).frame(width: 36, height: 4)
-                Text("\(Fmt.count(visibleIDs.count)) 张照片")
+                Text(L("%@ 张照片", Fmt.count(visibleIDs.count)))
                     .font(.title2.weight(.semibold))
                     .monospacedDigit()
                 if !visibleRange.isEmpty {
@@ -211,7 +211,7 @@ struct PlaceSearchBar: View {
                     ForEach(results, id: \.self) { item in
                         Button { select(item) } label: {
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(item.name ?? "未命名地点").foregroundStyle(.primary)
+                                Text(item.name ?? L("未命名地点")).foregroundStyle(.primary)
                                 if let sub = item.placemark.title, sub != item.name {
                                     Text(sub).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                                 }

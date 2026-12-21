@@ -136,7 +136,7 @@ enum Geo {
         if let hit = cache[key] { return hit }
         let geocoder = CLGeocoder()
         let location = CLLocation(latitude: c.latitude, longitude: c.longitude)
-        guard let placemarks = try? await geocoder.reverseGeocodeLocation(location, preferredLocale: Locale(identifier: "zh_CN")),
+        guard let placemarks = try? await geocoder.reverseGeocodeLocation(location, preferredLocale: Locale.current),
               let pm = placemarks.first else { return nil }
         var parts: [String] = []
         for p in [pm.country, pm.administrativeArea, pm.locality, pm.subLocality, pm.name] {

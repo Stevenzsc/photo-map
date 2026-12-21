@@ -34,7 +34,7 @@ struct PhotoPagerView: View {
             .scrollPosition(id: $current)
             .onAppear { proxy.scrollTo(route.start) }
         }
-        .navigationTitle(item?.date.map(Fmt.day) ?? "照片")
+        .navigationTitle(item?.date.map(Fmt.day) ?? L("照片"))
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItemGroup(placement: .topBarTrailing) {
@@ -128,7 +128,7 @@ struct PhotoInfoView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
             VStack(alignment: .leading, spacing: 4) {
-                Text(item.date.map(Fmt.full) ?? "未知拍摄时间").font(.headline)
+                Text(item.date.map(Fmt.full) ?? L("未知拍摄时间")).font(.headline)
                 if let place {
                     Label(place, systemImage: "mappin.and.ellipse")
                         .font(.subheadline)
@@ -146,16 +146,24 @@ struct PhotoInfoView: View {
 
             if let camera = item.camera {
                 let stat = store.stat(.camera, camera)
-                GearCard(title: "相机", name: camera, subtitle: stat.map { "\($0.cameraKind.label) · 共 \(Fmt.count($0.count)) 张" },
+                GearCard(title: L("相机"), name: camera, subtitle: stat.map { L("%@ · 共 %@ 张", $0.cameraKind.label, Fmt.count($0.count)) },
                          route: GearRoute(kind: .camera, name: camera)) {
-                    CameraIcon(kind: stat?.cameraKind ?? GearNaming.cameraKind(brand: item.cameraBrand, name: camera), brand: item.cameraBrand)
+                    if let stat {
+                        GearPhotoView(stat: stat)
+                    } else {
+                        CameraIcon(kind: GearNaming.cameraKind(brand: item.cameraBrand, name: camera), brand: item.cameraBrand)
+                    }
                 }
             }
             if let lens = item.lens {
                 let stat = store.stat(.lens, lens)
-                GearCard(title: "镜头", name: lens, subtitle: stat.map { "\($0.lensKind.label) · 共 \(Fmt.count($0.count)) 张" },
+                GearCard(title: L("镜头"), name: lens, subtitle: stat.map { L("%@ · 共 %@ 张", $0.lensKind.label, Fmt.count($0.count)) },
                          route: GearRoute(kind: .lens, name: lens)) {
-                    LensIcon(kind: stat?.lensKind ?? .unknown, brand: item.lensBrand, focal: stat?.focalLabel)
+                    if let stat {
+                        GearPhotoView(stat: stat)
+                    } else {
+                        LensIcon(kind: .unknown, brand: item.lensBrand, focal: nil)
+                    }
                 }
             }
             if item.meta == nil {
@@ -177,7 +185,7 @@ struct PhotoInfoView: View {
                 .clipShape(RoundedRectangle(cornerRadius: 14))
             }
 
-            Text("\(item.pixelWidth) × \(item.pixelHeight) 像素")
+            Text(L("%@ × %@ 像素", String(item.pixelWidth), String(item.pixelHeight)))
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }
@@ -190,13 +198,13 @@ struct ExposureRow: View {
     var body: some View {
         HStack(spacing: 8) {
             if let f = meta.focalLength {
-                cell("焦距", "\(Fmt.number(f))mm", meta.focal35.map { "等效 \(Fmt.number($0))mm" })
+                cell(L("焦距"), "\(Fmt.number(f))mm", meta.focal35.map { L("等效 %@mm", Fmt.number($0)) })
             }
             if let a = meta.fNumber {
-                cell("光圈", "f/\(Fmt.number(a))", nil)
+                cell(L("光圈"), "f/\(Fmt.number(a))", nil)
             }
             if let t = meta.exposureTime {
-                cell("快门", Fmt.shutter(t), nil)
+                cell(L("快门"), Fmt.shutter(t), nil)
             }
             if let iso = meta.iso {
                 cell("ISO", "\(iso)", nil)

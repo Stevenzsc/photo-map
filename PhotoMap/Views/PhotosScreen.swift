@@ -11,7 +11,7 @@ struct MonthSection: Identifiable {
         for p in items {
             let comps = p.date.map { cal.dateComponents([.year, .month], from: $0) }
             if out.isEmpty || comps != lastKey {
-                let title = p.date.map(Fmt.month) ?? "未知日期"
+                let title = p.date.map(Fmt.month) ?? L("未知日期")
                 out.append(MonthSection(id: "\(out.count)-\(title)", items: [p]))
                 lastKey = comps
             } else {
@@ -42,7 +42,7 @@ struct PhotosScreen: View {
                 }
                 if sections.isEmpty && !store.isLoading {
                     ContentUnavailableView("没有照片", systemImage: "photo.on.rectangle",
-                                           description: Text(store.filter.isActive ? "当前筛选条件下没有照片。" : "照片图库里还没有照片。"))
+                                           description: Text(store.filter.isActive ? L("当前筛选条件下没有照片。") : L("照片图库里还没有照片。")))
                         .padding(.top, 60)
                 }
                 LazyVGrid(columns: columns, spacing: 2, pinnedViews: [.sectionHeaders]) {
@@ -58,7 +58,7 @@ struct PhotosScreen: View {
                             HStack {
                                 Text(section.title).font(.headline)
                                 Spacer()
-                                Text("\(section.items.count) 张").font(.caption).foregroundStyle(.secondary)
+                                Text(L("%@ 张", Fmt.count(section.items.count))).font(.caption).foregroundStyle(.secondary)
                             }
                             .padding(.horizontal)
                             .padding(.vertical, 6)
