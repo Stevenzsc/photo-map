@@ -7,7 +7,6 @@ struct SettingsScreen: View {
     @AppStorage(Prefs.allowICloud) private var allowICloud = false
     @AppStorage(Prefs.heatRadius) private var heatRadius = 22.0
     @AppStorage(Prefs.mapStyle) private var mapStyle = 0
-    @AppStorage(Prefs.autoGearPhotos) private var autoGearPhotos = true
     @State private var confirmRescan = false
 
     private var version: String {
@@ -38,13 +37,6 @@ struct SettingsScreen: View {
                 } footer: {
                     Text("打开后，存在 iCloud 里的原图会被下载下来读取相机和镜头信息，可能会用掉一些流量。")
                 }
-                Section {
-                    Toggle("自动下载器材照片", isOn: $autoGearPhotos)
-                } header: {
-                    Text("器材照片")
-                } footer: {
-                    Text("打开后，会把相机和镜头的型号发给维基百科和维基共享资源，查找可自由使用的器材照片，并在手机上自动去掉背景。也可以在器材详情页换成你自己的照片。")
-                }
                 Section("器材信息") {
                     LabeledContent("照片总数", value: Fmt.count(store.items.count))
                     LabeledContent("已读取", value: Fmt.count(store.indexedCount))
@@ -57,7 +49,8 @@ struct SettingsScreen: View {
                 }
                 Section("关于") {
                     LabeledContent("版本", value: version)
-                    Text("影踪只在你的手机上读取照片，不会上传任何照片。查找器材照片时只会发送器材型号。")
+                    NavigationLink(L("器材图片来源")) { GearCreditsView() }
+                    Text("影踪只在你的手机上读取照片，不会上传任何照片或信息。")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }

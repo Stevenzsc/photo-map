@@ -191,5 +191,4 @@ enum Prefs {
     static let allowICloud = "allowICloud"
     static let heatRadius = "heatRadius"
     static let mapStyle = "mapStyle"
-    static let autoGearPhotos = "autoGearPhotos"
 }

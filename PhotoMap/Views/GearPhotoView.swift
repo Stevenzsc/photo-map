@@ -1,53 +1,49 @@
 import SwiftUI
 import PhotosUI
 
-/// Real photo of the gear when one is available, otherwise the drawn icon.
+/// Checked photo of the gear when there is one, otherwise the drawn icon.
 struct GearPhotoView: View {
     let stat: GearStat
     @ObservedObject private var images = GearImageStore.shared
 
     var body: some View {
-        Group {
-            if images.records[stat.id]?.file != nil, let img = images.image(for: stat.id) {
-                Image(uiImage: img)
-                    .resizable()
-                    .scaledToFit()
-            } else {
-                stat.icon
-            }
+        switch images.picture(for: stat) {
+        case .photo(let img, _):
+            Image(uiImage: img)
+                .resizable()
+                .scaledToFit()
+        case .drawing:
+            stat.icon
         }
-        .onAppear { images.ensure(stat) }
     }
 }
 
-/// Credit line for a downloaded picture.
+/// Credit line for the picture shown.
 struct GearPhotoCredit: View {
     let stat: GearStat
     @ObservedObject private var images = GearImageStore.shared
 
     var body: some View {
-        if let rec = images.records[stat.id], rec.file != nil {
-            switch rec.source {
-            case .wikimedia:
-                let parts = [rec.author, rec.license].compactMap { $0 }.filter { !$0.isEmpty }
-                let text = L("图片来自维基共享资源") + (parts.isEmpty ? "" : " · " + parts.joined(separator: " · "))
-                if let page = rec.pageURL, let url = URL(string: page) {
-                    Link(destination: url) {
-                        Text(text).font(.caption2).multilineTextAlignment(.center).lineLimit(3)
-                    }
-                } else {
-                    Text(text).font(.caption2).foregroundStyle(.secondary).multilineTextAlignment(.center)
+        switch images.picture(for: stat) {
+        case .photo(_, let entry?):
+            let parts = [entry.author, entry.license].compactMap { $0 }.filter { !$0.isEmpty }
+            let text = L("图片来自维基共享资源") + (parts.isEmpty ? "" : " · " + parts.joined(separator: " · "))
+            if let page = entry.page, let url = URL(string: page) {
+                Link(destination: url) {
+                    Text(text).font(.caption2).multilineTextAlignment(.center).lineLimit(3)
                 }
-            case .custom:
-                Text(L("你选择的照片")).font(.caption2).foregroundStyle(.secondary)
-            default:
-                EmptyView()
+            } else {
+                Text(text).font(.caption2).foregroundStyle(.secondary).multilineTextAlignment(.center)
             }
+        case .photo(_, nil):
+            Text(L("你选择的照片")).font(.caption2).foregroundStyle(.secondary)
+        case .drawing:
+            EmptyView()
         }
     }
 }
 
-/// Menu to replace, refresh or remove the gear picture.
+/// Menu to use your own picture, go back to the bundled one, or show the drawing.
 struct GearPhotoMenu: View {
     let stat: GearStat
     @State private var pick: PhotosPickerItem?
@@ -59,9 +55,9 @@ struct GearPhotoMenu: View {
                 Label(L("从照片中选择图片"), systemImage: "photo")
             }
             Button {
-                GearImageStore.shared.retry(stat)
+                GearImageStore.shared.reset(stat)
             } label: {
-                Label(L("重新联网查找照片"), systemImage: "arrow.clockwise")
+                Label(L("恢复默认图片"), systemImage: "arrow.uturn.backward")
             }
             Button {
                 GearImageStore.shared.useIcon(stat)
@@ -86,5 +82,30 @@ struct GearPhotoMenu: View {
                 pick = nil
             }
         }
+    }
+}
+
+/// Credits for every bundled gear photo.
+struct GearCreditsView: View {
+    var body: some View {
+        List {
+            Section {
+                Text(L("器材照片来自维基共享资源，按各自的许可使用。背景已去除，图片已缩小。"))
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            }
+            ForEach(GearLibrary.entries, id: \.id) { e in
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("\(e.brand) \(e.display)").font(.subheadline.weight(.medium))
+                    Text([e.author, e.license].compactMap { $0 }.filter { !$0.isEmpty }.joined(separator: " · "))
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                    if let page = e.page, let url = URL(string: page) {
+                        Link(e.title, destination: url).font(.caption)
+                    }
+                }
+            }
+        }
+        .navigationTitle(L("图片来源"))
     }
 }

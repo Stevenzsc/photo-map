@@ -28,8 +28,10 @@
 "只看收藏" = "Favorites only";
 "器材" = "Gear";
 "器材信息" = "Gear info";
-"器材照片" = "Gear photos";
+"器材图片来源" = "Gear image credits";
+"器材照片来自维基共享资源，按各自的许可使用。背景已去除，图片已缩小。" = "Gear photos come from Wikimedia Commons and are used under their own licences. Backgrounds were removed and images resized.";
 "图层" = "Layers";
+"图片来源" = "Image credits";
 "图片来自维基共享资源" = "Image from Wikimedia Commons";
 "在地图上查看" = "Show on map";
 "在照片中筛选" = "Filter photos";
@@ -44,12 +46,12 @@
 "应用" = "Apply";
 "张数" = "Photos";
 "当前筛选条件下没有照片。" = "No photos match the current filter.";
-"影踪只在你的手机上读取照片，不会上传任何照片。查找器材照片时只会发送器材型号。" = "PhotoMap reads your photos only on your phone and never uploads them. Looking up gear photos sends only the gear model names.";
+"影踪只在你的手机上读取照片，不会上传任何照片或信息。" = "PhotoMap reads your photos only on your phone and never uploads any photos or data.";
 "影踪需要读取照片的拍摄地点和相机信息。请在设置中允许访问照片。" = "PhotoMap needs to read where your photos were taken and which camera took them. Please allow photo access in Settings.";
 "快门" = "Shutter";
+"恢复默认图片" = "Restore default picture";
 "手机" = "Phone";
 "手机镜头" = "Phone lens";
-"打开后，会把相机和镜头的型号发给维基百科和维基共享资源，查找可自由使用的器材照片，并在手机上自动去掉背景。也可以在器材详情页换成你自己的照片。" = "When on, camera and lens model names are sent to Wikipedia and Wikimedia Commons to find freely licensed gear photos, and the background is removed on your phone. You can also use your own photo on a gear's detail page.";
 "打开后，存在 iCloud 里的原图会被下载下来读取相机和镜头信息，可能会用掉一些流量。" = "When on, originals stored in iCloud are downloaded to read camera and lens info. This may use mobile data.";
 "打开设置" = "Open Settings";
 "拍摄时间" = "Date taken";
@@ -101,7 +103,6 @@
 "等效焦距分布" = "Focal length (35mm equiv.)";
 "筛选" = "Filter";
 "类型" = "Type";
-"自动下载器材照片" = "Download gear photos";
 "设置" = "Settings";
 "设置开始日期" = "Set start date";
 "设置结束日期" = "Set end date";
@@ -110,7 +111,6 @@
 "还没读到这张照片的相机信息。原图可能存在 iCloud 里，可以在“设置”里允许从 iCloud 下载。" = "Camera info for this photo hasn't been read yet. The original may be in iCloud; you can allow iCloud downloads in Settings.";
 "这张照片已不在图库中。" = "This photo is no longer in your library.";
 "这张照片没有记录相机和镜头信息。" = "This photo has no camera or lens info.";
-"重新联网查找照片" = "Look up photo again";
 "重新读取" = "Read again";
 "重新读取全部器材信息" = "Re-read all gear info";
 "重新读取全部照片的相机和镜头信息？" = "Re-read camera and lens info for all photos?";

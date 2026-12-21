@@ -1,0 +1,4819 @@
+[
+ {
+  "id": "cam-panasoniclumixg1",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G1",
+  "keys": [
+   "dmcg1"
+  ],
+  "queries": [
+   "Panasonic Lumix G1",
+   "Lumix G1"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh1",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH1",
+  "keys": [
+   "dmcgh1"
+  ],
+  "queries": [
+   "Panasonic Lumix GH1",
+   "Lumix GH1"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgf1",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GF1",
+  "keys": [
+   "dmcgf1"
+  ],
+  "queries": [
+   "Panasonic Lumix GF1",
+   "Lumix GF1"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg2",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G2",
+  "keys": [
+   "dmcg2"
+  ],
+  "queries": [
+   "Panasonic Lumix G2",
+   "Lumix G2"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg10",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G10",
+  "keys": [
+   "dmcg10"
+  ],
+  "queries": [
+   "Panasonic Lumix G10",
+   "Lumix G10"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh2",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH2",
+  "keys": [
+   "dmcgh2"
+  ],
+  "queries": [
+   "Panasonic Lumix GH2",
+   "Lumix GH2"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgf2",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GF2",
+  "keys": [
+   "dmcgf2"
+  ],
+  "queries": [
+   "Panasonic Lumix GF2",
+   "Lumix GF2"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg3",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G3",
+  "keys": [
+   "dmcg3"
+  ],
+  "queries": [
+   "Panasonic Lumix G3",
+   "Lumix G3"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgf3",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GF3",
+  "keys": [
+   "dmcgf3"
+  ],
+  "queries": [
+   "Panasonic Lumix GF3",
+   "Lumix GF3"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgx1",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GX1",
+  "keys": [
+   "dmcgx1"
+  ],
+  "queries": [
+   "Panasonic Lumix GX1",
+   "Lumix GX1"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgf5",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GF5",
+  "keys": [
+   "dmcgf5"
+  ],
+  "queries": [
+   "Panasonic Lumix GF5",
+   "Lumix GF5"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg5",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G5",
+  "keys": [
+   "dmcg5"
+  ],
+  "queries": [
+   "Panasonic Lumix G5",
+   "Lumix G5"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh3",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH3",
+  "keys": [
+   "dmcgh3"
+  ],
+  "queries": [
+   "Panasonic Lumix GH3",
+   "Lumix GH3"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgf6",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GF6",
+  "keys": [
+   "dmcgf6"
+  ],
+  "queries": [
+   "Panasonic Lumix GF6",
+   "Lumix GF6"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg6",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G6",
+  "keys": [
+   "dmcg6"
+  ],
+  "queries": [
+   "Panasonic Lumix G6",
+   "Lumix G6"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgx7",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GX7",
+  "keys": [
+   "dmcgx7"
+  ],
+  "queries": [
+   "Panasonic Lumix GX7",
+   "Lumix GX7"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgm1",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GM1",
+  "keys": [
+   "dmcgm1",
+   "dmcgm1s"
+  ],
+  "queries": [
+   "Panasonic Lumix GM1",
+   "Lumix GM1"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh4",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH4",
+  "keys": [
+   "dmcgh4",
+   "dmcgh4r"
+  ],
+  "queries": [
+   "Panasonic Lumix GH4",
+   "Lumix GH4"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgm5",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GM5",
+  "keys": [
+   "dmcgm5"
+  ],
+  "queries": [
+   "Panasonic Lumix GM5",
+   "Lumix GM5"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgf7",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GF7",
+  "keys": [
+   "dmcgf7"
+  ],
+  "queries": [
+   "Panasonic Lumix GF7",
+   "Lumix GF7"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg7",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G7",
+  "keys": [
+   "dmcg7"
+  ],
+  "queries": [
+   "Panasonic Lumix G7",
+   "Lumix G7"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgx8",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GX8",
+  "keys": [
+   "dmcgx8"
+  ],
+  "queries": [
+   "Panasonic Lumix GX8",
+   "Lumix GX8"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgf8",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GF8",
+  "keys": [
+   "dmcgf8"
+  ],
+  "queries": [
+   "Panasonic Lumix GF8",
+   "Lumix GF8"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgx85",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GX85",
+  "keys": [
+   "dmcgx7mk2",
+   "dmcgx80",
+   "dmcgx85"
+  ],
+  "queries": [
+   "Panasonic Lumix GX85",
+   "Lumix GX85"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg85",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G85",
+  "keys": [
+   "dmcg80",
+   "dmcg81",
+   "dmcg85"
+  ],
+  "queries": [
+   "Panasonic Lumix G85",
+   "Lumix G85"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgx850",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GX850",
+  "keys": [
+   "dcgf9",
+   "dcgx800",
+   "dcgx850"
+  ],
+  "queries": [
+   "Panasonic Lumix GX850",
+   "Lumix GX850"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh5",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH5",
+  "keys": [
+   "dcgh5"
+  ],
+  "queries": [
+   "Panasonic Lumix GH5",
+   "Lumix GH5"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg9",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G9",
+  "keys": [
+   "dcg9"
+  ],
+  "queries": [
+   "Panasonic Lumix G9",
+   "Lumix G9"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgx9",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GX9",
+  "keys": [
+   "dcgx7mk3",
+   "dcgx9"
+  ],
+  "queries": [
+   "Panasonic Lumix GX9",
+   "Lumix GX9"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh5s",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH5S",
+  "keys": [
+   "dcgh5s"
+  ],
+  "queries": [
+   "Panasonic Lumix GH5S",
+   "Lumix GH5S"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgf10",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GF10",
+  "keys": [
+   "dcgf10",
+   "dcgf90",
+   "dcgx880"
+  ],
+  "queries": [
+   "Panasonic Lumix GF10",
+   "Lumix GF10"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg95",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G95",
+  "keys": [
+   "dcg90",
+   "dcg91",
+   "dcg95",
+   "dcg99"
+  ],
+  "queries": [
+   "Panasonic Lumix G95",
+   "Lumix G95"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg100",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G100",
+  "keys": [
+   "dcg100",
+   "dcg100d",
+   "dcg110"
+  ],
+  "queries": [
+   "Panasonic Lumix G100",
+   "Lumix G100"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixbgh1",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix BGH1",
+  "keys": [
+   "dcbgh1"
+  ],
+  "queries": [
+   "Panasonic Lumix BGH1",
+   "Lumix BGH1"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh5ii",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH5 II",
+  "keys": [
+   "dcgh5m2"
+  ],
+  "queries": [
+   "Panasonic Lumix GH5 II",
+   "Lumix GH5 II"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh6",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH6",
+  "keys": [
+   "dcgh6"
+  ],
+  "queries": [
+   "Panasonic Lumix GH6",
+   "Lumix GH6"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg9ii",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G9 II",
+  "keys": [
+   "dcg9m2"
+  ],
+  "queries": [
+   "Panasonic Lumix G9 II",
+   "Lumix G9 II"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixgh7",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix GH7",
+  "keys": [
+   "dcgh7"
+  ],
+  "queries": [
+   "Panasonic Lumix GH7",
+   "Lumix GH7"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg97",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G97",
+  "keys": [
+   "dcg90d",
+   "dcg97"
+  ],
+  "queries": [
+   "Panasonic Lumix G97",
+   "Lumix G97"
+  ]
+ },
+ {
+  "id": "cam-panasoniclumixg7dmcg70",
+  "kind": "camera",
+  "brand": "Panasonic",
+  "display": "Lumix G7 (DMC-G70)",
+  "keys": [
+   "dmcg70"
+  ],
+  "queries": [
+   "Panasonic Lumix G7 (DMC-G70)",
+   "Lumix G7 (DMC-G70)"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario1445mmf3556",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 14-45mm F3.5-5.6",
+  "keys": [
+   "lumixgvario1445f3556"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 14-45mm F3.5-5.6",
+   "Panasonic Lumix G Vario 14-45mm F3.5-5.6",
+   "Lumix G Vario 14-45mm F3.5-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario45200mmf456",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 45-200mm F4-5.6",
+  "keys": [
+   "lumixgvario45200f4056"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 45-200mm F4-5.6",
+   "Panasonic Lumix G Vario 45-200mm F4-5.6",
+   "Lumix G Vario 45-200mm F4-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario45200mmf456ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 45-200mm F4-5.6 II",
+  "keys": [
+   "lumixgvario45200f4056ii"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 45-200mm F4-5.6 II",
+   "Panasonic Lumix G Vario 45-200mm F4-5.6",
+   "Lumix G Vario 45-200mm F4-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario714mmf4",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 7-14mm F4",
+  "keys": [
+   "lumixgvario714f40"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 7-14mm F4",
+   "Panasonic Lumix G Vario 7-14mm F4",
+   "Lumix G Vario 7-14mm F4"
+  ]
+ },
+ {
+  "id": "lens-lumixgvariohd14140mmf458",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario HD 14-140mm F4-5.8",
+  "keys": [
+   "lumixgvario14140f4058"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario HD 14-140mm F4-5.8",
+   "Panasonic Lumix G Vario HD 14-140mm F4-5.8",
+   "Lumix G Vario HD 14-140mm F4-5.8"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario14140mmf3556",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 14-140mm F3.5-5.6",
+  "keys": [
+   "lumixgvario14140f3556"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 14-140mm F3.5-5.6",
+   "Panasonic Lumix G Vario 14-140mm F3.5-5.6",
+   "Lumix G Vario 14-140mm F3.5-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario14140mmf3556ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 14-140mm F3.5-5.6 II",
+  "keys": [
+   "lumixgvario14140f3556ii"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 14-140mm F3.5-5.6 II",
+   "Panasonic Lumix G Vario 14-140mm F3.5-5.6",
+   "Lumix G Vario 14-140mm F3.5-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixg20mmf17",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G 20mm F1.7",
+  "keys": [
+   "lumixg20f17"
+  ],
+  "queries": [
+   "Panasonic Lumix G 20mm F1.7",
+   "Panasonic Lumix G 20mm F1.7",
+   "Lumix G 20mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-lumixg20mmf17ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G 20mm F1.7 II",
+  "keys": [
+   "lumixg20f17ii"
+  ],
+  "queries": [
+   "Panasonic Lumix G 20mm F1.7 II",
+   "Panasonic Lumix G 20mm F1.7",
+   "Lumix G 20mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-leicadgmacroelmarit45mmf28",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Macro-Elmarit 45mm F2.8",
+  "keys": [
+   "leicadgmacroelmarit45f28"
+  ],
+  "queries": [
+   "Panasonic Leica DG Macro-Elmarit 45mm F2.8",
+   "Panasonic Leica DG Macro-Elmarit 45mm F2.8",
+   "Leica DG Macro-Elmarit 45mm F2.8"
+  ]
+ },
+ {
+  "id": "lens-lumixg14mmf25",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G 14mm F2.5",
+  "keys": [
+   "lumixg14f25"
+  ],
+  "queries": [
+   "Panasonic Lumix G 14mm F2.5",
+   "Panasonic Lumix G 14mm F2.5",
+   "Lumix G 14mm F2.5"
+  ]
+ },
+ {
+  "id": "lens-lumixg14mmf25ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G 14mm F2.5 II",
+  "keys": [
+   "lumixg14f25ii"
+  ],
+  "queries": [
+   "Panasonic Lumix G 14mm F2.5 II",
+   "Panasonic Lumix G 14mm F2.5",
+   "Lumix G 14mm F2.5"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario1442mmf3556",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 14-42mm F3.5-5.6",
+  "keys": [
+   "lumixgvario1442f3556"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 14-42mm F3.5-5.6",
+   "Panasonic Lumix G Vario 14-42mm F3.5-5.6",
+   "Lumix G Vario 14-42mm F3.5-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario1442mmf3556ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 14-42mm F3.5-5.6 II",
+  "keys": [
+   "lumixgvario1442f3556ii"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 14-42mm F3.5-5.6 II",
+   "Panasonic Lumix G Vario 14-42mm F3.5-5.6",
+   "Lumix G Vario 14-42mm F3.5-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgxvariopz1442mmf3556",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G X Vario PZ 14-42mm F3.5-5.6",
+  "keys": [
+   "lumixgvariopz1442f3556"
+  ],
+  "queries": [
+   "Panasonic Lumix G X Vario PZ 14-42mm F3.5-5.6",
+   "Panasonic Lumix G X Vario PZ 14-42mm F3.5-5.6",
+   "Lumix G X Vario PZ 14-42mm F3.5-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario100300mmf456",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 100-300mm F4-5.6",
+  "keys": [
+   "lumixgvario100300f4056"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 100-300mm F4-5.6",
+   "Panasonic Lumix G Vario 100-300mm F4-5.6",
+   "Lumix G Vario 100-300mm F4-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario100300mmf456ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 100-300mm F4-5.6 II",
+  "keys": [
+   "lumixgvario100300f4056ii"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 100-300mm F4-5.6 II",
+   "Panasonic Lumix G Vario 100-300mm F4-5.6",
+   "Lumix G Vario 100-300mm F4-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgfisheye8mmf35",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Fisheye 8mm F3.5",
+  "keys": [
+   "lumixg8f35",
+   "lumixgfisheye8f35"
+  ],
+  "queries": [
+   "Panasonic Lumix G Fisheye 8mm F3.5",
+   "Panasonic Lumix G Fisheye 8mm F3.5",
+   "Lumix G Fisheye 8mm F3.5"
+  ]
+ },
+ {
+  "id": "lens-leicadgsummilux25mmf14",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Summilux 25mm F1.4",
+  "keys": [
+   "leicadgsummilux25f14"
+  ],
+  "queries": [
+   "Panasonic Leica DG Summilux 25mm F1.4",
+   "Panasonic Leica DG Summilux 25mm F1.4",
+   "Leica DG Summilux 25mm F1.4"
+  ]
+ },
+ {
+  "id": "lens-leicadgsummilux25mmf14ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Summilux 25mm F1.4 II",
+  "keys": [
+   "leicadgsummilux25f14ii"
+  ],
+  "queries": [
+   "Panasonic Leica DG Summilux 25mm F1.4 II",
+   "Panasonic Leica DG Summilux 25mm F1.4",
+   "Leica DG Summilux 25mm F1.4"
+  ]
+ },
+ {
+  "id": "lens-lumixgxvario1235mmf28",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G X Vario 12-35mm F2.8",
+  "keys": [
+   "lumixgvario1235f28"
+  ],
+  "queries": [
+   "Panasonic Lumix G X Vario 12-35mm F2.8",
+   "Panasonic Lumix G X Vario 12-35mm F2.8",
+   "Lumix G X Vario 12-35mm F2.8"
+  ]
+ },
+ {
+  "id": "lens-lumixgxvario1235mmf28ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G X Vario 12-35mm F2.8 II",
+  "keys": [
+   "lumixgvario1235f28ii"
+  ],
+  "queries": [
+   "Panasonic Lumix G X Vario 12-35mm F2.8 II",
+   "Panasonic Lumix G X Vario 12-35mm F2.8",
+   "Lumix G X Vario 12-35mm F2.8"
+  ]
+ },
+ {
+  "id": "lens-lumixgxvario35100mmf28",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G X Vario 35-100mm F2.8",
+  "keys": [
+   "lumixgvario35100f28"
+  ],
+  "queries": [
+   "Panasonic Lumix G X Vario 35-100mm F2.8",
+   "Panasonic Lumix G X Vario 35-100mm F2.8",
+   "Lumix G X Vario 35-100mm F2.8"
+  ]
+ },
+ {
+  "id": "lens-lumixgxvario35100mmf28ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G X Vario 35-100mm F2.8 II",
+  "keys": [
+   "lumixgvario35100f28ii"
+  ],
+  "queries": [
+   "Panasonic Lumix G X Vario 35-100mm F2.8 II",
+   "Panasonic Lumix G X Vario 35-100mm F2.8",
+   "Lumix G X Vario 35-100mm F2.8"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario35100mmf456",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 35-100mm F4-5.6",
+  "keys": [
+   "lumixgvario35100f4056"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 35-100mm F4-5.6",
+   "Panasonic Lumix G Vario 35-100mm F4-5.6",
+   "Lumix G Vario 35-100mm F4-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgxvariopz45175mmf456",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G X Vario PZ 45-175mm F4-5.6",
+  "keys": [
+   "lumixgvariopz45175f4056"
+  ],
+  "queries": [
+   "Panasonic Lumix G X Vario PZ 45-175mm F4-5.6",
+   "Panasonic Lumix G X Vario PZ 45-175mm F4-5.6",
+   "Lumix G X Vario PZ 45-175mm F4-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario45150mmf456",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 45-150mm F4-5.6",
+  "keys": [
+   "lumixgvario45150f4056"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 45-150mm F4-5.6",
+   "Panasonic Lumix G Vario 45-150mm F4-5.6",
+   "Lumix G Vario 45-150mm F4-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario1232mmf3556",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 12-32mm F3.5-5.6",
+  "keys": [
+   "lumixgvario1232f3556"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 12-32mm F3.5-5.6",
+   "Panasonic Lumix G Vario 12-32mm F3.5-5.6",
+   "Lumix G Vario 12-32mm F3.5-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixgvario1260mmf3556",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Vario 12-60mm F3.5-5.6",
+  "keys": [
+   "lumixgvario1260f3556"
+  ],
+  "queries": [
+   "Panasonic Lumix G Vario 12-60mm F3.5-5.6",
+   "Panasonic Lumix G Vario 12-60mm F3.5-5.6",
+   "Lumix G Vario 12-60mm F3.5-5.6"
+  ]
+ },
+ {
+  "id": "lens-lumixg25mmf17",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G 25mm F1.7",
+  "keys": [
+   "lumixg25f17"
+  ],
+  "queries": [
+   "Panasonic Lumix G 25mm F1.7",
+   "Panasonic Lumix G 25mm F1.7",
+   "Lumix G 25mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-lumixg425mmf17",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G 42.5mm F1.7",
+  "keys": [
+   "lumixg425f17"
+  ],
+  "queries": [
+   "Panasonic Lumix G 42.5mm F1.7",
+   "Panasonic Lumix G 42.5mm F1.7",
+   "Lumix G 42.5mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-lumixgmacro30mmf28",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G Macro 30mm F2.8",
+  "keys": [
+   "lumixgmacro30f28"
+  ],
+  "queries": [
+   "Panasonic Lumix G Macro 30mm F2.8",
+   "Panasonic Lumix G Macro 30mm F2.8",
+   "Lumix G Macro 30mm F2.8"
+  ]
+ },
+ {
+  "id": "lens-lumixg9mmf17",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Lumix G 9mm F1.7",
+  "keys": [
+   "lumixg9f17"
+  ],
+  "queries": [
+   "Panasonic Lumix G 9mm F1.7",
+   "Panasonic Lumix G 9mm F1.7",
+   "Lumix G 9mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-leicadgsummilux15mmf17",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Summilux 15mm F1.7",
+  "keys": [
+   "leicadgsummilux15f17"
+  ],
+  "queries": [
+   "Panasonic Leica DG Summilux 15mm F1.7",
+   "Panasonic Leica DG Summilux 15mm F1.7",
+   "Leica DG Summilux 15mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-leicadgsummilux12mmf14",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Summilux 12mm F1.4",
+  "keys": [
+   "leicadgsummilux12f14"
+  ],
+  "queries": [
+   "Panasonic Leica DG Summilux 12mm F1.4",
+   "Panasonic Leica DG Summilux 12mm F1.4",
+   "Leica DG Summilux 12mm F1.4"
+  ]
+ },
+ {
+  "id": "lens-leicadgsummilux9mmf17",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Summilux 9mm F1.7",
+  "keys": [
+   "leicadgsummilux9f17"
+  ],
+  "queries": [
+   "Panasonic Leica DG Summilux 9mm F1.7",
+   "Panasonic Leica DG Summilux 9mm F1.7",
+   "Leica DG Summilux 9mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-leicadgnocticron425mmf12",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Nocticron 42.5mm F1.2",
+  "keys": [
+   "leicadgnocticron425f12"
+  ],
+  "queries": [
+   "Panasonic Leica DG Nocticron 42.5mm F1.2",
+   "Panasonic Leica DG Nocticron 42.5mm F1.2",
+   "Leica DG Nocticron 42.5mm F1.2"
+  ]
+ },
+ {
+  "id": "lens-leicadgvarioelmar100400mmf463",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Vario-Elmar 100-400mm F4-6.3",
+  "keys": [
+   "leicadg100400f4063"
+  ],
+  "queries": [
+   "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3",
+   "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3",
+   "Leica DG Vario-Elmar 100-400mm F4-6.3"
+  ]
+ },
+ {
+  "id": "lens-leicadgvarioelmar100400mmf463ii",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Vario-Elmar 100-400mm F4-6.3 II",
+  "keys": [
+   "leicadg100400f4063ii"
+  ],
+  "queries": [
+   "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3 II",
+   "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3",
+   "Leica DG Vario-Elmar 100-400mm F4-6.3"
+  ]
+ },
+ {
+  "id": "lens-leicadgvarioelmarit1260mmf284",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Vario-Elmarit 12-60mm F2.8-4",
+  "keys": [
+   "leicadg1260f2840"
+  ],
+  "queries": [
+   "Panasonic Leica DG Vario-Elmarit 12-60mm F2.8-4",
+   "Panasonic Leica DG Vario-Elmarit 12-60mm F2.8-4",
+   "Leica DG Vario-Elmarit 12-60mm F2.8-4"
+  ]
+ },
+ {
+  "id": "lens-leicadgvarioelmarit818mmf284",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Vario-Elmarit 8-18mm F2.8-4",
+  "keys": [
+   "leicadg818f2840"
+  ],
+  "queries": [
+   "Panasonic Leica DG Vario-Elmarit 8-18mm F2.8-4",
+   "Panasonic Leica DG Vario-Elmarit 8-18mm F2.8-4",
+   "Leica DG Vario-Elmarit 8-18mm F2.8-4"
+  ]
+ },
+ {
+  "id": "lens-leicadgvarioelmarit50200mmf284",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Vario-Elmarit 50-200mm F2.8-4",
+  "keys": [
+   "leicadg50200f2840"
+  ],
+  "queries": [
+   "Panasonic Leica DG Vario-Elmarit 50-200mm F2.8-4",
+   "Panasonic Leica DG Vario-Elmarit 50-200mm F2.8-4",
+   "Leica DG Vario-Elmarit 50-200mm F2.8-4"
+  ]
+ },
+ {
+  "id": "lens-leicadgelmarit200mmf28",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Elmarit 200mm F2.8",
+  "keys": [
+   "leicadg200f28"
+  ],
+  "queries": [
+   "Panasonic Leica DG Elmarit 200mm F2.8",
+   "Panasonic Leica DG Elmarit 200mm F2.8",
+   "Leica DG Elmarit 200mm F2.8"
+  ]
+ },
+ {
+  "id": "lens-leicadgvariosummilux1025mmf17",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Vario-Summilux 10-25mm F1.7",
+  "keys": [
+   "leicadg1025f17"
+  ],
+  "queries": [
+   "Panasonic Leica DG Vario-Summilux 10-25mm F1.7",
+   "Panasonic Leica DG Vario-Summilux 10-25mm F1.7",
+   "Leica DG Vario-Summilux 10-25mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-leicadgvariosummilux2550mmf17",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Vario-Summilux 25-50mm F1.7",
+  "keys": [
+   "leicadg2550f17"
+  ],
+  "queries": [
+   "Panasonic Leica DG Vario-Summilux 25-50mm F1.7",
+   "Panasonic Leica DG Vario-Summilux 25-50mm F1.7",
+   "Leica DG Vario-Summilux 25-50mm F1.7"
+  ]
+ },
+ {
+  "id": "lens-leicadgvarioelmarit1235mmf28",
+  "kind": "lens",
+  "brand": "Panasonic",
+  "display": "Leica DG Vario-Elmarit 12-35mm F2.8",
+  "keys": [
+   "leicadgvarioelmarit1235f28"
+  ],
+  "queries": [
+   "Panasonic Leica DG Vario-Elmarit 12-35mm F2.8",
+   "Panasonic Leica DG Vario-Elmarit 12-35mm F2.8",
+   "Leica DG Vario-Elmarit 12-35mm F2.8"
+  ]
+ },
+ {
+  "id": "cam-iphone",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone",
+  "keys": [
+   "iphone"
+  ],
+  "queries": [
+   "iPhone back",
+   "iPhone"
+  ]
+ },
+ {
+  "id": "phonelens-iphone",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone",
+  "keys": [
+   "iphone"
+  ],
+  "queries": [
+   "iPhone camera",
+   "iPhone rear camera",
+   "iPhone back"
+  ]
+ },
+ {
+  "id": "cam-iphone3g",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 3G",
+  "keys": [
+   "iphone3g"
+  ],
+  "queries": [
+   "iPhone 3G back",
+   "iPhone 3G"
+  ]
+ },
+ {
+  "id": "phonelens-iphone3g",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 3G",
+  "keys": [
+   "iphone3g"
+  ],
+  "queries": [
+   "iPhone 3G camera",
+   "iPhone 3G rear camera",
+   "iPhone 3G back"
+  ]
+ },
+ {
+  "id": "cam-iphone3gs",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 3GS",
+  "keys": [
+   "iphone3gs"
+  ],
+  "queries": [
+   "iPhone 3GS back",
+   "iPhone 3GS"
+  ]
+ },
+ {
+  "id": "phonelens-iphone3gs",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 3GS",
+  "keys": [
+   "iphone3gs"
+  ],
+  "queries": [
+   "iPhone 3GS camera",
+   "iPhone 3GS rear camera",
+   "iPhone 3GS back"
+  ]
+ },
+ {
+  "id": "cam-iphone4",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 4",
+  "keys": [
+   "iphone4"
+  ],
+  "queries": [
+   "iPhone 4 back",
+   "iPhone 4"
+  ]
+ },
+ {
+  "id": "phonelens-iphone4",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 4",
+  "keys": [
+   "iphone4"
+  ],
+  "queries": [
+   "iPhone 4 camera",
+   "iPhone 4 rear camera",
+   "iPhone 4 back"
+  ]
+ },
+ {
+  "id": "cam-iphone4s",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 4S",
+  "keys": [
+   "iphone4s"
+  ],
+  "queries": [
+   "iPhone 4S back",
+   "iPhone 4S"
+  ]
+ },
+ {
+  "id": "phonelens-iphone4s",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 4S",
+  "keys": [
+   "iphone4s"
+  ],
+  "queries": [
+   "iPhone 4S camera",
+   "iPhone 4S rear camera",
+   "iPhone 4S back"
+  ]
+ },
+ {
+  "id": "cam-iphone5",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 5",
+  "keys": [
+   "iphone5"
+  ],
+  "queries": [
+   "iPhone 5 back",
+   "iPhone 5"
+  ]
+ },
+ {
+  "id": "phonelens-iphone5",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 5",
+  "keys": [
+   "iphone5"
+  ],
+  "queries": [
+   "iPhone 5 camera",
+   "iPhone 5 rear camera",
+   "iPhone 5 back"
+  ]
+ },
+ {
+  "id": "cam-iphone5c",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 5c",
+  "keys": [
+   "iphone5c"
+  ],
+  "queries": [
+   "iPhone 5c back",
+   "iPhone 5c"
+  ]
+ },
+ {
+  "id": "phonelens-iphone5c",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 5c",
+  "keys": [
+   "iphone5c"
+  ],
+  "queries": [
+   "iPhone 5c camera",
+   "iPhone 5c rear camera",
+   "iPhone 5c back"
+  ]
+ },
+ {
+  "id": "cam-iphone5s",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 5s",
+  "keys": [
+   "iphone5s"
+  ],
+  "queries": [
+   "iPhone 5s back",
+   "iPhone 5s"
+  ]
+ },
+ {
+  "id": "phonelens-iphone5s",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 5s",
+  "keys": [
+   "iphone5s"
+  ],
+  "queries": [
+   "iPhone 5s camera",
+   "iPhone 5s rear camera",
+   "iPhone 5s back"
+  ]
+ },
+ {
+  "id": "cam-iphone6",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 6",
+  "keys": [
+   "iphone6"
+  ],
+  "queries": [
+   "iPhone 6 back",
+   "iPhone 6"
+  ]
+ },
+ {
+  "id": "phonelens-iphone6",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 6",
+  "keys": [
+   "iphone6"
+  ],
+  "queries": [
+   "iPhone 6 camera",
+   "iPhone 6 rear camera",
+   "iPhone 6 back"
+  ]
+ },
+ {
+  "id": "cam-iphone6plus",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 6 Plus",
+  "keys": [
+   "iphone6plus"
+  ],
+  "queries": [
+   "iPhone 6 Plus back",
+   "iPhone 6 Plus"
+  ]
+ },
+ {
+  "id": "phonelens-iphone6plus",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 6 Plus",
+  "keys": [
+   "iphone6plus"
+  ],
+  "queries": [
+   "iPhone 6 Plus camera",
+   "iPhone 6 Plus rear camera",
+   "iPhone 6 Plus back"
+  ]
+ },
+ {
+  "id": "cam-iphone6s",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 6s",
+  "keys": [
+   "iphone6s"
+  ],
+  "queries": [
+   "iPhone 6s back",
+   "iPhone 6s"
+  ]
+ },
+ {
+  "id": "phonelens-iphone6s",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 6s",
+  "keys": [
+   "iphone6s"
+  ],
+  "queries": [
+   "iPhone 6s camera",
+   "iPhone 6s rear camera",
+   "iPhone 6s back"
+  ]
+ },
+ {
+  "id": "cam-iphone6splus",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 6s Plus",
+  "keys": [
+   "iphone6splus"
+  ],
+  "queries": [
+   "iPhone 6s Plus back",
+   "iPhone 6s Plus"
+  ]
+ },
+ {
+  "id": "phonelens-iphone6splus",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 6s Plus",
+  "keys": [
+   "iphone6splus"
+  ],
+  "queries": [
+   "iPhone 6s Plus camera",
+   "iPhone 6s Plus rear camera",
+   "iPhone 6s Plus back"
+  ]
+ },
+ {
+  "id": "cam-iphonese",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone SE",
+  "keys": [
+   "iphonese"
+  ],
+  "queries": [
+   "iPhone SE back",
+   "iPhone SE"
+  ]
+ },
+ {
+  "id": "phonelens-iphonese",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone SE",
+  "keys": [
+   "iphonese"
+  ],
+  "queries": [
+   "iPhone SE camera",
+   "iPhone SE rear camera",
+   "iPhone SE back"
+  ]
+ },
+ {
+  "id": "cam-iphone7",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 7",
+  "keys": [
+   "iphone7"
+  ],
+  "queries": [
+   "iPhone 7 back",
+   "iPhone 7"
+  ]
+ },
+ {
+  "id": "phonelens-iphone7",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 7",
+  "keys": [
+   "iphone7"
+  ],
+  "queries": [
+   "iPhone 7 camera",
+   "iPhone 7 rear camera",
+   "iPhone 7 back"
+  ]
+ },
+ {
+  "id": "cam-iphone7plus",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 7 Plus",
+  "keys": [
+   "iphone7plus"
+  ],
+  "queries": [
+   "iPhone 7 Plus back",
+   "iPhone 7 Plus"
+  ]
+ },
+ {
+  "id": "phonelens-iphone7plus",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 7 Plus",
+  "keys": [
+   "iphone7plus"
+  ],
+  "queries": [
+   "iPhone 7 Plus camera",
+   "iPhone 7 Plus rear camera",
+   "iPhone 7 Plus back"
+  ]
+ },
+ {
+  "id": "cam-iphone8",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 8",
+  "keys": [
+   "iphone8"
+  ],
+  "queries": [
+   "iPhone 8 back",
+   "iPhone 8"
+  ]
+ },
+ {
+  "id": "phonelens-iphone8",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 8",
+  "keys": [
+   "iphone8"
+  ],
+  "queries": [
+   "iPhone 8 camera",
+   "iPhone 8 rear camera",
+   "iPhone 8 back"
+  ]
+ },
+ {
+  "id": "cam-iphone8plus",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 8 Plus",
+  "keys": [
+   "iphone8plus"
+  ],
+  "queries": [
+   "iPhone 8 Plus back",
+   "iPhone 8 Plus"
+  ]
+ },
+ {
+  "id": "phonelens-iphone8plus",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 8 Plus",
+  "keys": [
+   "iphone8plus"
+  ],
+  "queries": [
+   "iPhone 8 Plus camera",
+   "iPhone 8 Plus rear camera",
+   "iPhone 8 Plus back"
+  ]
+ },
+ {
+  "id": "cam-iphonex",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone X",
+  "keys": [
+   "iphonex"
+  ],
+  "queries": [
+   "iPhone X back",
+   "iPhone X"
+  ]
+ },
+ {
+  "id": "phonelens-iphonex",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone X",
+  "keys": [
+   "iphonex"
+  ],
+  "queries": [
+   "iPhone X camera",
+   "iPhone X rear camera",
+   "iPhone X back"
+  ]
+ },
+ {
+  "id": "cam-iphonexr",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone XR",
+  "keys": [
+   "iphonexr"
+  ],
+  "queries": [
+   "iPhone XR back",
+   "iPhone XR"
+  ]
+ },
+ {
+  "id": "phonelens-iphonexr",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone XR",
+  "keys": [
+   "iphonexr"
+  ],
+  "queries": [
+   "iPhone XR camera",
+   "iPhone XR rear camera",
+   "iPhone XR back"
+  ]
+ },
+ {
+  "id": "cam-iphonexs",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone XS",
+  "keys": [
+   "iphonexs"
+  ],
+  "queries": [
+   "iPhone XS back",
+   "iPhone XS"
+  ]
+ },
+ {
+  "id": "phonelens-iphonexs",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone XS",
+  "keys": [
+   "iphonexs"
+  ],
+  "queries": [
+   "iPhone XS camera",
+   "iPhone XS rear camera",
+   "iPhone XS back"
+  ]
+ },
+ {
+  "id": "cam-iphonexsmax",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone XS Max",
+  "keys": [
+   "iphonexsmax"
+  ],
+  "queries": [
+   "iPhone XS Max back",
+   "iPhone XS Max"
+  ]
+ },
+ {
+  "id": "phonelens-iphonexsmax",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone XS Max",
+  "keys": [
+   "iphonexsmax"
+  ],
+  "queries": [
+   "iPhone XS Max camera",
+   "iPhone XS Max rear camera",
+   "iPhone XS Max back"
+  ]
+ },
+ {
+  "id": "cam-iphone11",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 11",
+  "keys": [
+   "iphone11"
+  ],
+  "queries": [
+   "iPhone 11 back",
+   "iPhone 11"
+  ]
+ },
+ {
+  "id": "phonelens-iphone11",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 11",
+  "keys": [
+   "iphone11"
+  ],
+  "queries": [
+   "iPhone 11 camera",
+   "iPhone 11 rear camera",
+   "iPhone 11 back"
+  ]
+ },
+ {
+  "id": "cam-iphone11pro",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 11 Pro",
+  "keys": [
+   "iphone11pro"
+  ],
+  "queries": [
+   "iPhone 11 Pro back",
+   "iPhone 11 Pro"
+  ]
+ },
+ {
+  "id": "phonelens-iphone11pro",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 11 Pro",
+  "keys": [
+   "iphone11pro"
+  ],
+  "queries": [
+   "iPhone 11 Pro camera",
+   "iPhone 11 Pro rear camera",
+   "iPhone 11 Pro back"
+  ]
+ },
+ {
+  "id": "cam-iphone11promax",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 11 Pro Max",
+  "keys": [
+   "iphone11promax"
+  ],
+  "queries": [
+   "iPhone 11 Pro Max back",
+   "iPhone 11 Pro Max"
+  ]
+ },
+ {
+  "id": "phonelens-iphone11promax",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 11 Pro Max",
+  "keys": [
+   "iphone11promax"
+  ],
+  "queries": [
+   "iPhone 11 Pro Max camera",
+   "iPhone 11 Pro Max rear camera",
+   "iPhone 11 Pro Max back"
+  ]
+ },
+ {
+  "id": "cam-iphonese2ndgeneration",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone SE (2nd generation)",
+  "keys": [
+   "iphonese2ndgeneration"
+  ],
+  "queries": [
+   "iPhone SE (2nd generation) back",
+   "iPhone SE (2nd generation)"
+  ]
+ },
+ {
+  "id": "phonelens-iphonese2ndgeneration",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone SE (2nd generation)",
+  "keys": [
+   "iphonese2ndgeneration"
+  ],
+  "queries": [
+   "iPhone SE (2nd generation) camera",
+   "iPhone SE (2nd generation) rear camera",
+   "iPhone SE (2nd generation) back"
+  ]
+ },
+ {
+  "id": "cam-iphone12mini",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 12 mini",
+  "keys": [
+   "iphone12mini"
+  ],
+  "queries": [
+   "iPhone 12 mini back",
+   "iPhone 12 mini"
+  ]
+ },
+ {
+  "id": "phonelens-iphone12mini",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 12 mini",
+  "keys": [
+   "iphone12mini"
+  ],
+  "queries": [
+   "iPhone 12 mini camera",
+   "iPhone 12 mini rear camera",
+   "iPhone 12 mini back"
+  ]
+ },
+ {
+  "id": "cam-iphone12",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 12",
+  "keys": [
+   "iphone12"
+  ],
+  "queries": [
+   "iPhone 12 back",
+   "iPhone 12"
+  ]
+ },
+ {
+  "id": "phonelens-iphone12",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 12",
+  "keys": [
+   "iphone12"
+  ],
+  "queries": [
+   "iPhone 12 camera",
+   "iPhone 12 rear camera",
+   "iPhone 12 back"
+  ]
+ },
+ {
+  "id": "cam-iphone12pro",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 12 Pro",
+  "keys": [
+   "iphone12pro"
+  ],
+  "queries": [
+   "iPhone 12 Pro back",
+   "iPhone 12 Pro"
+  ]
+ },
+ {
+  "id": "phonelens-iphone12pro",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 12 Pro",
+  "keys": [
+   "iphone12pro"
+  ],
+  "queries": [
+   "iPhone 12 Pro camera",
+   "iPhone 12 Pro rear camera",
+   "iPhone 12 Pro back"
+  ]
+ },
+ {
+  "id": "cam-iphone12promax",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 12 Pro Max",
+  "keys": [
+   "iphone12promax"
+  ],
+  "queries": [
+   "iPhone 12 Pro Max back",
+   "iPhone 12 Pro Max"
+  ]
+ },
+ {
+  "id": "phonelens-iphone12promax",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 12 Pro Max",
+  "keys": [
+   "iphone12promax"
+  ],
+  "queries": [
+   "iPhone 12 Pro Max camera",
+   "iPhone 12 Pro Max rear camera",
+   "iPhone 12 Pro Max back"
+  ]
+ },
+ {
+  "id": "cam-iphone13mini",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 13 mini",
+  "keys": [
+   "iphone13mini"
+  ],
+  "queries": [
+   "iPhone 13 mini back",
+   "iPhone 13 mini"
+  ]
+ },
+ {
+  "id": "phonelens-iphone13mini",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 13 mini",
+  "keys": [
+   "iphone13mini"
+  ],
+  "queries": [
+   "iPhone 13 mini camera",
+   "iPhone 13 mini rear camera",
+   "iPhone 13 mini back"
+  ]
+ },
+ {
+  "id": "cam-iphone13",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 13",
+  "keys": [
+   "iphone13"
+  ],
+  "queries": [
+   "iPhone 13 back",
+   "iPhone 13"
+  ]
+ },
+ {
+  "id": "phonelens-iphone13",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 13",
+  "keys": [
+   "iphone13"
+  ],
+  "queries": [
+   "iPhone 13 camera",
+   "iPhone 13 rear camera",
+   "iPhone 13 back"
+  ]
+ },
+ {
+  "id": "cam-iphone13pro",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 13 Pro",
+  "keys": [
+   "iphone13pro"
+  ],
+  "queries": [
+   "iPhone 13 Pro back",
+   "iPhone 13 Pro"
+  ]
+ },
+ {
+  "id": "phonelens-iphone13pro",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 13 Pro",
+  "keys": [
+   "iphone13pro"
+  ],
+  "queries": [
+   "iPhone 13 Pro camera",
+   "iPhone 13 Pro rear camera",
+   "iPhone 13 Pro back"
+  ]
+ },
+ {
+  "id": "cam-iphone13promax",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 13 Pro Max",
+  "keys": [
+   "iphone13promax"
+  ],
+  "queries": [
+   "iPhone 13 Pro Max back",
+   "iPhone 13 Pro Max"
+  ]
+ },
+ {
+  "id": "phonelens-iphone13promax",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 13 Pro Max",
+  "keys": [
+   "iphone13promax"
+  ],
+  "queries": [
+   "iPhone 13 Pro Max camera",
+   "iPhone 13 Pro Max rear camera",
+   "iPhone 13 Pro Max back"
+  ]
+ },
+ {
+  "id": "cam-iphonese3rdgeneration",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone SE (3rd generation)",
+  "keys": [
+   "iphonese3rdgeneration"
+  ],
+  "queries": [
+   "iPhone SE (3rd generation) back",
+   "iPhone SE (3rd generation)"
+  ]
+ },
+ {
+  "id": "phonelens-iphonese3rdgeneration",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone SE (3rd generation)",
+  "keys": [
+   "iphonese3rdgeneration"
+  ],
+  "queries": [
+   "iPhone SE (3rd generation) camera",
+   "iPhone SE (3rd generation) rear camera",
+   "iPhone SE (3rd generation) back"
+  ]
+ },
+ {
+  "id": "cam-iphone14",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 14",
+  "keys": [
+   "iphone14"
+  ],
+  "queries": [
+   "iPhone 14 back",
+   "iPhone 14"
+  ]
+ },
+ {
+  "id": "phonelens-iphone14",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 14",
+  "keys": [
+   "iphone14"
+  ],
+  "queries": [
+   "iPhone 14 camera",
+   "iPhone 14 rear camera",
+   "iPhone 14 back"
+  ]
+ },
+ {
+  "id": "cam-iphone14plus",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 14 Plus",
+  "keys": [
+   "iphone14plus"
+  ],
+  "queries": [
+   "iPhone 14 Plus back",
+   "iPhone 14 Plus"
+  ]
+ },
+ {
+  "id": "phonelens-iphone14plus",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 14 Plus",
+  "keys": [
+   "iphone14plus"
+  ],
+  "queries": [
+   "iPhone 14 Plus camera",
+   "iPhone 14 Plus rear camera",
+   "iPhone 14 Plus back"
+  ]
+ },
+ {
+  "id": "cam-iphone14pro",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 14 Pro",
+  "keys": [
+   "iphone14pro"
+  ],
+  "queries": [
+   "iPhone 14 Pro back",
+   "iPhone 14 Pro"
+  ]
+ },
+ {
+  "id": "phonelens-iphone14pro",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 14 Pro",
+  "keys": [
+   "iphone14pro"
+  ],
+  "queries": [
+   "iPhone 14 Pro camera",
+   "iPhone 14 Pro rear camera",
+   "iPhone 14 Pro back"
+  ]
+ },
+ {
+  "id": "cam-iphone14promax",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 14 Pro Max",
+  "keys": [
+   "iphone14promax"
+  ],
+  "queries": [
+   "iPhone 14 Pro Max back",
+   "iPhone 14 Pro Max"
+  ]
+ },
+ {
+  "id": "phonelens-iphone14promax",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 14 Pro Max",
+  "keys": [
+   "iphone14promax"
+  ],
+  "queries": [
+   "iPhone 14 Pro Max camera",
+   "iPhone 14 Pro Max rear camera",
+   "iPhone 14 Pro Max back"
+  ]
+ },
+ {
+  "id": "cam-iphone15",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 15",
+  "keys": [
+   "iphone15"
+  ],
+  "queries": [
+   "iPhone 15 back",
+   "iPhone 15"
+  ]
+ },
+ {
+  "id": "phonelens-iphone15",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 15",
+  "keys": [
+   "iphone15"
+  ],
+  "queries": [
+   "iPhone 15 camera",
+   "iPhone 15 rear camera",
+   "iPhone 15 back"
+  ]
+ },
+ {
+  "id": "cam-iphone15plus",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 15 Plus",
+  "keys": [
+   "iphone15plus"
+  ],
+  "queries": [
+   "iPhone 15 Plus back",
+   "iPhone 15 Plus"
+  ]
+ },
+ {
+  "id": "phonelens-iphone15plus",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 15 Plus",
+  "keys": [
+   "iphone15plus"
+  ],
+  "queries": [
+   "iPhone 15 Plus camera",
+   "iPhone 15 Plus rear camera",
+   "iPhone 15 Plus back"
+  ]
+ },
+ {
+  "id": "cam-iphone15pro",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 15 Pro",
+  "keys": [
+   "iphone15pro"
+  ],
+  "queries": [
+   "iPhone 15 Pro back",
+   "iPhone 15 Pro"
+  ]
+ },
+ {
+  "id": "phonelens-iphone15pro",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 15 Pro",
+  "keys": [
+   "iphone15pro"
+  ],
+  "queries": [
+   "iPhone 15 Pro camera",
+   "iPhone 15 Pro rear camera",
+   "iPhone 15 Pro back"
+  ]
+ },
+ {
+  "id": "cam-iphone15promax",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 15 Pro Max",
+  "keys": [
+   "iphone15promax"
+  ],
+  "queries": [
+   "iPhone 15 Pro Max back",
+   "iPhone 15 Pro Max"
+  ]
+ },
+ {
+  "id": "phonelens-iphone15promax",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 15 Pro Max",
+  "keys": [
+   "iphone15promax"
+  ],
+  "queries": [
+   "iPhone 15 Pro Max camera",
+   "iPhone 15 Pro Max rear camera",
+   "iPhone 15 Pro Max back"
+  ]
+ },
+ {
+  "id": "cam-iphone16",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 16",
+  "keys": [
+   "iphone16"
+  ],
+  "queries": [
+   "iPhone 16 back",
+   "iPhone 16"
+  ]
+ },
+ {
+  "id": "phonelens-iphone16",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 16",
+  "keys": [
+   "iphone16"
+  ],
+  "queries": [
+   "iPhone 16 camera",
+   "iPhone 16 rear camera",
+   "iPhone 16 back"
+  ]
+ },
+ {
+  "id": "cam-iphone16plus",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 16 Plus",
+  "keys": [
+   "iphone16plus"
+  ],
+  "queries": [
+   "iPhone 16 Plus back",
+   "iPhone 16 Plus"
+  ]
+ },
+ {
+  "id": "phonelens-iphone16plus",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 16 Plus",
+  "keys": [
+   "iphone16plus"
+  ],
+  "queries": [
+   "iPhone 16 Plus camera",
+   "iPhone 16 Plus rear camera",
+   "iPhone 16 Plus back"
+  ]
+ },
+ {
+  "id": "cam-iphone16pro",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 16 Pro",
+  "keys": [
+   "iphone16pro"
+  ],
+  "queries": [
+   "iPhone 16 Pro back",
+   "iPhone 16 Pro"
+  ]
+ },
+ {
+  "id": "phonelens-iphone16pro",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 16 Pro",
+  "keys": [
+   "iphone16pro"
+  ],
+  "queries": [
+   "iPhone 16 Pro camera",
+   "iPhone 16 Pro rear camera",
+   "iPhone 16 Pro back"
+  ]
+ },
+ {
+  "id": "cam-iphone16promax",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 16 Pro Max",
+  "keys": [
+   "iphone16promax"
+  ],
+  "queries": [
+   "iPhone 16 Pro Max back",
+   "iPhone 16 Pro Max"
+  ]
+ },
+ {
+  "id": "phonelens-iphone16promax",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 16 Pro Max",
+  "keys": [
+   "iphone16promax"
+  ],
+  "queries": [
+   "iPhone 16 Pro Max camera",
+   "iPhone 16 Pro Max rear camera",
+   "iPhone 16 Pro Max back"
+  ]
+ },
+ {
+  "id": "cam-iphone16e",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 16e",
+  "keys": [
+   "iphone16e"
+  ],
+  "queries": [
+   "iPhone 16e back",
+   "iPhone 16e"
+  ]
+ },
+ {
+  "id": "phonelens-iphone16e",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 16e",
+  "keys": [
+   "iphone16e"
+  ],
+  "queries": [
+   "iPhone 16e camera",
+   "iPhone 16e rear camera",
+   "iPhone 16e back"
+  ]
+ },
+ {
+  "id": "cam-iphone17",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 17",
+  "keys": [
+   "iphone17"
+  ],
+  "queries": [
+   "iPhone 17 back",
+   "iPhone 17"
+  ]
+ },
+ {
+  "id": "phonelens-iphone17",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 17",
+  "keys": [
+   "iphone17"
+  ],
+  "queries": [
+   "iPhone 17 camera",
+   "iPhone 17 rear camera",
+   "iPhone 17 back"
+  ]
+ },
+ {
+  "id": "cam-iphoneair",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone Air",
+  "keys": [
+   "iphoneair"
+  ],
+  "queries": [
+   "iPhone Air back",
+   "iPhone Air"
+  ]
+ },
+ {
+  "id": "phonelens-iphoneair",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone Air",
+  "keys": [
+   "iphoneair"
+  ],
+  "queries": [
+   "iPhone Air camera",
+   "iPhone Air rear camera",
+   "iPhone Air back"
+  ]
+ },
+ {
+  "id": "cam-iphone17pro",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 17 Pro",
+  "keys": [
+   "iphone17pro"
+  ],
+  "queries": [
+   "iPhone 17 Pro back",
+   "iPhone 17 Pro"
+  ]
+ },
+ {
+  "id": "phonelens-iphone17pro",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 17 Pro",
+  "keys": [
+   "iphone17pro"
+  ],
+  "queries": [
+   "iPhone 17 Pro camera",
+   "iPhone 17 Pro rear camera",
+   "iPhone 17 Pro back"
+  ]
+ },
+ {
+  "id": "cam-iphone17promax",
+  "kind": "camera",
+  "brand": "Apple",
+  "display": "iPhone 17 Pro Max",
+  "keys": [
+   "iphone17promax"
+  ],
+  "queries": [
+   "iPhone 17 Pro Max back",
+   "iPhone 17 Pro Max"
+  ]
+ },
+ {
+  "id": "phonelens-iphone17promax",
+  "kind": "phonelens",
+  "brand": "Apple",
+  "display": "iPhone 17 Pro Max",
+  "keys": [
+   "iphone17promax"
+  ],
+  "queries": [
+   "iPhone 17 Pro Max camera",
+   "iPhone 17 Pro Max rear camera",
+   "iPhone 17 Pro Max back"
+  ]
+ },
+ {
+  "id": "cam-canoneos1dxmarkii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS-1D X Mark II",
+  "keys": [
+   "canoneos1dxmarkii"
+  ],
+  "queries": [
+   "Canon EOS-1D X Mark II"
+  ]
+ },
+ {
+  "id": "cam-canoneos1dxmarkiii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS-1D X Mark III",
+  "keys": [
+   "canoneos1dxmarkiii"
+  ],
+  "queries": [
+   "Canon EOS-1D X Mark III"
+  ]
+ },
+ {
+  "id": "cam-canoneosr1",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R1",
+  "keys": [
+   "canoneosr1"
+  ],
+  "queries": [
+   "Canon EOS R1"
+  ]
+ },
+ {
+  "id": "cam-canoneosr3",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R3",
+  "keys": [
+   "canoneosr3"
+  ],
+  "queries": [
+   "Canon EOS R3"
+  ]
+ },
+ {
+  "id": "cam-canoneosr5",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R5",
+  "keys": [
+   "canoneosr5"
+  ],
+  "queries": [
+   "Canon EOS R5"
+  ]
+ },
+ {
+  "id": "cam-canoneosr5markii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R5 Mark II",
+  "keys": [
+   "canoneosr5m2"
+  ],
+  "queries": [
+   "Canon EOS R5 Mark II"
+  ]
+ },
+ {
+  "id": "cam-canoneosr6",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R6",
+  "keys": [
+   "canoneosr6"
+  ],
+  "queries": [
+   "Canon EOS R6"
+  ]
+ },
+ {
+  "id": "cam-canoneosr6markii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R6 Mark II",
+  "keys": [
+   "canoneosr6m2"
+  ],
+  "queries": [
+   "Canon EOS R6 Mark II"
+  ]
+ },
+ {
+  "id": "cam-canoneosr6markiii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R6 Mark III",
+  "keys": [
+   "canoneosr6m3"
+  ],
+  "queries": [
+   "Canon EOS R6 Mark III"
+  ]
+ },
+ {
+  "id": "cam-canoneosr",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R",
+  "keys": [
+   "canoneosr"
+  ],
+  "queries": [
+   "Canon EOS R"
+  ]
+ },
+ {
+  "id": "cam-canoneosrp",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS RP",
+  "keys": [
+   "canoneosrp"
+  ],
+  "queries": [
+   "Canon EOS RP"
+  ]
+ },
+ {
+  "id": "cam-canoneosr8",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R8",
+  "keys": [
+   "canoneosr8"
+  ],
+  "queries": [
+   "Canon EOS R8"
+  ]
+ },
+ {
+  "id": "cam-canoneosr7",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R7",
+  "keys": [
+   "canoneosr7"
+  ],
+  "queries": [
+   "Canon EOS R7"
+  ]
+ },
+ {
+  "id": "cam-canoneosr10",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R10",
+  "keys": [
+   "canoneosr10"
+  ],
+  "queries": [
+   "Canon EOS R10"
+  ]
+ },
+ {
+  "id": "cam-canoneosr50",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R50",
+  "keys": [
+   "canoneosr50"
+  ],
+  "queries": [
+   "Canon EOS R50"
+  ]
+ },
+ {
+  "id": "cam-canoneosr100",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R100",
+  "keys": [
+   "canoneosr100"
+  ],
+  "queries": [
+   "Canon EOS R100"
+  ]
+ },
+ {
+  "id": "cam-canoneosr50v",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS R50 V",
+  "keys": [
+   "canoneosr50v"
+  ],
+  "queries": [
+   "Canon EOS R50 V"
+  ]
+ },
+ {
+  "id": "cam-canoneos5dmarkiv",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 5D Mark IV",
+  "keys": [
+   "canoneos5dmarkiv"
+  ],
+  "queries": [
+   "Canon EOS 5D Mark IV"
+  ]
+ },
+ {
+  "id": "cam-canoneos6dmarkii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 6D Mark II",
+  "keys": [
+   "canoneos6dmarkii"
+  ],
+  "queries": [
+   "Canon EOS 6D Mark II"
+  ]
+ },
+ {
+  "id": "cam-canoneos90d",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 90D",
+  "keys": [
+   "canoneos90d"
+  ],
+  "queries": [
+   "Canon EOS 90D"
+  ]
+ },
+ {
+  "id": "cam-canoneos80d",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 80D",
+  "keys": [
+   "canoneos80d"
+  ],
+  "queries": [
+   "Canon EOS 80D"
+  ]
+ },
+ {
+  "id": "cam-canoneos77d",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 77D",
+  "keys": [
+   "canoneos77d",
+   "canoneos9000d"
+  ],
+  "queries": [
+   "Canon EOS 77D"
+  ]
+ },
+ {
+  "id": "cam-canoneos800d",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 800D",
+  "keys": [
+   "canoneos800d",
+   "canoneoskissx9i",
+   "canoneosrebelt7i"
+  ],
+  "queries": [
+   "Canon EOS 800D"
+  ]
+ },
+ {
+  "id": "cam-canoneos850d",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 850D",
+  "keys": [
+   "canoneos850d",
+   "canoneoskissx10i",
+   "canoneosrebelt8i"
+  ],
+  "queries": [
+   "Canon EOS 850D"
+  ]
+ },
+ {
+  "id": "cam-canoneos250d",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 250D",
+  "keys": [
+   "canoneos250d",
+   "canoneoskissx10",
+   "canoneosrebelsl3"
+  ],
+  "queries": [
+   "Canon EOS 250D"
+  ]
+ },
+ {
+  "id": "cam-canoneos2000d",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS 2000D",
+  "keys": [
+   "canoneos2000d",
+   "canoneoskissx90",
+   "canoneosrebelt7"
+  ],
+  "queries": [
+   "Canon EOS 2000D"
+  ]
+ },
+ {
+  "id": "cam-canoneosm5",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS M5",
+  "keys": [
+   "canoneosm5"
+  ],
+  "queries": [
+   "Canon EOS M5"
+  ]
+ },
+ {
+  "id": "cam-canoneosm6",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS M6",
+  "keys": [
+   "canoneosm6"
+  ],
+  "queries": [
+   "Canon EOS M6"
+  ]
+ },
+ {
+  "id": "cam-canoneosm6markii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS M6 Mark II",
+  "keys": [
+   "canoneosm6markii"
+  ],
+  "queries": [
+   "Canon EOS M6 Mark II"
+  ]
+ },
+ {
+  "id": "cam-canoneosm50",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS M50",
+  "keys": [
+   "canoneoskissm",
+   "canoneosm50"
+  ],
+  "queries": [
+   "Canon EOS M50"
+  ]
+ },
+ {
+  "id": "cam-canoneosm50markii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS M50 Mark II",
+  "keys": [
+   "canoneoskissm2",
+   "canoneosm50m2"
+  ],
+  "queries": [
+   "Canon EOS M50 Mark II"
+  ]
+ },
+ {
+  "id": "cam-canoneosm200",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS M200",
+  "keys": [
+   "canoneosm200"
+  ],
+  "queries": [
+   "Canon EOS M200"
+  ]
+ },
+ {
+  "id": "cam-canoneosm100",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "EOS M100",
+  "keys": [
+   "canoneosm100"
+  ],
+  "queries": [
+   "Canon EOS M100"
+  ]
+ },
+ {
+  "id": "cam-canonpowershotg7xmarkii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "PowerShot G7 X Mark II",
+  "keys": [
+   "canonpowershotg7xmarkii"
+  ],
+  "queries": [
+   "Canon PowerShot G7 X Mark II"
+  ]
+ },
+ {
+  "id": "cam-canonpowershotg7xmarkiii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "PowerShot G7 X Mark III",
+  "keys": [
+   "canonpowershotg7xmarkiii"
+  ],
+  "queries": [
+   "Canon PowerShot G7 X Mark III"
+  ]
+ },
+ {
+  "id": "cam-canonpowershotg5xmarkii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "PowerShot G5 X Mark II",
+  "keys": [
+   "canonpowershotg5xmarkii"
+  ],
+  "queries": [
+   "Canon PowerShot G5 X Mark II"
+  ]
+ },
+ {
+  "id": "cam-canonpowershotg1xmarkiii",
+  "kind": "camera",
+  "brand": "Canon",
+  "display": "PowerShot G1 X Mark III",
+  "keys": [
+   "canonpowershotg1xmarkiii"
+  ],
+  "queries": [
+   "Canon PowerShot G1 X Mark III"
+  ]
+ },
+ {
+  "id": "cam-nikonz9",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 9",
+  "keys": [
+   "nikonz9"
+  ],
+  "queries": [
+   "Nikon Z 9"
+  ]
+ },
+ {
+  "id": "cam-nikonz8",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 8",
+  "keys": [
+   "nikonz8"
+  ],
+  "queries": [
+   "Nikon Z 8"
+  ]
+ },
+ {
+  "id": "cam-nikonz7",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 7",
+  "keys": [
+   "nikonz7"
+  ],
+  "queries": [
+   "Nikon Z 7"
+  ]
+ },
+ {
+  "id": "cam-nikonz7ii",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 7II",
+  "keys": [
+   "nikonz72"
+  ],
+  "queries": [
+   "Nikon Z 7II"
+  ]
+ },
+ {
+  "id": "cam-nikonz6",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 6",
+  "keys": [
+   "nikonz6"
+  ],
+  "queries": [
+   "Nikon Z 6"
+  ]
+ },
+ {
+  "id": "cam-nikonz6ii",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 6II",
+  "keys": [
+   "nikonz62"
+  ],
+  "queries": [
+   "Nikon Z 6II"
+  ]
+ },
+ {
+  "id": "cam-nikonz6iii",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 6III",
+  "keys": [
+   "nikonz63"
+  ],
+  "queries": [
+   "Nikon Z 6III"
+  ]
+ },
+ {
+  "id": "cam-nikonz5",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 5",
+  "keys": [
+   "nikonz5"
+  ],
+  "queries": [
+   "Nikon Z 5"
+  ]
+ },
+ {
+  "id": "cam-nikonz5ii",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z5II",
+  "keys": [
+   "nikonz52"
+  ],
+  "queries": [
+   "Nikon Z5II"
+  ]
+ },
+ {
+  "id": "cam-nikonzf",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z f",
+  "keys": [
+   "nikonzf"
+  ],
+  "queries": [
+   "Nikon Z f"
+  ]
+ },
+ {
+  "id": "cam-nikonzfc",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z fc",
+  "keys": [
+   "nikonzfc"
+  ],
+  "queries": [
+   "Nikon Z fc"
+  ]
+ },
+ {
+  "id": "cam-nikonz50",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 50",
+  "keys": [
+   "nikonz50"
+  ],
+  "queries": [
+   "Nikon Z 50"
+  ]
+ },
+ {
+  "id": "cam-nikonz50ii",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z50II",
+  "keys": [
+   "nikonz502"
+  ],
+  "queries": [
+   "Nikon Z50II"
+  ]
+ },
+ {
+  "id": "cam-nikonz30",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Z 30",
+  "keys": [
+   "nikonz30"
+  ],
+  "queries": [
+   "Nikon Z 30"
+  ]
+ },
+ {
+  "id": "cam-nikond850",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "D850",
+  "keys": [
+   "nikond850"
+  ],
+  "queries": [
+   "Nikon D850"
+  ]
+ },
+ {
+  "id": "cam-nikond780",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "D780",
+  "keys": [
+   "nikond780"
+  ],
+  "queries": [
+   "Nikon D780"
+  ]
+ },
+ {
+  "id": "cam-nikond500",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "D500",
+  "keys": [
+   "nikond500"
+  ],
+  "queries": [
+   "Nikon D500"
+  ]
+ },
+ {
+  "id": "cam-nikond7500",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "D7500",
+  "keys": [
+   "nikond7500"
+  ],
+  "queries": [
+   "Nikon D7500"
+  ]
+ },
+ {
+  "id": "cam-nikond5600",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "D5600",
+  "keys": [
+   "nikond5600"
+  ],
+  "queries": [
+   "Nikon D5600"
+  ]
+ },
+ {
+  "id": "cam-nikond3500",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "D3500",
+  "keys": [
+   "nikond3500"
+  ],
+  "queries": [
+   "Nikon D3500"
+  ]
+ },
+ {
+  "id": "cam-nikond6",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "D6",
+  "keys": [
+   "nikond6"
+  ],
+  "queries": [
+   "Nikon D6"
+  ]
+ },
+ {
+  "id": "cam-nikond5",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "D5",
+  "keys": [
+   "nikond5"
+  ],
+  "queries": [
+   "Nikon D5"
+  ]
+ },
+ {
+  "id": "cam-nikoncoolpixp1000",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Coolpix P1000",
+  "keys": [
+   "coolpixp1000"
+  ],
+  "queries": [
+   "Nikon Coolpix P1000"
+  ]
+ },
+ {
+  "id": "cam-nikoncoolpixp950",
+  "kind": "camera",
+  "brand": "Nikon",
+  "display": "Coolpix P950",
+  "keys": [
+   "coolpixp950"
+  ],
+  "queries": [
+   "Nikon Coolpix P950"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha1",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 1",
+  "keys": [
+   "ilce1"
+  ],
+  "queries": [
+   "Sony Alpha 1"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha1ii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 1 II",
+  "keys": [
+   "ilce1m2"
+  ],
+  "queries": [
+   "Sony Alpha 1 II"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha9",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 9",
+  "keys": [
+   "ilce9"
+  ],
+  "queries": [
+   "Sony Alpha 9"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha9ii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 9 II",
+  "keys": [
+   "ilce9m2"
+  ],
+  "queries": [
+   "Sony Alpha 9 II"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha9iii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 9 III",
+  "keys": [
+   "ilce9m3"
+  ],
+  "queries": [
+   "Sony Alpha 9 III"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7iii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7 III",
+  "keys": [
+   "ilce7m3"
+  ],
+  "queries": [
+   "Sony Alpha 7 III"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7iv",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7 IV",
+  "keys": [
+   "ilce7m4"
+  ],
+  "queries": [
+   "Sony Alpha 7 IV"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7v",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7 V",
+  "keys": [
+   "ilce7m5"
+  ],
+  "queries": [
+   "Sony Alpha 7 V"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7riii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7R III",
+  "keys": [
+   "ilce7rm3",
+   "ilce7rm3a"
+  ],
+  "queries": [
+   "Sony Alpha 7R III"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7riv",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7R IV",
+  "keys": [
+   "ilce7rm4",
+   "ilce7rm4a"
+  ],
+  "queries": [
+   "Sony Alpha 7R IV"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7rv",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7R V",
+  "keys": [
+   "ilce7rm5"
+  ],
+  "queries": [
+   "Sony Alpha 7R V"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7siii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7S III",
+  "keys": [
+   "ilce7sm3"
+  ],
+  "queries": [
+   "Sony Alpha 7S III"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7c",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7C",
+  "keys": [
+   "ilce7c"
+  ],
+  "queries": [
+   "Sony Alpha 7C"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7cii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7C II",
+  "keys": [
+   "ilce7cm2"
+  ],
+  "queries": [
+   "Sony Alpha 7C II"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha7cr",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 7CR",
+  "keys": [
+   "ilce7cr"
+  ],
+  "queries": [
+   "Sony Alpha 7CR"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha6100",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 6100",
+  "keys": [
+   "ilce6100"
+  ],
+  "queries": [
+   "Sony Alpha 6100"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha6300",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 6300",
+  "keys": [
+   "ilce6300"
+  ],
+  "queries": [
+   "Sony Alpha 6300"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha6400",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 6400",
+  "keys": [
+   "ilce6400"
+  ],
+  "queries": [
+   "Sony Alpha 6400"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha6500",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 6500",
+  "keys": [
+   "ilce6500"
+  ],
+  "queries": [
+   "Sony Alpha 6500"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha6600",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 6600",
+  "keys": [
+   "ilce6600"
+  ],
+  "queries": [
+   "Sony Alpha 6600"
+  ]
+ },
+ {
+  "id": "cam-sonyalpha6700",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "Alpha 6700",
+  "keys": [
+   "ilce6700"
+  ],
+  "queries": [
+   "Sony Alpha 6700"
+  ]
+ },
+ {
+  "id": "cam-sonyzve10",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "ZV-E10",
+  "keys": [
+   "zve10"
+  ],
+  "queries": [
+   "Sony ZV-E10"
+  ]
+ },
+ {
+  "id": "cam-sonyzve10ii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "ZV-E10 II",
+  "keys": [
+   "zve10m2"
+  ],
+  "queries": [
+   "Sony ZV-E10 II"
+  ]
+ },
+ {
+  "id": "cam-sonyzve1",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "ZV-E1",
+  "keys": [
+   "zve1"
+  ],
+  "queries": [
+   "Sony ZV-E1"
+  ]
+ },
+ {
+  "id": "cam-sonyzv1",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "ZV-1",
+  "keys": [
+   "zv1"
+  ],
+  "queries": [
+   "Sony ZV-1"
+  ]
+ },
+ {
+  "id": "cam-sonyzv1ii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "ZV-1 II",
+  "keys": [
+   "zv1m2"
+  ],
+  "queries": [
+   "Sony ZV-1 II"
+  ]
+ },
+ {
+  "id": "cam-sonyzv1f",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "ZV-1F",
+  "keys": [
+   "zv1f"
+  ],
+  "queries": [
+   "Sony ZV-1F"
+  ]
+ },
+ {
+  "id": "cam-sonyrx100v",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "RX100 V",
+  "keys": [
+   "dscrx100m5",
+   "dscrx100m5a"
+  ],
+  "queries": [
+   "Sony RX100 V"
+  ]
+ },
+ {
+  "id": "cam-sonyrx100vi",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "RX100 VI",
+  "keys": [
+   "dscrx100m6"
+  ],
+  "queries": [
+   "Sony RX100 VI"
+  ]
+ },
+ {
+  "id": "cam-sonyrx100vii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "RX100 VII",
+  "keys": [
+   "dscrx100m7"
+  ],
+  "queries": [
+   "Sony RX100 VII"
+  ]
+ },
+ {
+  "id": "cam-sonyrx10iv",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "RX10 IV",
+  "keys": [
+   "dscrx10m4"
+  ],
+  "queries": [
+   "Sony RX10 IV"
+  ]
+ },
+ {
+  "id": "cam-sonyrx1riii",
+  "kind": "camera",
+  "brand": "Sony",
+  "display": "RX1R III",
+  "keys": [
+   "dscrx1rm3"
+  ],
+  "queries": [
+   "Sony RX1R III"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt2",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T2",
+  "keys": [
+   "xt2"
+  ],
+  "queries": [
+   "Fujifilm X-T2"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt3",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T3",
+  "keys": [
+   "xt3"
+  ],
+  "queries": [
+   "Fujifilm X-T3"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt4",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T4",
+  "keys": [
+   "xt4"
+  ],
+  "queries": [
+   "Fujifilm X-T4"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt5",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T5",
+  "keys": [
+   "xt5"
+  ],
+  "queries": [
+   "Fujifilm X-T5"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt20",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T20",
+  "keys": [
+   "xt20"
+  ],
+  "queries": [
+   "Fujifilm X-T20"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt30",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T30",
+  "keys": [
+   "xt30"
+  ],
+  "queries": [
+   "Fujifilm X-T30"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt30ii",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T30 II",
+  "keys": [
+   "xt30ii"
+  ],
+  "queries": [
+   "Fujifilm X-T30 II"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt50",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T50",
+  "keys": [
+   "xt50"
+  ],
+  "queries": [
+   "Fujifilm X-T50"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt100",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T100",
+  "keys": [
+   "xt100"
+  ],
+  "queries": [
+   "Fujifilm X-T100"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxt200",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-T200",
+  "keys": [
+   "xt200"
+  ],
+  "queries": [
+   "Fujifilm X-T200"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxh1",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-H1",
+  "keys": [
+   "xh1"
+  ],
+  "queries": [
+   "Fujifilm X-H1"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxh2",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-H2",
+  "keys": [
+   "xh2"
+  ],
+  "queries": [
+   "Fujifilm X-H2"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxh2s",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-H2S",
+  "keys": [
+   "xh2s"
+  ],
+  "queries": [
+   "Fujifilm X-H2S"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxpro2",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-Pro2",
+  "keys": [
+   "xpro2"
+  ],
+  "queries": [
+   "Fujifilm X-Pro2"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxpro3",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-Pro3",
+  "keys": [
+   "xpro3"
+  ],
+  "queries": [
+   "Fujifilm X-Pro3"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxe3",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-E3",
+  "keys": [
+   "xe3"
+  ],
+  "queries": [
+   "Fujifilm X-E3"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxe4",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-E4",
+  "keys": [
+   "xe4"
+  ],
+  "queries": [
+   "Fujifilm X-E4"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxe5",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-E5",
+  "keys": [
+   "xe5"
+  ],
+  "queries": [
+   "Fujifilm X-E5"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxs10",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-S10",
+  "keys": [
+   "xs10"
+  ],
+  "queries": [
+   "Fujifilm X-S10"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxs20",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-S20",
+  "keys": [
+   "xs20"
+  ],
+  "queries": [
+   "Fujifilm X-S20"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxm5",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-M5",
+  "keys": [
+   "xm5"
+  ],
+  "queries": [
+   "Fujifilm X-M5"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxa5",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-A5",
+  "keys": [
+   "xa5"
+  ],
+  "queries": [
+   "Fujifilm X-A5"
+  ]
+ },
+ {
+  "id": "cam-fujifilmxa7",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X-A7",
+  "keys": [
+   "xa7"
+  ],
+  "queries": [
+   "Fujifilm X-A7"
+  ]
+ },
+ {
+  "id": "cam-fujifilmx100f",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X100F",
+  "keys": [
+   "x100f"
+  ],
+  "queries": [
+   "Fujifilm X100F"
+  ]
+ },
+ {
+  "id": "cam-fujifilmx100v",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X100V",
+  "keys": [
+   "x100v"
+  ],
+  "queries": [
+   "Fujifilm X100V"
+  ]
+ },
+ {
+  "id": "cam-fujifilmx100vi",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "X100VI",
+  "keys": [
+   "x100vi"
+  ],
+  "queries": [
+   "Fujifilm X100VI"
+  ]
+ },
+ {
+  "id": "cam-fujifilmgfx50s",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "GFX 50S",
+  "keys": [
+   "gfx50s"
+  ],
+  "queries": [
+   "Fujifilm GFX 50S"
+  ]
+ },
+ {
+  "id": "cam-fujifilmgfx50r",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "GFX 50R",
+  "keys": [
+   "gfx50r"
+  ],
+  "queries": [
+   "Fujifilm GFX 50R"
+  ]
+ },
+ {
+  "id": "cam-fujifilmgfx100",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "GFX100",
+  "keys": [
+   "gfx100"
+  ],
+  "queries": [
+   "Fujifilm GFX100"
+  ]
+ },
+ {
+  "id": "cam-fujifilmgfx100s",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "GFX100S",
+  "keys": [
+   "gfx100s"
+  ],
+  "queries": [
+   "Fujifilm GFX100S"
+  ]
+ },
+ {
+  "id": "cam-fujifilmgfx100ii",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "GFX100 II",
+  "keys": [
+   "gfx100ii"
+  ],
+  "queries": [
+   "Fujifilm GFX100 II"
+  ]
+ },
+ {
+  "id": "cam-fujifilmgfx100sii",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "GFX100S II",
+  "keys": [
+   "gfx100sii"
+  ],
+  "queries": [
+   "Fujifilm GFX100S II"
+  ]
+ },
+ {
+  "id": "cam-fujifilmgfx100rf",
+  "kind": "camera",
+  "brand": "Fujifilm",
+  "display": "GFX100RF",
+  "keys": [
+   "gfx100rf"
+  ],
+  "queries": [
+   "Fujifilm GFX100RF"
+  ]
+ },
+ {
+  "id": "cam-omsystemom1",
+  "kind": "camera",
+  "brand": "OM System",
+  "display": "OM-1",
+  "keys": [
+   "om1"
+  ],
+  "queries": [
+   "OM System OM-1"
+  ]
+ },
+ {
+  "id": "cam-omsystemom1markii",
+  "kind": "camera",
+  "brand": "OM System",
+  "display": "OM-1 Mark II",
+  "keys": [
+   "om1markii"
+  ],
+  "queries": [
+   "OM System OM-1 Mark II"
+  ]
+ },
+ {
+  "id": "cam-omsystemom3",
+  "kind": "camera",
+  "brand": "OM System",
+  "display": "OM-3",
+  "keys": [
+   "om3"
+  ],
+  "queries": [
+   "OM System OM-3"
+  ]
+ },
+ {
+  "id": "cam-omsystemom5",
+  "kind": "camera",
+  "brand": "OM System",
+  "display": "OM-5",
+  "keys": [
+   "om5"
+  ],
+  "queries": [
+   "OM System OM-5"
+  ]
+ },
+ {
+  "id": "cam-olympusomdem1markii",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "OM-D E-M1 Mark II",
+  "keys": [
+   "em1markii"
+  ],
+  "queries": [
+   "Olympus OM-D E-M1 Mark II"
+  ]
+ },
+ {
+  "id": "cam-olympusomdem1markiii",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "OM-D E-M1 Mark III",
+  "keys": [
+   "em1markiii"
+  ],
+  "queries": [
+   "Olympus OM-D E-M1 Mark III"
+  ]
+ },
+ {
+  "id": "cam-olympusomdem1x",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "OM-D E-M1X",
+  "keys": [
+   "em1x"
+  ],
+  "queries": [
+   "Olympus OM-D E-M1X"
+  ]
+ },
+ {
+  "id": "cam-olympusomdem5markiii",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "OM-D E-M5 Mark III",
+  "keys": [
+   "em5markiii"
+  ],
+  "queries": [
+   "Olympus OM-D E-M5 Mark III"
+  ]
+ },
+ {
+  "id": "cam-olympusomdem10markiii",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "OM-D E-M10 Mark III",
+  "keys": [
+   "em10markiii"
+  ],
+  "queries": [
+   "Olympus OM-D E-M10 Mark III"
+  ]
+ },
+ {
+  "id": "cam-olympusomdem10markiv",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "OM-D E-M10 Mark IV",
+  "keys": [
+   "em10markiv"
+  ],
+  "queries": [
+   "Olympus OM-D E-M10 Mark IV"
+  ]
+ },
+ {
+  "id": "cam-olympuspenf",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "PEN-F",
+  "keys": [
+   "penf"
+  ],
+  "queries": [
+   "Olympus PEN-F"
+  ]
+ },
+ {
+  "id": "cam-olympuspenepl9",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "PEN E-PL9",
+  "keys": [
+   "epl9"
+  ],
+  "queries": [
+   "Olympus PEN E-PL9"
+  ]
+ },
+ {
+  "id": "cam-olympuspenepl10",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "PEN E-PL10",
+  "keys": [
+   "epl10"
+  ],
+  "queries": [
+   "Olympus PEN E-PL10"
+  ]
+ },
+ {
+  "id": "cam-olympuspenep7",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "PEN E-P7",
+  "keys": [
+   "ep7"
+  ],
+  "queries": [
+   "Olympus PEN E-P7"
+  ]
+ },
+ {
+  "id": "cam-olympustoughtg6",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "Tough TG-6",
+  "keys": [
+   "tg6"
+  ],
+  "queries": [
+   "Olympus Tough TG-6"
+  ]
+ },
+ {
+  "id": "cam-olympustoughtg7",
+  "kind": "camera",
+  "brand": "Olympus",
+  "display": "Tough TG-7",
+  "keys": [
+   "tg7"
+  ],
+  "queries": [
+   "Olympus Tough TG-7"
+  ]
+ },
+ {
+  "id": "cam-leicaq2",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "Q2",
+  "keys": [
+   "leicaq2"
+  ],
+  "queries": [
+   "Leica Q2"
+  ]
+ },
+ {
+  "id": "cam-leicaq3",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "Q3",
+  "keys": [
+   "leicaq3"
+  ],
+  "queries": [
+   "Leica Q3"
+  ]
+ },
+ {
+  "id": "cam-leicaq343",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "Q3 43",
+  "keys": [
+   "leicaq343"
+  ],
+  "queries": [
+   "Leica Q3 43"
+  ]
+ },
+ {
+  "id": "cam-leicam10",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "M10",
+  "keys": [
+   "leicam10"
+  ],
+  "queries": [
+   "Leica M10"
+  ]
+ },
+ {
+  "id": "cam-leicam10r",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "M10-R",
+  "keys": [
+   "leicam10r"
+  ],
+  "queries": [
+   "Leica M10-R"
+  ]
+ },
+ {
+  "id": "cam-leicam10p",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "M10-P",
+  "keys": [
+   "leicam10p"
+  ],
+  "queries": [
+   "Leica M10-P"
+  ]
+ },
+ {
+  "id": "cam-leicam11",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "M11",
+  "keys": [
+   "leicam11"
+  ],
+  "queries": [
+   "Leica M11"
+  ]
+ },
+ {
+  "id": "cam-leicam11p",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "M11-P",
+  "keys": [
+   "leicam11p"
+  ],
+  "queries": [
+   "Leica M11-P"
+  ]
+ },
+ {
+  "id": "cam-leicasl2",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "SL2",
+  "keys": [
+   "leicasl2"
+  ],
+  "queries": [
+   "Leica SL2"
+  ]
+ },
+ {
+  "id": "cam-leicasl2s",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "SL2-S",
+  "keys": [
+   "leicasl2s"
+  ],
+  "queries": [
+   "Leica SL2-S"
+  ]
+ },
+ {
+  "id": "cam-leicasl3",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "SL3",
+  "keys": [
+   "leicasl3"
+  ],
+  "queries": [
+   "Leica SL3"
+  ]
+ },
+ {
+  "id": "cam-leicacl",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "CL",
+  "keys": [
+   "leicacl"
+  ],
+  "queries": [
+   "Leica CL"
+  ]
+ },
+ {
+  "id": "cam-leicadlux7",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "D-Lux 7",
+  "keys": [
+   "leicadlux7"
+  ],
+  "queries": [
+   "Leica D-Lux 7"
+  ]
+ },
+ {
+  "id": "cam-leicadlux8",
+  "kind": "camera",
+  "brand": "Leica",
+  "display": "D-Lux 8",
+  "keys": [
+   "leicadlux8"
+  ],
+  "queries": [
+   "Leica D-Lux 8"
+  ]
+ },
+ {
+  "id": "cam-ricohgriii",
+  "kind": "camera",
+  "brand": "Ricoh",
+  "display": "GR III",
+  "keys": [
+   "ricohgriii"
+  ],
+  "queries": [
+   "Ricoh GR III"
+  ]
+ },
+ {
+  "id": "cam-ricohgriiix",
+  "kind": "camera",
+  "brand": "Ricoh",
+  "display": "GR IIIx",
+  "keys": [
+   "ricohgriiix"
+  ],
+  "queries": [
+   "Ricoh GR IIIx"
+  ]
+ },
+ {
+  "id": "cam-ricohgriv",
+  "kind": "camera",
+  "brand": "Ricoh",
+  "display": "GR IV",
+  "keys": [
+   "ricohgriv"
+  ],
+  "queries": [
+   "Ricoh GR IV"
+  ]
+ },
+ {
+  "id": "cam-pentaxk1markii",
+  "kind": "camera",
+  "brand": "Pentax",
+  "display": "K-1 Mark II",
+  "keys": [
+   "pentaxk1markii"
+  ],
+  "queries": [
+   "Pentax K-1 Mark II"
+  ]
+ },
+ {
+  "id": "cam-pentaxk3markiii",
+  "kind": "camera",
+  "brand": "Pentax",
+  "display": "K-3 Mark III",
+  "keys": [
+   "pentaxk3markiii"
+  ],
+  "queries": [
+   "Pentax K-3 Mark III"
+  ]
+ },
+ {
+  "id": "cam-pentaxkf",
+  "kind": "camera",
+  "brand": "Pentax",
+  "display": "KF",
+  "keys": [
+   "pentaxkf"
+  ],
+  "queries": [
+   "Pentax KF"
+  ]
+ },
+ {
+  "id": "cam-pentaxk70",
+  "kind": "camera",
+  "brand": "Pentax",
+  "display": "K-70",
+  "keys": [
+   "pentaxk70"
+  ],
+  "queries": [
+   "Pentax K-70"
+  ]
+ },
+ {
+  "id": "cam-sigmafp",
+  "kind": "camera",
+  "brand": "Sigma",
+  "display": "fp",
+  "keys": [
+   "fp"
+  ],
+  "queries": [
+   "Sigma fp"
+  ]
+ },
+ {
+  "id": "cam-sigmafpl",
+  "kind": "camera",
+  "brand": "Sigma",
+  "display": "fp L",
+  "keys": [
+   "fpl"
+  ],
+  "queries": [
+   "Sigma fp L"
+  ]
+ },
+ {
+  "id": "cam-sigmabf",
+  "kind": "camera",
+  "brand": "Sigma",
+  "display": "BF",
+  "keys": [
+   "bf"
+  ],
+  "queries": [
+   "Sigma BF"
+  ]
+ },
+ {
+  "id": "cam-hasselbladx1d50c",
+  "kind": "camera",
+  "brand": "Hasselblad",
+  "display": "X1D-50c",
+  "keys": [
+   "x1d50c"
+  ],
+  "queries": [
+   "Hasselblad X1D-50c"
+  ]
+ },
+ {
+  "id": "cam-hasselbladx1dii50c",
+  "kind": "camera",
+  "brand": "Hasselblad",
+  "display": "X1D II 50C",
+  "keys": [
+   "x1dii50c"
+  ],
+  "queries": [
+   "Hasselblad X1D II 50C"
+  ]
+ },
+ {
+  "id": "cam-hasselbladx2d100c",
+  "kind": "camera",
+  "brand": "Hasselblad",
+  "display": "X2D 100C",
+  "keys": [
+   "x2d100c"
+  ],
+  "queries": [
+   "Hasselblad X2D 100C"
+  ]
+ },
+ {
+  "id": "cam-hasselblad907x50c",
+  "kind": "camera",
+  "brand": "Hasselblad",
+  "display": "907X 50C",
+  "keys": [
+   "907x"
+  ],
+  "queries": [
+   "Hasselblad 907X 50C"
+  ]
+ },
+ {
+  "id": "cam-djimavic2pro",
+  "kind": "camera",
+  "brand": "DJI",
+  "display": "Mavic 2 Pro",
+  "keys": [
+   "l1d20c"
+  ],
+  "queries": [
+   "DJI Mavic 2 Pro"
+  ]
+ },
+ {
+  "id": "cam-djimavic3",
+  "kind": "camera",
+  "brand": "DJI",
+  "display": "Mavic 3",
+  "keys": [
+   "l2d20c"
+  ],
+  "queries": [
+   "DJI Mavic 3"
+  ]
+ },
+ {
+  "id": "cam-djimavicair2",
+  "kind": "camera",
+  "brand": "DJI",
+  "display": "Mavic Air 2",
+  "keys": [
+   "fc3170"
+  ],
+  "queries": [
+   "DJI Mavic Air 2"
+  ]
+ },
+ {
+  "id": "cam-djiair2s",
+  "kind": "camera",
+  "brand": "DJI",
+  "display": "Air 2S",
+  "keys": [
+   "fc3411"
+  ],
+  "queries": [
+   "DJI Air 2S"
+  ]
+ },
+ {
+  "id": "cam-djimini2",
+  "kind": "camera",
+  "brand": "DJI",
+  "display": "Mini 2",
+  "keys": [
+   "fc7303"
+  ],
+  "queries": [
+   "DJI Mini 2"
+  ]
+ },
+ {
+  "id": "cam-djimini3pro",
+  "kind": "camera",
+  "brand": "DJI",
+  "display": "Mini 3 Pro",
+  "keys": [
+   "fc3582"
+  ],
+  "queries": [
+   "DJI Mini 3 Pro"
+  ]
+ },
+ {
+  "id": "cam-djimini4pro",
+  "kind": "camera",
+  "brand": "DJI",
+  "display": "Mini 4 Pro",
+  "keys": [
+   "fc8482"
+  ],
+  "queries": [
+   "DJI Mini 4 Pro"
+  ]
+ },
+ {
+  "id": "cam-djiphantom4pro",
+  "kind": "camera",
+  "brand": "DJI",
+  "display": "Phantom 4 Pro",
+  "keys": [
+   "fc6310"
+  ],
+  "queries": [
+   "DJI Phantom 4 Pro"
+  ]
+ },
+ {
+  "id": "cam-goprohero5black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO5 Black",
+  "keys": [
+   "hero5black"
+  ],
+  "queries": [
+   "GoPro HERO5 Black"
+  ]
+ },
+ {
+  "id": "cam-goprohero6black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO6 Black",
+  "keys": [
+   "hero6black"
+  ],
+  "queries": [
+   "GoPro HERO6 Black"
+  ]
+ },
+ {
+  "id": "cam-goprohero7black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO7 Black",
+  "keys": [
+   "hero7black"
+  ],
+  "queries": [
+   "GoPro HERO7 Black"
+  ]
+ },
+ {
+  "id": "cam-goprohero8black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO8 Black",
+  "keys": [
+   "hero8black"
+  ],
+  "queries": [
+   "GoPro HERO8 Black"
+  ]
+ },
+ {
+  "id": "cam-goprohero9black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO9 Black",
+  "keys": [
+   "hero9black"
+  ],
+  "queries": [
+   "GoPro HERO9 Black"
+  ]
+ },
+ {
+  "id": "cam-goprohero10black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO10 Black",
+  "keys": [
+   "hero10black"
+  ],
+  "queries": [
+   "GoPro HERO10 Black"
+  ]
+ },
+ {
+  "id": "cam-goprohero11black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO11 Black",
+  "keys": [
+   "hero11black"
+  ],
+  "queries": [
+   "GoPro HERO11 Black"
+  ]
+ },
+ {
+  "id": "cam-goprohero12black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO12 Black",
+  "keys": [
+   "hero12black"
+  ],
+  "queries": [
+   "GoPro HERO12 Black"
+  ]
+ },
+ {
+  "id": "cam-goprohero13black",
+  "kind": "camera",
+  "brand": "GoPro",
+  "display": "HERO13 Black",
+  "keys": [
+   "hero13black"
+  ],
+  "queries": [
+   "GoPro HERO13 Black"
+  ]
+ }
+]
