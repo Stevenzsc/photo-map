@@ -17,7 +17,7 @@ per = int(sys.argv[3]) if len(sys.argv) > 3 else 12
 names = {e["id"]: e["display"] for e in catalog}
 res = json.load(open(os.path.join(outdir, "candidates.json")))
 items = [(eid, c) for eid, cs in res.items() for c in cs]
-cell, cols = 300, 4
+cell, cols = 240, 5
 os.makedirs(os.path.join(outdir, "sheets"), exist_ok=True)
 for n in range(0, len(items), per):
     chunk = items[n:n + per]

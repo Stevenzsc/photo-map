@@ -7,13 +7,20 @@ def squash(s):
 
 entries = []
 
+def dedupe(xs):
+    out = []
+    for x in xs:
+        if x not in out:
+            out.append(x)
+    return out
+
 def cam(brand, display, exif, queries=None):
     exif = exif if isinstance(exif, list) else [exif]
     entries.append({
         "id": "cam-" + squash(brand + display),
         "kind": "camera", "brand": brand, "display": display,
         "keys": sorted({squash(e) for e in exif}),
-        "queries": queries or [f"{brand} {display}"],
+        "queries": dedupe((queries or [f"{brand} {display}"]) + [x if x.lower().startswith(brand.lower().split()[0]) else f"{brand} {x}" for x in exif]),
     })
 
 def lens(brand, display, exif, queries):
