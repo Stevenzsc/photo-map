@@ -1,0 +1,157 @@
+# Gear image credits
+
+Gear photos bundled in the app come from Wikimedia Commons under the licences listed. Backgrounds were removed and images cropped and resized; each edited image keeps the licence of its source.
+
+- Canon EOS-1D X Mark II (camera): [Canon EOS-1D X Mark II.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS-1D_X_Mark_II.jpg), Harrison Jones, CC BY-SA 4.0; background removed.
+- Canon EOS-1D X Mark III (camera): [Canon EOS-1DX Mark III.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS-1DX_Mark_III.jpg), Harrison Jones, CC BY-SA 4.0; background removed.
+- Canon EOS 250D (camera): [Canon EOS 250D 4.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_250D_4.jpg), Vera de Kok, CC0; background removed.
+- Canon EOS 5D Mark IV (camera): [Canon EOS-5D-Mark-IV-01.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS-5D-Mark-IV-01.jpg), CEphoto, Uwe Aranas, CC BY-SA 3.0; background removed.
+- Canon EOS 6D Mark II (camera): [Canon EOS 6D Mark II by EF50mm F1.2L USM.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_6D_Mark_II_by_EF50mm_F1.2L_USM.jpg), 根川大橋 (Negawa Ohashi), CC BY-SA 4.0; background removed.
+- Canon EOS 77D (camera): [Canon EOS 9000D front-left 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_9000D_front-left_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
+- Canon EOS 800D (camera): [Canon EOS Kiss X9i front-left 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_Kiss_X9i_front-left_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
+- Canon EOS 80D (camera): [Canon EOS 80D 3.JPG](https://commons.wikimedia.org/wiki/File:Canon_EOS_80D_3.JPG), MKFI, Public domain; background removed.
+- Canon EOS 90D (camera): [Canon EOS 90D.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_90D.jpg), Jean-Paul GALLOIS, CC BY-SA 4.0; background removed.
+- Canon EOS M100 (camera): [Canon EOS M100 black 02.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M100_black_02.jpg), Marcel Rogge, CC BY-SA 4.0; background removed.
+- Canon EOS M200 (camera): [Canon EOS M200.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M200.jpg), Henry Söderlund from Helsinki, Finland, CC BY 2.0; background removed.
+- Canon EOS M5 (camera): [Canon EOS M5 front-left 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M5_front-left_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
+- Canon EOS M6 Mark II (camera): [Canon EOS M6 Mark II, 01.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_M6_Mark_II,_01.jpg), Malopez 21, CC BY-SA 4.0; background removed.
+- Canon EOS R (camera): [Canon EOS R.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R.jpg), [Tycho] talk , http://shansov.net, CC0; background removed.
+- Canon EOS R3 (camera): [Canon EOS R3.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R3.jpg), Harrison Jones, CC BY-SA 4.0; background removed.
+- Canon EOS R5 (camera): [Canon EOS R5.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R5.jpg), Harrison Jones, CC BY-SA 4.0; background removed.
+- Canon EOS R50 (camera): [Canon EOS R50, White, 3.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R50,_White,_3.jpg), Kent Madsen, CC BY-SA 2.0; background removed.
+- Canon EOS R6 Mark II (camera): [Canon EOS R6 Mark II 9 jan 2023d.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_II_9_jan_2023d.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Canon EOS R6 Mark III (camera): [Canon EOS R6 Mark III 26 nov 2025b.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R6_Mark_III_26_nov_2025b.jpg), 昼落ち, CC0; background removed.
+- Canon EOS R7 (camera): [Canon EOS R7.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R7.jpg), Henry Söderlund, CC BY 2.0; background removed.
+- Canon EOS R8 (camera): [Canon EOS R8 27 may 2023a.jpg](https://commons.wikimedia.org/wiki/File:Canon_EOS_R8_27_may_2023a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Canon PowerShot G7 X Mark II (camera): [Canon PowerShot G7 X Mark II.jpg](https://commons.wikimedia.org/wiki/File:Canon_PowerShot_G7_X_Mark_II.jpg), Urban Versis 32, CC BY-SA 4.0; background removed.
+- Fujifilm GFX100 (camera): [Fujifilm GFX100 26 oct 2019c.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_GFX100_26_oct_2019c.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Fujifilm GFX100 II (camera): [Fujifilm GFX100 II 2 dec 2023e.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_GFX100_II_2_dec_2023e.jpg), 昼落ち, CC BY 4.0; background removed.
+- Fujifilm GFX100S II (camera): [Fujifilm GFX100S II 25 may 2024a.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_GFX100S_II_25_may_2024a.jpg), 昼落ち, CC0; background removed.
+- Fujifilm GFX 50R (camera): [Fujifilm GFX 50R 9 feb 2020a.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_GFX_50R_9_feb_2020a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Fujifilm GFX 50S (camera): [Fujifilm GFX 50S.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_GFX_50S.jpg), Esquilo, CC BY-SA 3.0; background removed.
+- Fujifilm X100F (camera): [Fujifilm X100F.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X100F.jpg), Ishootyoudotcom, CC BY-SA 4.0; background removed.
+- Fujifilm X100V (camera): [Fujifilm X100V 9 feb 2020b.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X100V_9_feb_2020b.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Fujifilm X-A5 (camera): [FUJIFILM X-A5.jpg](https://commons.wikimedia.org/wiki/File:FUJIFILM_X-A5.jpg), Thomdebeus, CC BY-SA 4.0; background removed.
+- Fujifilm X-E4 (camera): [Fujifilm X-E4.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-E4.jpg), Ollicosmotic, CC BY-SA 4.0; background removed.
+- Fujifilm X-E5 (camera): [Fujifilm X-E5 4 jul 2025a.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-E5_4_jul_2025a.jpg), 昼落ち, CC0; background removed.
+- Fujifilm X-H2S (camera): [Fujifilm-X-H2S.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm-X-H2S.jpg), Aps1729, CC0; background removed.
+- Fujifilm X-M5 (camera): [Fujifilm X-M5 18 oct 2024a.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-M5_18_oct_2024a.jpg), 昼落ち, CC0; background removed.
+- Fujifilm X-Pro2 (camera): [Fujifilm-x-pro2.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm-x-pro2.jpg), TypeZero, CC BY-SA 4.0; background removed.
+- Fujifilm X-Pro3 (camera): [Fujifilm X-Pro3 26 oct 2019a.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-Pro3_26_oct_2019a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Fujifilm X-T100 (camera): [Fujifilm X-T100 8 Jun 2018b.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-T100_8_Jun_2018b.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Fujifilm X-T2 (camera): [Fujifilm X-T2 20160716a.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-T2_20160716a.jpg), Focus35mm, CC BY-SA 4.0; background removed.
+- Fujifilm X-T20 (camera): [Fujifilm X-T20.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-T20.jpg), Hurk87, CC BY 4.0; background removed.
+- Fujifilm X-T200 (camera): [Fujifilm X-T200 9 feb 2020a.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-T200_9_feb_2020a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Fujifilm X-T3 (camera): [Fujifilm X-T3 7 sep 2018g.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-T3_7_sep_2018g.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Fujifilm X-T30 II (camera): [Fujifilm X-T30 II.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm_X-T30_II.jpg), Henry Söderlund, CC BY 2.0; background removed.
+- Fujifilm X-T5 (camera): [Fujifilm-X-T5.jpg](https://commons.wikimedia.org/wiki/File:Fujifilm-X-T5.jpg), Aps1729, CC0; background removed.
+- Apple iPhone 12 mini (camera): [IPhone 12 mini.jpg](https://commons.wikimedia.org/wiki/File:IPhone_12_mini.jpg), Ssu, CC BY-SA 4.0; background removed.
+- Apple iPhone 12 Pro Max (camera): [IPhone-12-Pro-Max(Blue).jpg](https://commons.wikimedia.org/wiki/File:IPhone-12-Pro-Max(Blue).jpg), KeySpace, CC BY-SA 4.0; background removed.
+- Apple iPhone 13 Pro (camera): [Back of the iPhone 13 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_13_Pro.jpg), Hajoon0102, CC BY-SA 4.0; background removed.
+- Apple iPhone 14 Plus (camera): [A blue iPhone 14 Plus.jpg](https://commons.wikimedia.org/wiki/File:A_blue_iPhone_14_Plus.jpg), Kskhh, CC BY-SA 4.0; background removed.
+- Apple iPhone 14 Pro (camera): [Back of the iPhone 14 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_14_Pro.jpg), Hajoon0102, CC BY-SA 4.0; background removed.
+- Apple iPhone 15 (camera): [Back of iPhone 15.jpg](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_15.jpg), ThePhotoGraphIc, CC BY-SA 4.0; background removed.
+- Apple iPhone 16 Pro (camera): [IPhone 16 Pro - black.jpg](https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_-_black.jpg), Farragutful, CC BY-SA 4.0; background removed.
+- Apple iPhone 16 Pro Max (camera): [IPhone 16 Pro Max Desert Titanium Rear.png](https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Max_Desert_Titanium_Rear.png), Padgriffin, CC BY 4.0; background removed.
+- Apple iPhone 17 Pro (camera): [IPhone 17 Pro (2025-12-28).jpg](https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_(2025-12-28).jpg), Olgierd Rudak, CC0; background removed.
+- Apple iPhone 3GS (camera): [IPhone 3G S back.jpg](https://commons.wikimedia.org/wiki/File:IPhone_3G_S_back.jpg), gillyberlin, CC BY 2.0; background removed.
+- Apple iPhone 5s (camera): [S5 אייפון, iphone 5s.jpg](https://commons.wikimedia.org/wiki/File:S5_%D7%90%D7%99%D7%99%D7%A4%D7%95%D7%9F,_iphone_5s.jpg), Aviv malul, CC BY-SA 4.0; background removed.
+- Apple iPhone 6s (camera): [IPhone 6s - rear view-92671.jpg](https://commons.wikimedia.org/wiki/File:IPhone_6s_-_rear_view-92671.jpg), Raimond Spekking, CC BY-SA 4.0; background removed.
+- Apple iPhone 7 (camera): [IPhone 7 (2).jpg](https://commons.wikimedia.org/wiki/File:IPhone_7_(2).jpg), cicwdn on Pixabay, CC0; background removed.
+- Apple iPhone 8 Plus (camera): [IPhone 8 Plus (SpaceGray).jpg](https://commons.wikimedia.org/wiki/File:IPhone_8_Plus_(SpaceGray).jpg), Zoom-Zoomers.ts, CC BY-SA 4.0; background removed.
+- Apple iPhone SE (3rd generation) (camera): [Back of the iPhone SE (3rd generation).jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_SE_(3rd_generation).jpg), Hajoon0102, CC BY-SA 4.0; background removed.
+- Apple iPhone X (camera): [Apple iPhone X - back (8111).jpg](https://commons.wikimedia.org/wiki/File:Apple_iPhone_X_-_back_(8111).jpg), Gregory Varnum, CC BY-SA 4.0; background removed.
+- Apple iPhone XR (camera): [IPhone XR.jpg](https://commons.wikimedia.org/wiki/File:IPhone_XR.jpg), Asdaiang14453, CC BY-SA 4.0; background removed.
+- Nikon Coolpix P1000 (camera): [Nikon COOLPIX P1000.jpg](https://commons.wikimedia.org/wiki/File:Nikon_COOLPIX_P1000.jpg), UBURobertoBH, CC BY-SA 4.0; background removed.
+- Nikon Coolpix P950 (camera): [Nikon-COOLPIX-P950 RuinDig 07.jpg](https://commons.wikimedia.org/wiki/File:Nikon-COOLPIX-P950_RuinDig_07.jpg), RuinDig/Yuki Uchida, CC BY 4.0; background removed.
+- Nikon D3500 (camera): [Nikon D3500.jpg](https://commons.wikimedia.org/wiki/File:Nikon_D3500.jpg), Christian Galán Lenti, CC BY-SA 4.0; background removed.
+- Nikon D5 (camera): [20170530 Nikon D5 stacked.jpg](https://commons.wikimedia.org/wiki/File:20170530_Nikon_D5_stacked.jpg), Granada, CC BY-SA 3.0; background removed.
+- Nikon D500 (camera): [Nikon D500 front-left 2016 Nikon Museum.jpg](https://commons.wikimedia.org/wiki/File:Nikon_D500_front-left_2016_Nikon_Museum.jpg), Morio, CC BY-SA 4.0; background removed.
+- Nikon D6 (camera): [Nikon D6 11 jun 2022d.jpg](https://commons.wikimedia.org/wiki/File:Nikon_D6_11_jun_2022d.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Nikon D7500 (camera): [2026 Nikon D7500 (2).jpg](https://commons.wikimedia.org/wiki/File:2026_Nikon_D7500_(2).jpg), Jacek Halicki, CC BY-SA 4.0; background removed.
+- Nikon D780 (camera): [Nikon D780 body.jpg](https://commons.wikimedia.org/wiki/File:Nikon_D780_body.jpg), Henry Söderlund from Helsinki, Finland, CC BY 2.0; background removed.
+- Nikon D850 (camera): [Nikon D850 001.jpg](https://commons.wikimedia.org/wiki/File:Nikon_D850_001.jpg), Sardaka, CC BY-SA 4.0; background removed.
+- Nikon Z 30 (camera): [Nikon Z30.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z30.jpg), Phiarc, CC BY-SA 4.0; background removed.
+- Nikon Z 5 (camera): [Nikon Z 5 w Nikkor 50mm f1.8S.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_5_w_Nikkor_50mm_f1.8S.jpg), Florstein (Telegram:WikiPhoto.Space), CC BY-SA 4.0; background removed.
+- Nikon Z 50 (camera): [Nikon Z 50 1.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_50_1.jpg), Thilo Parg, CC BY-SA 4.0; background removed.
+- Nikon Z50II (camera): [Nikon Z50II 28 nov 2024a.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z50II_28_nov_2024a.jpg), 昼落ち, CC0; background removed.
+- Nikon Z5II (camera): [Nikon Z5II 01.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z5II_01.jpg), TTTNIS, CC0; background removed.
+- Nikon Z 6 (camera): [Nikon Z 6 top left 954.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_6_top_left_954.jpg), Peter K Burian, CC BY-SA 4.0; background removed.
+- Nikon Z 6II (camera): [Nikon Z 6II 2.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_6II_2.jpg), Thilo Parg, CC BY-SA 4.0; background removed.
+- Nikon Z 6III (camera): [Nikon Z6III with LAOWA 8-15mm f2.8 FF Zoom Fisheye 20260516120818.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z6III_with_LAOWA_8-15mm_f2.8_FF_Zoom_Fisheye_20260516120818.jpg), TurnOnTheNight, CC BY-SA 4.0; background removed.
+- Nikon Z 7 (camera): [Nikon Z7.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z7.jpg), Phiarc, CC BY-SA 4.0; background removed.
+- Nikon Z 7II (camera): [Nikon Z7II wo Lens.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z7II_wo_Lens.jpg), Florstein (Telegram:WikiPhoto.Space), CC BY-SA 4.0; background removed.
+- Nikon Z 8 (camera): [Nikon Z 8 27 may 2023c.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_8_27_may_2023c.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Nikon Z 9 (camera): [Nikon Z 9 11 jun 2022a.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_9_11_jun_2022a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Nikon Z f (camera): [Nikon Z f 8 nov 2023a.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_f_8_nov_2023a.jpg), 昼落ち, CC0; background removed.
+- Nikon Z fc (camera): [Nikon Z fc 3 aug 2021a.jpg](https://commons.wikimedia.org/wiki/File:Nikon_Z_fc_3_aug_2021a.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G1 (camera): [Lumix G1 IMG 2426.jpg](https://commons.wikimedia.org/wiki/File:Lumix_G1_IMG_2426.jpg), Rama, CC BY-SA 2.0 fr; background removed.
+- Panasonic Lumix G100 (camera): [Panasonic Lumix G100 2.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_G100_2.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G2 (camera): [Micro Four Thirds Panasonic Lumix DMC-G2 with Konica Hexanon AR 40mm F1.8 lens.jpg](https://commons.wikimedia.org/wiki/File:Micro_Four_Thirds_Panasonic_Lumix_DMC-G2_with_Konica_Hexanon_AR_40mm_F1.8_lens.jpg), Madeleine Ball, CC BY-SA 2.0; background removed.
+- Panasonic Lumix G3 (camera): [Lumix G3 (5975681372).jpg](https://commons.wikimedia.org/wiki/File:Lumix_G3_(5975681372).jpg), Michael Rael, CC BY 2.0; background removed.
+- Panasonic Lumix G5 (camera): [LUMIX DMC-G5 (8237240004).jpg](https://commons.wikimedia.org/wiki/File:LUMIX_DMC-G5_(8237240004).jpg), Hiroshi UZU from Saitama, Japan, CC BY 2.0; background removed.
+- Panasonic Lumix G6 (camera): [Lumix G6.jpg](https://commons.wikimedia.org/wiki/File:Lumix_G6.jpg), Paco1x, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G7 (camera): [Panasonic Lumix DMC-G7M.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-G7M.jpg), Santeri Viinamäki, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G9 (camera): [Panasonic.Lumix.DC-G9.jpg](https://commons.wikimedia.org/wiki/File:Panasonic.Lumix.DC-G9.jpg), Bautsch, CC0; background removed.
+- Panasonic Lumix G95 (camera): [Panasonic Lumix DC-G91 (IMG 20241104 074358).jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DC-G91_(IMG_20241104_074358).jpg), Matti Blume, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G9 II (camera): [Panasonic Lumix G9 II.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_G9_II.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
+- Panasonic Lumix GF2 (camera): [Panasonic Lumix DMC-GF2.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GF2.jpg), Henrik Jönsson, CC BY-SA 3.0; background removed.
+- Panasonic Lumix GF3 (camera): [Panasonic Lumix DMC-GF3.JPG](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GF3.JPG), user:UlrichAAB, CC BY 3.0; background removed.
+- Panasonic Lumix GF5 (camera): [Panasonic Lumix DMC-GF5 04-r.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GF5_04-r.jpg), Oilstreet, CC BY 2.5; background removed.
+- Panasonic Lumix GF6 (camera): [Panasonic Lumix DMC-GF6 01.jpeg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GF6_01.jpeg), Andreas, CC BY-SA 4.0; background removed.
+- Panasonic Lumix GF7 (camera): [Panasonic Lumix DMC-GF7 01.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GF7_01.jpg), Gene Wang, CC BY 2.0; background removed.
+- Panasonic Lumix GH1 (camera): [Panasonic Lumix DMC-GH1 02.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GH1_02.jpg), Hiroshi UZU from Saitama, Japan, CC BY 2.0; background removed.
+- Panasonic Lumix GH2 (camera): [Panasonic-lumix-DMC-GH2K.jpg](https://commons.wikimedia.org/wiki/File:Panasonic-lumix-DMC-GH2K.jpg), Danny Choo, CC BY-SA 2.0; background removed.
+- Panasonic Lumix GH3 (camera): [Lumix DMC-GH3.jpg](https://commons.wikimedia.org/wiki/File:Lumix_DMC-GH3.jpg), Motopark, CC BY-SA 3.0; background removed.
+- Panasonic Lumix GH4 (camera): [Panasonic Lumix DMC-GH4 front-right 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GH4_front-right_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
+- Panasonic Lumix GH5 II (camera): [Panasonic Lumix GH5 II.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_GH5_II.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
+- Panasonic Lumix GH6 (camera): [Panasonic Lumix DC-GH6.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DC-GH6.jpg), Peachyeung316, CC BY-SA 4.0; background removed.
+- Panasonic Lumix GM1 (camera): [Panasonic Lumix DMC-GM1 06.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GM1_06.jpg), chinnian from Singapore, CC BY-SA 2.0; background removed.
+- Panasonic Lumix GM5 (camera): [Panasonic Lumix DMC-GM5 with 45mm F1.8 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GM5_with_45mm_F1.8_(cropped).jpg), 之乎, CC BY-SA 4.0; background removed.
+- Panasonic Lumix GX1 (camera): [Panasonic Lumix DMC-GX1 n01.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GX1_n01.jpg), Marie-Lan Nguyen, CC BY 2.5; background removed.
+- Panasonic Lumix GX7 (camera): [Lumix GX7.jpg](https://commons.wikimedia.org/wiki/File:Lumix_GX7.jpg), Henry Söderlund, CC BY 2.0; background removed.
+- Panasonic Lumix GX85 (camera): [Panasonic Lumix DMC-GX85.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_DMC-GX85.jpg), Adryan R. Villanueva, CC BY-SA 4.0; background removed.
+- Sony Alpha 1 (camera): [Sony A1 - front view - by Henry Söderlund Freigestellt.png](https://commons.wikimedia.org/wiki/File:Sony_A1_-_front_view_-_by_Henry_S%C3%B6derlund_Freigestellt.png), Henry Söderlund, CC BY 2.0; background removed.
+- Sony Alpha 1 II (camera): [Sony a1 II.jpg](https://commons.wikimedia.org/wiki/File:Sony_a1_II.jpg), BobSmith810, CC BY 4.0; background removed.
+- Sony Alpha 6300 (camera): [Sony Alpha ILCE-6300 front-left 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Sony_Alpha_ILCE-6300_front-left_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
+- Sony Alpha 6400 (camera): [SONYのα6400.jpg](https://commons.wikimedia.org/wiki/File:SONY%E3%81%AE%CE%B16400.jpg), いっしー1, CC BY-SA 4.0; background removed.
+- Sony Alpha 6500 (camera): [Sony Alpha ILCE-6500 front-left 2017 CP+.jpg](https://commons.wikimedia.org/wiki/File:Sony_Alpha_ILCE-6500_front-left_2017_CP%2B.jpg), Morio, CC BY-SA 3.0; background removed.
+- Sony Alpha 6700 (camera): [Sony Alpha 6700 (DSC 7816).jpg](https://commons.wikimedia.org/wiki/File:Sony_Alpha_6700_(DSC_7816).jpg), Tsungam, CC BY-SA 4.0; background removed.
+- Sony Alpha 7C (camera): [Sony A7C with Sony FE 28-60mm F4-5.6 - by Henry Söderlund (50558516523).jpg](https://commons.wikimedia.org/wiki/File:Sony_A7C_with_Sony_FE_28-60mm_F4-5.6_-_by_Henry_S%C3%B6derlund_(50558516523).jpg), Henry Söderlund from Helsinki, Finland, CC BY 2.0; background removed.
+- Sony Alpha 7C II (camera): [Sony ILCE-7CM2 8 nov 2023b.jpg](https://commons.wikimedia.org/wiki/File:Sony_ILCE-7CM2_8_nov_2023b.jpg), 昼落ち, CC0; background removed.
+- Sony Alpha 7CR (camera): [Sony ILCE-7CR 8 nov 2023c.jpg](https://commons.wikimedia.org/wiki/File:Sony_ILCE-7CR_8_nov_2023c.jpg), 昼落ち, CC0; background removed.
+- Sony Alpha 7 IV (camera): [Sony.alpha.7IV.G.24-105mm.DSC00147.png](https://commons.wikimedia.org/wiki/File:Sony.alpha.7IV.G.24-105mm.DSC00147.png), Bautsch, CC0; background removed.
+- Sony Alpha 7R III (camera): [Sony Alpha ILCE-7RM3 full frame camera with lens.jpeg](https://commons.wikimedia.org/wiki/File:Sony_Alpha_ILCE-7RM3_full_frame_camera_with_lens.jpeg), Jürgen Matern, CC BY-SA 4.0; background removed.
+- Sony Alpha 7R IV (camera): [Sony Alpha 7R IV body with Sony Zeiss 55mm lens.jpg](https://commons.wikimedia.org/wiki/File:Sony_Alpha_7R_IV_body_with_Sony_Zeiss_55mm_lens.jpg), Franz van Duns, CC BY-SA 4.0; background removed.
+- Sony Alpha 7S III (camera): [Sony α7S III 21 Oct 2020b.jpg](https://commons.wikimedia.org/wiki/File:Sony_%CE%B17S_III_21_Oct_2020b.jpg), 昼落ち, CC BY-SA 4.0; background removed.
+- Sony Alpha 7 V (camera): [Sony α7 V.jpg](https://commons.wikimedia.org/wiki/File:Sony_%CE%B17_V.jpg), Zachariah Chou, CC BY-SA 4.0; background removed.
+- Sony Alpha 9 (camera): [Sony Alpha a9 (ILCE-9) 3.jpg](https://commons.wikimedia.org/wiki/File:Sony_Alpha_a9_(ILCE-9)_3.jpg), Sony Europe, CC BY 4.0; background removed.
+- Sony Alpha 9 II (camera): [Sony Alpha 9 II -- 2024 -- 8081.jpg](https://commons.wikimedia.org/wiki/File:Sony_Alpha_9_II_--_2024_--_8081.jpg), Anil Öztas, CC BY 4.0; background removed.
+- Sony RX100 VII (camera): [Sony RX100 VII (2).jpg](https://commons.wikimedia.org/wiki/File:Sony_RX100_VII_(2).jpg), ChromeGames, CC BY 4.0; background removed.
+- Sony ZV-1F (camera): [Sony ZV-1F - front view - by Henry Söderlund (52475295349).jpg](https://commons.wikimedia.org/wiki/File:Sony_ZV-1F_-_front_view_-_by_Henry_S%C3%B6derlund_(52475295349).jpg), Henry Söderlund from Helsinki, Finland, CC BY 2.0; background removed.
+- Sony ZV-E1 (camera): [Sony ZV-E1 with Sony FE 28-60mm F4-5.6 - by Henry Söderlund (52854053098).jpg](https://commons.wikimedia.org/wiki/File:Sony_ZV-E1_with_Sony_FE_28-60mm_F4-5.6_-_by_Henry_S%C3%B6derlund_(52854053098).jpg), Henry Söderlund, CC BY 2.0; background removed.
+- Panasonic Leica DG Macro-Elmarit 45mm F2.8 (lens): [Panasonic Leica DG Macro-Elmarit 45mm f2.8 ASPH OIS.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Leica_DG_Macro-Elmarit_45mm_f2.8_ASPH_OIS.jpg), Marie-Lan Nguyen, CC BY 2.5; background removed.
+- Panasonic Leica DG Nocticron 42.5mm F1.2 (lens): [Leica DG Nocticron 42.5mm F1.2 01.jpg](https://commons.wikimedia.org/wiki/File:Leica_DG_Nocticron_42.5mm_F1.2_01.jpg), 456 Photo, CC BY 2.0; background removed.
+- Panasonic Leica DG Summilux 25mm F1.4 (lens): [Panasonic Leica DG Summilux 25mm f1.4.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Leica_DG_Summilux_25mm_f1.4.jpg), Adryan R. Villanueva, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G 14mm F2.5 (lens): [LUMIX G 14mm-F2.5 ASPH. (6574627925).jpg](https://commons.wikimedia.org/wiki/File:LUMIX_G_14mm-F2.5_ASPH._(6574627925).jpg), huzu1959 from Saitama, Japan, CC BY 2.0; background removed.
+- Panasonic Lumix G 20mm F1.7 (lens): [Lumix Optik Lumix G 20mm F1.7 1290511.jpg](https://commons.wikimedia.org/wiki/File:Lumix_Optik_Lumix_G_20mm_F1.7_1290511.jpg), Ermell, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G 25mm F1.7 (lens): [Lumix G 25mm F1.7 lens (cropped).jpg](https://commons.wikimedia.org/wiki/File:Lumix_G_25mm_F1.7_lens_(cropped).jpg), 之乎, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G Macro 30mm F2.8 (lens): [Lumix G Macro 30mm f2.8 ASPH OIS.jpg](https://commons.wikimedia.org/wiki/File:Lumix_G_Macro_30mm_f2.8_ASPH_OIS.jpg), André de Saint-Paul, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G Vario 100-300mm F4-5.6 (lens): [Panasonic Lumix G Vario HD 100-300mm F4.0-5.6- Mega O.I.S.-20140211-RM-175404.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_G_Vario_HD_100-300mm_F4.0-5.6-_Mega_O.I.S.-20140211-RM-175404.jpg), Reinhold Möller Ermell, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G Vario 14-140mm F3.5-5.6 (lens): [Panasonic Lumix G Vario HD 14-140mm F3.5-5.6 Asph Power OIS-20140211-RM-175249.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Lumix_G_Vario_HD_14-140mm_F3.5-5.6_Asph_Power_OIS-20140211-RM-175249.jpg), Reinhold Möller Ermell, CC BY-SA 4.0; background removed.
+- Panasonic Lumix G Vario HD 14-140mm F4-5.8 (lens): [Lumix G Vario HD 14-140mm F4.0-5.8 ASPH Mega OIS, -16 november 2013 a.jpg](https://commons.wikimedia.org/wiki/File:Lumix_G_Vario_HD_14-140mm_F4.0-5.8_ASPH_Mega_OIS,_-16_november_2013_a.jpg), Hiroshi UZU, CC BY 2.0; background removed.
+- Apple iPhone 12 mini (phonelens): [IPhone 12 mini.jpg](https://commons.wikimedia.org/wiki/File:IPhone_12_mini.jpg), Ssu, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 12 Pro Max (phonelens): [IPhone-12-Pro-Max(Blue).jpg](https://commons.wikimedia.org/wiki/File:IPhone-12-Pro-Max(Blue).jpg), KeySpace, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 13 Pro (phonelens): [Back of the iPhone 13 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_13_Pro.jpg), Hajoon0102, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 14 Plus (phonelens): [A blue iPhone 14 Plus.jpg](https://commons.wikimedia.org/wiki/File:A_blue_iPhone_14_Plus.jpg), Kskhh, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 14 Pro (phonelens): [Back of the iPhone 14 Pro.jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_14_Pro.jpg), Hajoon0102, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 15 (phonelens): [Back of iPhone 15.jpg](https://commons.wikimedia.org/wiki/File:Back_of_iPhone_15.jpg), ThePhotoGraphIc, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 15 Pro Max (phonelens): [IPhone 15 Pro Max Camera.jpg](https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_Max_Camera.jpg), Ayamano2021, CC BY 4.0; background removed.
+- Apple iPhone 16 (phonelens): [Camera of iPhone 16.jpg](https://commons.wikimedia.org/wiki/File:Camera_of_iPhone_16.jpg), Kyu3a, CC BY-SA 4.0; background removed.
+- Apple iPhone 16 Pro (phonelens): [IPhone 16 Pro - black.jpg](https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_-_black.jpg), Farragutful, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 16 Pro Max (phonelens): [IPhone 16 Pro Max Desert Titanium Rear.png](https://commons.wikimedia.org/wiki/File:IPhone_16_Pro_Max_Desert_Titanium_Rear.png), Padgriffin, CC BY 4.0; close-up crop of the camera area.
+- Apple iPhone 6s (phonelens): [IPhone 6s - rear view-92671.jpg](https://commons.wikimedia.org/wiki/File:IPhone_6s_-_rear_view-92671.jpg), Raimond Spekking, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone 8 Plus (phonelens): [IPhone 8 Plus (SpaceGray).jpg](https://commons.wikimedia.org/wiki/File:IPhone_8_Plus_(SpaceGray).jpg), Zoom-Zoomers.ts, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone SE (3rd generation) (phonelens): [Back of the iPhone SE (3rd generation).jpg](https://commons.wikimedia.org/wiki/File:Back_of_the_iPhone_SE_(3rd_generation).jpg), Hajoon0102, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone X (phonelens): [Apple iPhone X - back (8111).jpg](https://commons.wikimedia.org/wiki/File:Apple_iPhone_X_-_back_(8111).jpg), Gregory Varnum, CC BY-SA 4.0; close-up crop of the camera area.
+- Apple iPhone XR (phonelens): [IPhone XR.jpg](https://commons.wikimedia.org/wiki/File:IPhone_XR.jpg), Asdaiang14453, CC BY-SA 4.0; close-up crop of the camera area.

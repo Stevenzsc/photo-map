@@ -68,7 +68,20 @@ enum GearLibrary {
                 if !allowed.contains(sb) { continue }
             }
             for key in e.keys where !key.isEmpty {
-                if contains(name, Array(key)), key.count > (best?.1 ?? 0) {
+                let hit: Bool
+                if eb == "apple" {
+                    // iPhone names must match exactly ("iphone15" must not match "iphone15pro");
+                    // lens names continue with "back"/"front" after the model.
+                    let n = String(name)
+                    if kind == "camera" {
+                        hit = n == key
+                    } else {
+                        hit = n == key || (n.hasPrefix(key) && ["back", "front", "camera", "wide", "tele"].contains { n.dropFirst(key.count).hasPrefix($0) })
+                    }
+                } else {
+                    hit = contains(name, Array(key))
+                }
+                if hit, key.count > (best?.1 ?? 0) {
                     best = (e, key.count)
                 }
             }
@@ -85,7 +98,11 @@ enum GearLibrary {
             if name[i] == key[0] && Array(name[i..<(i + key.count)]) == key {
                 let next = i + key.count
                 let prevOK = i == 0 || !(name[i - 1].isNumber && key[0].isNumber)
-                if prevOK && (next == name.count || !name[next].isNumber) { return true }
+                let rest = String(name[next...])
+                // A following "II", "Mark", "M2"... means a later model, not this one.
+                let laterModel = ["ii", "iv", "mark", "mk", "m2", "m3", "m4", "m5"].contains { rest.hasPrefix($0) }
+                    || (["i", "v"].contains { rest.hasPrefix($0) } && (key.last == "i" || key.last == "v"))
+                if prevOK && !laterModel && (next == name.count || !name[next].isNumber) { return true }
             }
             i += 1
         }
