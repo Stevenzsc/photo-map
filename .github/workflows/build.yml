@@ -54,6 +54,7 @@ jobs:
           test -d "$APP"
           rm -rf Payload && mkdir Payload
           cp -R "$APP" Payload/
+          echo "Localizations:"; find Payload -name "*.strings" -o -name "*.lproj" | sort
           zip -qry PhotoMap.ipa Payload
           ls -lh PhotoMap.ipa
 
