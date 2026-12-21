@@ -205,8 +205,65 @@ def group(e):
     if e["brand"] == "Panasonic": return "panasonic-" + ("lens" if e["kind"] == "lens" else "body")
     if e["brand"] in ("Canon", "Nikon", "Sony", "Fujifilm"): return e["brand"].lower()
     return "other"
+SERIES = {"lumix", "eos", "alpha", "powershot", "coolpix", "omd", "pen", "tough", "leica", "dg", "vario", "x", "g",
+          "summilux", "elmarit", "elmar", "macro", "nocticron", "fisheye", "pz", "hd"}
+
+def lens_alts(e):
+    d = e["display"]
+    m = re.search(r"(\d+(?:\.\d+)?)(?:-(\d+))?mm", d)
+    focal = m.group(1).replace(".", "") + (m.group(2) or "")
+    ap = re.search(r"F(\d+(?:\.\d+)?)", d).group(1).replace(".", "")
+    return [focal + "mmf" + ap, focal + "f" + ap, focal + "mm"]
+
+def cam_alts(e):
+    words = [w for w in re.split(r"[^0-9a-z]+", e["display"].lower()) if w]
+    alts = {squash(e["display"]), squash("".join(w for w in words if w not in SERIES))}
+    for k in e["keys"]:
+        alts.add(re.sub("^(dmc|dc)", "", k))
+        alts.add(k)
+    if e["brand"] == "Sony":
+        alts |= {a.replace("alpha", "a") for a in list(alts)} | {a.replace("alpha", "") for a in list(alts) if a.startswith("alpha")}
+    return sorted(a for a in alts if len(a) >= 2)
+
+BRAND_WORDS = {"Panasonic": ["panasonic", "lumix", "leica"], "Apple": ["iphone"], "OM System": ["omsystem", "omd", "olympus", "om"],
+               "Olympus": ["olympus", "omd"], "Fujifilm": ["fujifilm", "fuji", "fujinon"], "Hasselblad": ["hasselblad"],
+               "GoPro": ["gopro", "hero"], "DJI": ["dji", "mavic", "phantom"], "Ricoh": ["ricoh", "gr"], "Pentax": ["pentax"]}
+
 for e in entries:
     e["group"] = group(e)
+    if e["kind"] == "lens":
+        e["alts"] = lens_alts(e)
+    elif e["kind"] == "camera" and e["brand"] != "Apple":
+        e["alts"] = cam_alts(e)
+    else:
+        e["alts"] = [squash(e["display"])]
+    e["brand_words"] = BRAND_WORDS.get(e["brand"], [squash(e["brand"])])
+    e["roman"] = bool(re.search(r"(\bII+\b|\bIV\b|Mark|_\d|M\d$)", e["display"]))
+# a bare focal length is only kept when no other lens shares it
+from collections import Counter as _C
+_focals = _C(a for e in entries if e["kind"] == "lens" for a in set(e["alts"]) if a.endswith("mm"))
+for e in entries:
+    if e["kind"] == "lens":
+        e["alts"] = [a for a in e["alts"] if not (a.endswith("mm") and _focals[a] > 2)]
+        if e["display"].endswith(" II"):
+            e["need_after"] = "ii"
+        m = re.search(r"(\d+(?:\.\d+)?(?:-\d+)?)mm", e["display"])
+        fl = m.group(1)
+        series = "Leica DG" if "Leica" in e["display"] else "Lumix G"
+        e["retry_queries"] = [f"Panasonic {fl}mm", f"{series} {fl}mm", f"Panasonic {fl}mm lens"]
+    elif e["kind"] == "camera":
+        e["retry_queries"] = list(dict.fromkeys([e["display"], f"{e['brand']} {e['display']}"] + [f"{e['brand']} {k}" for k in e["alts"][:3]]))
+    else:
+        e["retry_queries"] = [f"{e['display']} camera", f"{e['display']} back", f"{e['display']} rear"]
+# letters that, right after a model name, mean a different model (GH5 -> GH5S, 7 -> 7R ...)
+allalts = [(e["id"], e["group"], a) for e in entries for a in e["alts"]]
+for e in entries:
+    nxt = set()
+    for a in e["alts"]:
+        for oid, og, b in allalts:
+            if oid != e["id"] and og == e["group"] and b.startswith(a) and len(b) > len(a):
+                nxt.add(b[len(a):len(a) + 2])
+    e["bad_next"] = sorted(nxt)
 ids = [e["id"] for e in entries]
 dups = {i for i in ids if ids.count(i) > 1}
 assert not dups, dups

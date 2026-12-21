@@ -12,7 +12,30 @@
    "Lumix G1",
    "Panasonic DMC-G1"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg1",
+   "g1",
+   "lumixg1"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G1",
+   "Panasonic Lumix G1",
+   "Panasonic dmcg1",
+   "Panasonic g1",
+   "Panasonic lumixg1"
+  ],
+  "bad_next": [
+   "0",
+   "00",
+   "10"
+  ]
  },
  {
   "id": "cam-panasoniclumixgh1",
@@ -27,7 +50,26 @@
    "Lumix GH1",
    "Panasonic DMC-GH1"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgh1",
+   "gh1",
+   "lumixgh1"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GH1",
+   "Panasonic Lumix GH1",
+   "Panasonic dmcgh1",
+   "Panasonic gh1",
+   "Panasonic lumixgh1"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgf1",
@@ -42,7 +84,28 @@
    "Lumix GF1",
    "Panasonic DMC-GF1"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgf1",
+   "gf1",
+   "lumixgf1"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GF1",
+   "Panasonic Lumix GF1",
+   "Panasonic dmcgf1",
+   "Panasonic gf1",
+   "Panasonic lumixgf1"
+  ],
+  "bad_next": [
+   "0"
+  ]
  },
  {
   "id": "cam-panasoniclumixg2",
@@ -57,7 +120,26 @@
    "Lumix G2",
    "Panasonic DMC-G2"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg2",
+   "g2",
+   "lumixg2"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G2",
+   "Panasonic Lumix G2",
+   "Panasonic dmcg2",
+   "Panasonic g2",
+   "Panasonic lumixg2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg10",
@@ -72,7 +154,29 @@
    "Lumix G10",
    "Panasonic DMC-G10"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg10",
+   "g10",
+   "lumixg10"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G10",
+   "Panasonic Lumix G10",
+   "Panasonic dmcg10",
+   "Panasonic g10",
+   "Panasonic lumixg10"
+  ],
+  "bad_next": [
+   "0",
+   "0d"
+  ]
  },
  {
   "id": "cam-panasoniclumixgh2",
@@ -87,7 +191,26 @@
    "Lumix GH2",
    "Panasonic DMC-GH2"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgh2",
+   "gh2",
+   "lumixgh2"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GH2",
+   "Panasonic Lumix GH2",
+   "Panasonic dmcgh2",
+   "Panasonic gh2",
+   "Panasonic lumixgh2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgf2",
@@ -102,7 +225,26 @@
    "Lumix GF2",
    "Panasonic DMC-GF2"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgf2",
+   "gf2",
+   "lumixgf2"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GF2",
+   "Panasonic Lumix GF2",
+   "Panasonic dmcgf2",
+   "Panasonic gf2",
+   "Panasonic lumixgf2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg3",
@@ -117,7 +259,26 @@
    "Lumix G3",
    "Panasonic DMC-G3"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg3",
+   "g3",
+   "lumixg3"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G3",
+   "Panasonic Lumix G3",
+   "Panasonic dmcg3",
+   "Panasonic g3",
+   "Panasonic lumixg3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgf3",
@@ -132,7 +293,26 @@
    "Lumix GF3",
    "Panasonic DMC-GF3"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgf3",
+   "gf3",
+   "lumixgf3"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GF3",
+   "Panasonic Lumix GF3",
+   "Panasonic dmcgf3",
+   "Panasonic gf3",
+   "Panasonic lumixgf3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgx1",
@@ -147,7 +327,26 @@
    "Lumix GX1",
    "Panasonic DMC-GX1"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgx1",
+   "gx1",
+   "lumixgx1"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GX1",
+   "Panasonic Lumix GX1",
+   "Panasonic dmcgx1",
+   "Panasonic gx1",
+   "Panasonic lumixgx1"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgf5",
@@ -162,7 +361,26 @@
    "Lumix GF5",
    "Panasonic DMC-GF5"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgf5",
+   "gf5",
+   "lumixgf5"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GF5",
+   "Panasonic Lumix GF5",
+   "Panasonic dmcgf5",
+   "Panasonic gf5",
+   "Panasonic lumixgf5"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg5",
@@ -177,7 +395,26 @@
    "Lumix G5",
    "Panasonic DMC-G5"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg5",
+   "g5",
+   "lumixg5"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G5",
+   "Panasonic Lumix G5",
+   "Panasonic dmcg5",
+   "Panasonic g5",
+   "Panasonic lumixg5"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgh3",
@@ -192,7 +429,26 @@
    "Lumix GH3",
    "Panasonic DMC-GH3"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgh3",
+   "gh3",
+   "lumixgh3"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GH3",
+   "Panasonic Lumix GH3",
+   "Panasonic dmcgh3",
+   "Panasonic gh3",
+   "Panasonic lumixgh3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgf6",
@@ -207,7 +463,26 @@
    "Lumix GF6",
    "Panasonic DMC-GF6"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgf6",
+   "gf6",
+   "lumixgf6"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GF6",
+   "Panasonic Lumix GF6",
+   "Panasonic dmcgf6",
+   "Panasonic gf6",
+   "Panasonic lumixgf6"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg6",
@@ -222,7 +497,26 @@
    "Lumix G6",
    "Panasonic DMC-G6"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg6",
+   "g6",
+   "lumixg6"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G6",
+   "Panasonic Lumix G6",
+   "Panasonic dmcg6",
+   "Panasonic g6",
+   "Panasonic lumixg6"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgx7",
@@ -237,7 +531,28 @@
    "Lumix GX7",
    "Panasonic DMC-GX7"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgx7",
+   "gx7",
+   "lumixgx7"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GX7",
+   "Panasonic Lumix GX7",
+   "Panasonic dmcgx7",
+   "Panasonic gx7",
+   "Panasonic lumixgx7"
+  ],
+  "bad_next": [
+   "mk"
+  ]
  },
  {
   "id": "cam-panasoniclumixgm1",
@@ -254,7 +569,28 @@
    "Panasonic DMC-GM1",
    "Panasonic DMC-GM1S"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgm1",
+   "dmcgm1s",
+   "gm1",
+   "gm1s",
+   "lumixgm1"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Lumix GM1",
+   "Panasonic Lumix GM1",
+   "Panasonic dmcgm1",
+   "Panasonic dmcgm1s",
+   "Panasonic gm1"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgh4",
@@ -271,7 +607,28 @@
    "Panasonic DMC-GH4",
    "Panasonic DMC-GH4R"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgh4",
+   "dmcgh4r",
+   "gh4",
+   "gh4r",
+   "lumixgh4"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GH4",
+   "Panasonic Lumix GH4",
+   "Panasonic dmcgh4",
+   "Panasonic dmcgh4r",
+   "Panasonic gh4"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgm5",
@@ -286,7 +643,26 @@
    "Lumix GM5",
    "Panasonic DMC-GM5"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgm5",
+   "gm5",
+   "lumixgm5"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Lumix GM5",
+   "Panasonic Lumix GM5",
+   "Panasonic dmcgm5",
+   "Panasonic gm5",
+   "Panasonic lumixgm5"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgf7",
@@ -301,7 +677,26 @@
    "Lumix GF7",
    "Panasonic DMC-GF7"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgf7",
+   "gf7",
+   "lumixgf7"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GF7",
+   "Panasonic Lumix GF7",
+   "Panasonic dmcgf7",
+   "Panasonic gf7",
+   "Panasonic lumixgf7"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg7",
@@ -316,7 +711,29 @@
    "Lumix G7",
    "Panasonic DMC-G7"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg7",
+   "g7",
+   "lumixg7"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G7",
+   "Panasonic Lumix G7",
+   "Panasonic dmcg7",
+   "Panasonic g7",
+   "Panasonic lumixg7"
+  ],
+  "bad_next": [
+   "0",
+   "dm"
+  ]
  },
  {
   "id": "cam-panasoniclumixgx8",
@@ -331,7 +748,32 @@
    "Lumix GX8",
    "Panasonic DMC-GX8"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgx8",
+   "gx8",
+   "lumixgx8"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GX8",
+   "Panasonic Lumix GX8",
+   "Panasonic dmcgx8",
+   "Panasonic gx8",
+   "Panasonic lumixgx8"
+  ],
+  "bad_next": [
+   "0",
+   "00",
+   "5",
+   "50",
+   "80"
+  ]
  },
  {
   "id": "cam-panasoniclumixgf8",
@@ -346,7 +788,26 @@
    "Lumix GF8",
    "Panasonic DMC-GF8"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgf8",
+   "gf8",
+   "lumixgf8"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GF8",
+   "Panasonic Lumix GF8",
+   "Panasonic dmcgf8",
+   "Panasonic gf8",
+   "Panasonic lumixgf8"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgx85",
@@ -365,7 +826,32 @@
    "Panasonic DMC-GX80",
    "Panasonic DMC-GX7MK2"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcgx7mk2",
+   "dmcgx80",
+   "dmcgx85",
+   "gx7mk2",
+   "gx80",
+   "gx85",
+   "lumixgx85"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GX85",
+   "Panasonic Lumix GX85",
+   "Panasonic dmcgx7mk2",
+   "Panasonic dmcgx80",
+   "Panasonic dmcgx85"
+  ],
+  "bad_next": [
+   "0"
+  ]
  },
  {
   "id": "cam-panasoniclumixg85",
@@ -384,7 +870,30 @@
    "Panasonic DMC-G80",
    "Panasonic DMC-G81"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg80",
+   "dmcg81",
+   "dmcg85",
+   "g80",
+   "g81",
+   "g85",
+   "lumixg85"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G85",
+   "Panasonic Lumix G85",
+   "Panasonic dmcg80",
+   "Panasonic dmcg81",
+   "Panasonic dmcg85"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgx850",
@@ -403,7 +912,32 @@
    "Panasonic DC-GX800",
    "Panasonic DC-GF9"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcgf9",
+   "dcgx800",
+   "dcgx850",
+   "gf9",
+   "gx800",
+   "gx850",
+   "lumixgx850"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GX850",
+   "Panasonic Lumix GX850",
+   "Panasonic dcgf9",
+   "Panasonic dcgx800",
+   "Panasonic dcgx850"
+  ],
+  "bad_next": [
+   "0"
+  ]
  },
  {
   "id": "cam-panasoniclumixgh5",
@@ -418,7 +952,30 @@
    "Lumix GH5",
    "Panasonic DC-GH5"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcgh5",
+   "gh5",
+   "lumixgh5"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GH5",
+   "Panasonic Lumix GH5",
+   "Panasonic dcgh5",
+   "Panasonic gh5",
+   "Panasonic lumixgh5"
+  ],
+  "bad_next": [
+   "ii",
+   "m2",
+   "s"
+  ]
  },
  {
   "id": "cam-panasoniclumixg9",
@@ -433,7 +990,35 @@
    "Lumix G9",
    "Panasonic DC-G9"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcg9",
+   "g9",
+   "lumixg9"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G9",
+   "Panasonic Lumix G9",
+   "Panasonic dcg9",
+   "Panasonic g9",
+   "Panasonic lumixg9"
+  ],
+  "bad_next": [
+   "0",
+   "0d",
+   "1",
+   "5",
+   "7",
+   "9",
+   "ii",
+   "m2"
+  ]
  },
  {
   "id": "cam-panasoniclumixgx9",
@@ -450,7 +1035,28 @@
    "Panasonic DC-GX9",
    "Panasonic DC-GX7MK3"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcgx7mk3",
+   "dcgx9",
+   "gx7mk3",
+   "gx9",
+   "lumixgx9"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GX9",
+   "Panasonic Lumix GX9",
+   "Panasonic dcgx7mk3",
+   "Panasonic dcgx9",
+   "Panasonic gx7mk3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgh5s",
@@ -465,7 +1071,26 @@
    "Lumix GH5S",
    "Panasonic DC-GH5S"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcgh5s",
+   "gh5s",
+   "lumixgh5s"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GH5S",
+   "Panasonic Lumix GH5S",
+   "Panasonic dcgh5s",
+   "Panasonic gh5s",
+   "Panasonic lumixgh5s"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgf10",
@@ -484,7 +1109,30 @@
    "Panasonic DC-GF90",
    "Panasonic DC-GX880"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcgf10",
+   "dcgf90",
+   "dcgx880",
+   "gf10",
+   "gf90",
+   "gx880",
+   "lumixgf10"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GF10",
+   "Panasonic Lumix GF10",
+   "Panasonic dcgf10",
+   "Panasonic dcgf90",
+   "Panasonic dcgx880"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg95",
@@ -505,7 +1153,34 @@
    "Panasonic DC-G91",
    "Panasonic DC-G99"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcg90",
+   "dcg91",
+   "dcg95",
+   "dcg99",
+   "g90",
+   "g91",
+   "g95",
+   "g99",
+   "lumixg95"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G95",
+   "Panasonic Lumix G95",
+   "Panasonic dcg90",
+   "Panasonic dcg91",
+   "Panasonic dcg95"
+  ],
+  "bad_next": [
+   "d"
+  ]
  },
  {
   "id": "cam-panasoniclumixg100",
@@ -524,7 +1199,30 @@
    "Panasonic DC-G110",
    "Panasonic DC-G100D"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcg100",
+   "dcg100d",
+   "dcg110",
+   "g100",
+   "g100d",
+   "g110",
+   "lumixg100"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G100",
+   "Panasonic Lumix G100",
+   "Panasonic dcg100",
+   "Panasonic dcg100d",
+   "Panasonic dcg110"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixbgh1",
@@ -539,7 +1237,26 @@
    "Lumix BGH1",
    "Panasonic DC-BGH1"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "bgh1",
+   "dcbgh1",
+   "lumixbgh1"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix BGH1",
+   "Panasonic Lumix BGH1",
+   "Panasonic bgh1",
+   "Panasonic dcbgh1",
+   "Panasonic lumixbgh1"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgh5ii",
@@ -554,7 +1271,27 @@
    "Lumix GH5 II",
    "Panasonic DC-GH5M2"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcgh5m2",
+   "gh5ii",
+   "gh5m2",
+   "lumixgh5ii"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Lumix GH5 II",
+   "Panasonic Lumix GH5 II",
+   "Panasonic dcgh5m2",
+   "Panasonic gh5ii",
+   "Panasonic gh5m2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgh6",
@@ -569,7 +1306,26 @@
    "Lumix GH6",
    "Panasonic DC-GH6"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcgh6",
+   "gh6",
+   "lumixgh6"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GH6",
+   "Panasonic Lumix GH6",
+   "Panasonic dcgh6",
+   "Panasonic gh6",
+   "Panasonic lumixgh6"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg9ii",
@@ -584,7 +1340,27 @@
    "Lumix G9 II",
    "Panasonic DC-G9M2"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcg9m2",
+   "g9ii",
+   "g9m2",
+   "lumixg9ii"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Lumix G9 II",
+   "Panasonic Lumix G9 II",
+   "Panasonic dcg9m2",
+   "Panasonic g9ii",
+   "Panasonic g9m2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixgh7",
@@ -599,7 +1375,26 @@
    "Lumix GH7",
    "Panasonic DC-GH7"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcgh7",
+   "gh7",
+   "lumixgh7"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix GH7",
+   "Panasonic Lumix GH7",
+   "Panasonic dcgh7",
+   "Panasonic gh7",
+   "Panasonic lumixgh7"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg97",
@@ -616,7 +1411,28 @@
    "Panasonic DC-G97",
    "Panasonic DC-G90D"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dcg90d",
+   "dcg97",
+   "g90d",
+   "g97",
+   "lumixg97"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G97",
+   "Panasonic Lumix G97",
+   "Panasonic dcg90d",
+   "Panasonic dcg97",
+   "Panasonic g90d"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-panasoniclumixg7dmcg70",
@@ -631,7 +1447,27 @@
    "Lumix G7 (DMC-G70)",
    "Panasonic DMC-G70"
   ],
-  "group": "panasonic-body"
+  "group": "panasonic-body",
+  "alts": [
+   "dmcg70",
+   "g70",
+   "g7dmcg70",
+   "lumixg7dmcg70"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Lumix G7 (DMC-G70)",
+   "Panasonic Lumix G7 (DMC-G70)",
+   "Panasonic dmcg70",
+   "Panasonic g70",
+   "Panasonic g7dmcg70"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario1445mmf3556",
@@ -646,7 +1482,24 @@
    "Panasonic Lumix G Vario 14-45mm F3.5-5.6",
    "Lumix G Vario 14-45mm F3.5-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1445mmf35",
+   "1445f35",
+   "1445mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 14-45mm",
+   "Lumix G 14-45mm",
+   "Panasonic 14-45mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario45200mmf456",
@@ -661,7 +1514,26 @@
    "Panasonic Lumix G Vario 45-200mm F4-5.6",
    "Lumix G Vario 45-200mm F4-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "45200mmf4",
+   "45200f4",
+   "45200mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 45-200mm",
+   "Lumix G 45-200mm",
+   "Panasonic 45-200mm lens"
+  ],
+  "bad_next": [
+   "f4"
+  ]
  },
  {
   "id": "lens-lumixgvario45200mmf456ii",
@@ -676,7 +1548,27 @@
    "Panasonic Lumix G Vario 45-200mm F4-5.6",
    "Lumix G Vario 45-200mm F4-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "45200mmf4",
+   "45200f4",
+   "45200mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 45-200mm",
+   "Lumix G 45-200mm",
+   "Panasonic 45-200mm lens"
+  ],
+  "bad_next": [
+   "f4"
+  ]
  },
  {
   "id": "lens-lumixgvario714mmf4",
@@ -691,7 +1583,24 @@
    "Panasonic Lumix G Vario 7-14mm F4",
    "Lumix G Vario 7-14mm F4"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "714mmf4",
+   "714f4",
+   "714mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 7-14mm",
+   "Lumix G 7-14mm",
+   "Panasonic 7-14mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvariohd14140mmf458",
@@ -706,7 +1615,23 @@
    "Panasonic Lumix G Vario HD 14-140mm F4-5.8",
    "Lumix G Vario HD 14-140mm F4-5.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "14140mmf4",
+   "14140f4"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 14-140mm",
+   "Lumix G 14-140mm",
+   "Panasonic 14-140mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario14140mmf3556",
@@ -721,7 +1646,23 @@
    "Panasonic Lumix G Vario 14-140mm F3.5-5.6",
    "Lumix G Vario 14-140mm F3.5-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "14140mmf35",
+   "14140f35"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 14-140mm",
+   "Lumix G 14-140mm",
+   "Panasonic 14-140mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario14140mmf3556ii",
@@ -736,7 +1677,24 @@
    "Panasonic Lumix G Vario 14-140mm F3.5-5.6",
    "Lumix G Vario 14-140mm F3.5-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "14140mmf35",
+   "14140f35"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 14-140mm",
+   "Lumix G 14-140mm",
+   "Panasonic 14-140mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixg20mmf17",
@@ -751,7 +1709,26 @@
    "Panasonic Lumix G 20mm F1.7",
    "Lumix G 20mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "20mmf17",
+   "20f17",
+   "20mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 20mm",
+   "Lumix G 20mm",
+   "Panasonic 20mm lens"
+  ],
+  "bad_next": [
+   "f1"
+  ]
  },
  {
   "id": "lens-lumixg20mmf17ii",
@@ -766,7 +1743,27 @@
    "Panasonic Lumix G 20mm F1.7",
    "Lumix G 20mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "20mmf17",
+   "20f17",
+   "20mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 20mm",
+   "Lumix G 20mm",
+   "Panasonic 20mm lens"
+  ],
+  "bad_next": [
+   "f1"
+  ]
  },
  {
   "id": "lens-leicadgmacroelmarit45mmf28",
@@ -781,7 +1778,24 @@
    "Panasonic Leica DG Macro-Elmarit 45mm F2.8",
    "Leica DG Macro-Elmarit 45mm F2.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "45mmf28",
+   "45f28",
+   "45mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 45mm",
+   "Leica DG 45mm",
+   "Panasonic 45mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixg14mmf25",
@@ -796,7 +1810,26 @@
    "Panasonic Lumix G 14mm F2.5",
    "Lumix G 14mm F2.5"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "14mmf25",
+   "14f25",
+   "14mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 14mm",
+   "Lumix G 14mm",
+   "Panasonic 14mm lens"
+  ],
+  "bad_next": [
+   "f2"
+  ]
  },
  {
   "id": "lens-lumixg14mmf25ii",
@@ -811,7 +1844,27 @@
    "Panasonic Lumix G 14mm F2.5",
    "Lumix G 14mm F2.5"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "14mmf25",
+   "14f25",
+   "14mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 14mm",
+   "Lumix G 14mm",
+   "Panasonic 14mm lens"
+  ],
+  "bad_next": [
+   "f2"
+  ]
  },
  {
   "id": "lens-lumixgvario1442mmf3556",
@@ -826,7 +1879,23 @@
    "Panasonic Lumix G Vario 14-42mm F3.5-5.6",
    "Lumix G Vario 14-42mm F3.5-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1442mmf35",
+   "1442f35"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 14-42mm",
+   "Lumix G 14-42mm",
+   "Panasonic 14-42mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario1442mmf3556ii",
@@ -841,7 +1910,24 @@
    "Panasonic Lumix G Vario 14-42mm F3.5-5.6",
    "Lumix G Vario 14-42mm F3.5-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1442mmf35",
+   "1442f35"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 14-42mm",
+   "Lumix G 14-42mm",
+   "Panasonic 14-42mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgxvariopz1442mmf3556",
@@ -856,7 +1942,23 @@
    "Panasonic Lumix G X Vario PZ 14-42mm F3.5-5.6",
    "Lumix G X Vario PZ 14-42mm F3.5-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1442mmf35",
+   "1442f35"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 14-42mm",
+   "Lumix G 14-42mm",
+   "Panasonic 14-42mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario100300mmf456",
@@ -871,7 +1973,26 @@
    "Panasonic Lumix G Vario 100-300mm F4-5.6",
    "Lumix G Vario 100-300mm F4-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "100300mmf4",
+   "100300f4",
+   "100300mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 100-300mm",
+   "Lumix G 100-300mm",
+   "Panasonic 100-300mm lens"
+  ],
+  "bad_next": [
+   "f4"
+  ]
  },
  {
   "id": "lens-lumixgvario100300mmf456ii",
@@ -886,7 +2007,27 @@
    "Panasonic Lumix G Vario 100-300mm F4-5.6",
    "Lumix G Vario 100-300mm F4-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "100300mmf4",
+   "100300f4",
+   "100300mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 100-300mm",
+   "Lumix G 100-300mm",
+   "Panasonic 100-300mm lens"
+  ],
+  "bad_next": [
+   "f4"
+  ]
  },
  {
   "id": "lens-lumixgfisheye8mmf35",
@@ -902,7 +2043,24 @@
    "Panasonic Lumix G Fisheye 8mm F3.5",
    "Lumix G Fisheye 8mm F3.5"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "8mmf35",
+   "8f35",
+   "8mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 8mm",
+   "Lumix G 8mm",
+   "Panasonic 8mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgsummilux25mmf14",
@@ -917,7 +2075,23 @@
    "Panasonic Leica DG Summilux 25mm F1.4",
    "Leica DG Summilux 25mm F1.4"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "25mmf14",
+   "25f14"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 25mm",
+   "Leica DG 25mm",
+   "Panasonic 25mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgsummilux25mmf14ii",
@@ -932,7 +2106,24 @@
    "Panasonic Leica DG Summilux 25mm F1.4",
    "Leica DG Summilux 25mm F1.4"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "25mmf14",
+   "25f14"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 25mm",
+   "Leica DG 25mm",
+   "Panasonic 25mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgxvario1235mmf28",
@@ -947,7 +2138,23 @@
    "Panasonic Lumix G X Vario 12-35mm F2.8",
    "Lumix G X Vario 12-35mm F2.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1235mmf28",
+   "1235f28"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 12-35mm",
+   "Lumix G 12-35mm",
+   "Panasonic 12-35mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgxvario1235mmf28ii",
@@ -962,7 +2169,24 @@
    "Panasonic Lumix G X Vario 12-35mm F2.8",
    "Lumix G X Vario 12-35mm F2.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1235mmf28",
+   "1235f28"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 12-35mm",
+   "Lumix G 12-35mm",
+   "Panasonic 12-35mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgxvario35100mmf28",
@@ -977,7 +2201,23 @@
    "Panasonic Lumix G X Vario 35-100mm F2.8",
    "Lumix G X Vario 35-100mm F2.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "35100mmf28",
+   "35100f28"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 35-100mm",
+   "Lumix G 35-100mm",
+   "Panasonic 35-100mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgxvario35100mmf28ii",
@@ -992,7 +2232,24 @@
    "Panasonic Lumix G X Vario 35-100mm F2.8",
    "Lumix G X Vario 35-100mm F2.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "35100mmf28",
+   "35100f28"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 35-100mm",
+   "Lumix G 35-100mm",
+   "Panasonic 35-100mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario35100mmf456",
@@ -1007,7 +2264,23 @@
    "Panasonic Lumix G Vario 35-100mm F4-5.6",
    "Lumix G Vario 35-100mm F4-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "35100mmf4",
+   "35100f4"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 35-100mm",
+   "Lumix G 35-100mm",
+   "Panasonic 35-100mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgxvariopz45175mmf456",
@@ -1022,7 +2295,24 @@
    "Panasonic Lumix G X Vario PZ 45-175mm F4-5.6",
    "Lumix G X Vario PZ 45-175mm F4-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "45175mmf4",
+   "45175f4",
+   "45175mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 45-175mm",
+   "Lumix G 45-175mm",
+   "Panasonic 45-175mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario45150mmf456",
@@ -1037,7 +2327,24 @@
    "Panasonic Lumix G Vario 45-150mm F4-5.6",
    "Lumix G Vario 45-150mm F4-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "45150mmf4",
+   "45150f4",
+   "45150mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 45-150mm",
+   "Lumix G 45-150mm",
+   "Panasonic 45-150mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario1232mmf3556",
@@ -1052,7 +2359,24 @@
    "Panasonic Lumix G Vario 12-32mm F3.5-5.6",
    "Lumix G Vario 12-32mm F3.5-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1232mmf35",
+   "1232f35",
+   "1232mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 12-32mm",
+   "Lumix G 12-32mm",
+   "Panasonic 12-32mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixgvario1260mmf3556",
@@ -1067,7 +2391,26 @@
    "Panasonic Lumix G Vario 12-60mm F3.5-5.6",
    "Lumix G Vario 12-60mm F3.5-5.6"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1260mmf35",
+   "1260f35",
+   "1260mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 12-60mm",
+   "Lumix G 12-60mm",
+   "Panasonic 12-60mm lens"
+  ],
+  "bad_next": [
+   "f2"
+  ]
  },
  {
   "id": "lens-lumixg25mmf17",
@@ -1082,7 +2425,23 @@
    "Panasonic Lumix G 25mm F1.7",
    "Lumix G 25mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "25mmf17",
+   "25f17"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 25mm",
+   "Lumix G 25mm",
+   "Panasonic 25mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixg425mmf17",
@@ -1097,7 +2456,26 @@
    "Panasonic Lumix G 42.5mm F1.7",
    "Lumix G 42.5mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "425mmf17",
+   "425f17",
+   "425mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 42.5mm",
+   "Lumix G 42.5mm",
+   "Panasonic 42.5mm lens"
+  ],
+  "bad_next": [
+   "f1"
+  ]
  },
  {
   "id": "lens-lumixgmacro30mmf28",
@@ -1112,7 +2490,24 @@
    "Panasonic Lumix G Macro 30mm F2.8",
    "Lumix G Macro 30mm F2.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "30mmf28",
+   "30f28",
+   "30mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 30mm",
+   "Lumix G 30mm",
+   "Panasonic 30mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-lumixg9mmf17",
@@ -1127,7 +2522,26 @@
    "Panasonic Lumix G 9mm F1.7",
    "Lumix G 9mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "9mmf17",
+   "9f17",
+   "9mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 9mm",
+   "Lumix G 9mm",
+   "Panasonic 9mm lens"
+  ],
+  "bad_next": [
+   "f1"
+  ]
  },
  {
   "id": "lens-leicadgsummilux15mmf17",
@@ -1142,7 +2556,24 @@
    "Panasonic Leica DG Summilux 15mm F1.7",
    "Leica DG Summilux 15mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "15mmf17",
+   "15f17",
+   "15mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 15mm",
+   "Leica DG 15mm",
+   "Panasonic 15mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgsummilux12mmf14",
@@ -1157,7 +2588,24 @@
    "Panasonic Leica DG Summilux 12mm F1.4",
    "Leica DG Summilux 12mm F1.4"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "12mmf14",
+   "12f14",
+   "12mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 12mm",
+   "Leica DG 12mm",
+   "Panasonic 12mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgsummilux9mmf17",
@@ -1172,7 +2620,26 @@
    "Panasonic Leica DG Summilux 9mm F1.7",
    "Leica DG Summilux 9mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "9mmf17",
+   "9f17",
+   "9mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 9mm",
+   "Leica DG 9mm",
+   "Panasonic 9mm lens"
+  ],
+  "bad_next": [
+   "f1"
+  ]
  },
  {
   "id": "lens-leicadgnocticron425mmf12",
@@ -1187,7 +2654,26 @@
    "Panasonic Leica DG Nocticron 42.5mm F1.2",
    "Leica DG Nocticron 42.5mm F1.2"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "425mmf12",
+   "425f12",
+   "425mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 42.5mm",
+   "Leica DG 42.5mm",
+   "Panasonic 42.5mm lens"
+  ],
+  "bad_next": [
+   "f1"
+  ]
  },
  {
   "id": "lens-leicadgvarioelmar100400mmf463",
@@ -1202,7 +2688,26 @@
    "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3",
    "Leica DG Vario-Elmar 100-400mm F4-6.3"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "100400mmf4",
+   "100400f4",
+   "100400mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 100-400mm",
+   "Leica DG 100-400mm",
+   "Panasonic 100-400mm lens"
+  ],
+  "bad_next": [
+   "f4"
+  ]
  },
  {
   "id": "lens-leicadgvarioelmar100400mmf463ii",
@@ -1217,7 +2722,27 @@
    "Panasonic Leica DG Vario-Elmar 100-400mm F4-6.3",
    "Leica DG Vario-Elmar 100-400mm F4-6.3"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "100400mmf4",
+   "100400f4",
+   "100400mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": true,
+  "need_after": "ii",
+  "retry_queries": [
+   "Panasonic 100-400mm",
+   "Leica DG 100-400mm",
+   "Panasonic 100-400mm lens"
+  ],
+  "bad_next": [
+   "f4"
+  ]
  },
  {
   "id": "lens-leicadgvarioelmarit1260mmf284",
@@ -1232,7 +2757,26 @@
    "Panasonic Leica DG Vario-Elmarit 12-60mm F2.8-4",
    "Leica DG Vario-Elmarit 12-60mm F2.8-4"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1260mmf28",
+   "1260f28",
+   "1260mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 12-60mm",
+   "Leica DG 12-60mm",
+   "Panasonic 12-60mm lens"
+  ],
+  "bad_next": [
+   "f3"
+  ]
  },
  {
   "id": "lens-leicadgvarioelmarit818mmf284",
@@ -1247,7 +2791,24 @@
    "Panasonic Leica DG Vario-Elmarit 8-18mm F2.8-4",
    "Leica DG Vario-Elmarit 8-18mm F2.8-4"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "818mmf28",
+   "818f28",
+   "818mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 8-18mm",
+   "Leica DG 8-18mm",
+   "Panasonic 8-18mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgvarioelmarit50200mmf284",
@@ -1262,7 +2823,24 @@
    "Panasonic Leica DG Vario-Elmarit 50-200mm F2.8-4",
    "Leica DG Vario-Elmarit 50-200mm F2.8-4"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "50200mmf28",
+   "50200f28",
+   "50200mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 50-200mm",
+   "Leica DG 50-200mm",
+   "Panasonic 50-200mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgelmarit200mmf28",
@@ -1277,7 +2855,24 @@
    "Panasonic Leica DG Elmarit 200mm F2.8",
    "Leica DG Elmarit 200mm F2.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "200mmf28",
+   "200f28",
+   "200mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 200mm",
+   "Leica DG 200mm",
+   "Panasonic 200mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgvariosummilux1025mmf17",
@@ -1292,7 +2887,24 @@
    "Panasonic Leica DG Vario-Summilux 10-25mm F1.7",
    "Leica DG Vario-Summilux 10-25mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1025mmf17",
+   "1025f17",
+   "1025mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 10-25mm",
+   "Leica DG 10-25mm",
+   "Panasonic 10-25mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgvariosummilux2550mmf17",
@@ -1307,7 +2919,24 @@
    "Panasonic Leica DG Vario-Summilux 25-50mm F1.7",
    "Leica DG Vario-Summilux 25-50mm F1.7"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "2550mmf17",
+   "2550f17",
+   "2550mm"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 25-50mm",
+   "Leica DG 25-50mm",
+   "Panasonic 25-50mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "lens-leicadgvarioelmarit1235mmf28",
@@ -1322,7 +2951,23 @@
    "Panasonic Leica DG Vario-Elmarit 12-35mm F2.8",
    "Leica DG Vario-Elmarit 12-35mm F2.8"
   ],
-  "group": "panasonic-lens"
+  "group": "panasonic-lens",
+  "alts": [
+   "1235mmf28",
+   "1235f28"
+  ],
+  "brand_words": [
+   "panasonic",
+   "lumix",
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Panasonic 12-35mm",
+   "Leica DG 12-35mm",
+   "Panasonic 12-35mm lens"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone",
@@ -1336,7 +2981,46 @@
    "iPhone back",
    "iPhone"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone",
+   "Apple iPhone",
+   "Apple iphone"
+  ],
+  "bad_next": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "3g",
+   "4",
+   "4s",
+   "5",
+   "5c",
+   "5s",
+   "6",
+   "6p",
+   "6s",
+   "7",
+   "7p",
+   "8",
+   "8p",
+   "ai",
+   "se",
+   "x",
+   "xr",
+   "xs"
+  ]
  },
  {
   "id": "phonelens-iphone",
@@ -1351,7 +3035,46 @@
    "iPhone rear camera",
    "iPhone back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone camera",
+   "iPhone back",
+   "iPhone rear"
+  ],
+  "bad_next": [
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "3g",
+   "4",
+   "4s",
+   "5",
+   "5c",
+   "5s",
+   "6",
+   "6p",
+   "6s",
+   "7",
+   "7p",
+   "8",
+   "8p",
+   "ai",
+   "se",
+   "x",
+   "xr",
+   "xs"
+  ]
  },
  {
   "id": "cam-iphone3g",
@@ -1365,7 +3088,22 @@
    "iPhone 3G back",
    "iPhone 3G"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone3g"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 3G",
+   "Apple iPhone 3G",
+   "Apple iphone3g"
+  ],
+  "bad_next": [
+   "s"
+  ]
  },
  {
   "id": "phonelens-iphone3g",
@@ -1380,7 +3118,22 @@
    "iPhone 3G rear camera",
    "iPhone 3G back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone3g"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 3G camera",
+   "iPhone 3G back",
+   "iPhone 3G rear"
+  ],
+  "bad_next": [
+   "s"
+  ]
  },
  {
   "id": "cam-iphone3gs",
@@ -1394,7 +3147,20 @@
    "iPhone 3GS back",
    "iPhone 3GS"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone3gs"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 3GS",
+   "Apple iPhone 3GS",
+   "Apple iphone3gs"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone3gs",
@@ -1409,7 +3175,20 @@
    "iPhone 3GS rear camera",
    "iPhone 3GS back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone3gs"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 3GS camera",
+   "iPhone 3GS back",
+   "iPhone 3GS rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone4",
@@ -1423,7 +3202,22 @@
    "iPhone 4 back",
    "iPhone 4"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone4"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 4",
+   "Apple iPhone 4",
+   "Apple iphone4"
+  ],
+  "bad_next": [
+   "s"
+  ]
  },
  {
   "id": "phonelens-iphone4",
@@ -1438,7 +3232,22 @@
    "iPhone 4 rear camera",
    "iPhone 4 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone4"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 4 camera",
+   "iPhone 4 back",
+   "iPhone 4 rear"
+  ],
+  "bad_next": [
+   "s"
+  ]
  },
  {
   "id": "cam-iphone4s",
@@ -1452,7 +3261,20 @@
    "iPhone 4S back",
    "iPhone 4S"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone4s"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 4S",
+   "Apple iPhone 4S",
+   "Apple iphone4s"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone4s",
@@ -1467,7 +3289,20 @@
    "iPhone 4S rear camera",
    "iPhone 4S back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone4s"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 4S camera",
+   "iPhone 4S back",
+   "iPhone 4S rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone5",
@@ -1481,7 +3316,23 @@
    "iPhone 5 back",
    "iPhone 5"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone5"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 5",
+   "Apple iPhone 5",
+   "Apple iphone5"
+  ],
+  "bad_next": [
+   "c",
+   "s"
+  ]
  },
  {
   "id": "phonelens-iphone5",
@@ -1496,7 +3347,23 @@
    "iPhone 5 rear camera",
    "iPhone 5 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone5"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 5 camera",
+   "iPhone 5 back",
+   "iPhone 5 rear"
+  ],
+  "bad_next": [
+   "c",
+   "s"
+  ]
  },
  {
   "id": "cam-iphone5c",
@@ -1510,7 +3377,20 @@
    "iPhone 5c back",
    "iPhone 5c"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone5c"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 5c",
+   "Apple iPhone 5c",
+   "Apple iphone5c"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone5c",
@@ -1525,7 +3405,20 @@
    "iPhone 5c rear camera",
    "iPhone 5c back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone5c"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 5c camera",
+   "iPhone 5c back",
+   "iPhone 5c rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone5s",
@@ -1539,7 +3432,20 @@
    "iPhone 5s back",
    "iPhone 5s"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone5s"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 5s",
+   "Apple iPhone 5s",
+   "Apple iphone5s"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone5s",
@@ -1554,7 +3460,20 @@
    "iPhone 5s rear camera",
    "iPhone 5s back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone5s"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 5s camera",
+   "iPhone 5s back",
+   "iPhone 5s rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone6",
@@ -1568,7 +3487,24 @@
    "iPhone 6 back",
    "iPhone 6"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone6"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 6",
+   "Apple iPhone 6",
+   "Apple iphone6"
+  ],
+  "bad_next": [
+   "pl",
+   "s",
+   "sp"
+  ]
  },
  {
   "id": "phonelens-iphone6",
@@ -1583,7 +3519,24 @@
    "iPhone 6 rear camera",
    "iPhone 6 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone6"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 6 camera",
+   "iPhone 6 back",
+   "iPhone 6 rear"
+  ],
+  "bad_next": [
+   "pl",
+   "s",
+   "sp"
+  ]
  },
  {
   "id": "cam-iphone6plus",
@@ -1597,7 +3550,20 @@
    "iPhone 6 Plus back",
    "iPhone 6 Plus"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone6plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 6 Plus",
+   "Apple iPhone 6 Plus",
+   "Apple iphone6plus"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone6plus",
@@ -1612,7 +3578,20 @@
    "iPhone 6 Plus rear camera",
    "iPhone 6 Plus back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone6plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 6 Plus camera",
+   "iPhone 6 Plus back",
+   "iPhone 6 Plus rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone6s",
@@ -1626,7 +3605,22 @@
    "iPhone 6s back",
    "iPhone 6s"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone6s"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 6s",
+   "Apple iPhone 6s",
+   "Apple iphone6s"
+  ],
+  "bad_next": [
+   "pl"
+  ]
  },
  {
   "id": "phonelens-iphone6s",
@@ -1641,7 +3635,22 @@
    "iPhone 6s rear camera",
    "iPhone 6s back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone6s"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 6s camera",
+   "iPhone 6s back",
+   "iPhone 6s rear"
+  ],
+  "bad_next": [
+   "pl"
+  ]
  },
  {
   "id": "cam-iphone6splus",
@@ -1655,7 +3664,20 @@
    "iPhone 6s Plus back",
    "iPhone 6s Plus"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone6splus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 6s Plus",
+   "Apple iPhone 6s Plus",
+   "Apple iphone6splus"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone6splus",
@@ -1670,7 +3692,20 @@
    "iPhone 6s Plus rear camera",
    "iPhone 6s Plus back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone6splus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 6s Plus camera",
+   "iPhone 6s Plus back",
+   "iPhone 6s Plus rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphonese",
@@ -1684,7 +3719,23 @@
    "iPhone SE back",
    "iPhone SE"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphonese"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone SE",
+   "Apple iPhone SE",
+   "Apple iphonese"
+  ],
+  "bad_next": [
+   "2n",
+   "3r"
+  ]
  },
  {
   "id": "phonelens-iphonese",
@@ -1699,7 +3750,23 @@
    "iPhone SE rear camera",
    "iPhone SE back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphonese"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone SE camera",
+   "iPhone SE back",
+   "iPhone SE rear"
+  ],
+  "bad_next": [
+   "2n",
+   "3r"
+  ]
  },
  {
   "id": "cam-iphone7",
@@ -1713,7 +3780,22 @@
    "iPhone 7 back",
    "iPhone 7"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone7"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 7",
+   "Apple iPhone 7",
+   "Apple iphone7"
+  ],
+  "bad_next": [
+   "pl"
+  ]
  },
  {
   "id": "phonelens-iphone7",
@@ -1728,7 +3810,22 @@
    "iPhone 7 rear camera",
    "iPhone 7 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone7"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 7 camera",
+   "iPhone 7 back",
+   "iPhone 7 rear"
+  ],
+  "bad_next": [
+   "pl"
+  ]
  },
  {
   "id": "cam-iphone7plus",
@@ -1742,7 +3839,20 @@
    "iPhone 7 Plus back",
    "iPhone 7 Plus"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone7plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 7 Plus",
+   "Apple iPhone 7 Plus",
+   "Apple iphone7plus"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone7plus",
@@ -1757,7 +3867,20 @@
    "iPhone 7 Plus rear camera",
    "iPhone 7 Plus back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone7plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 7 Plus camera",
+   "iPhone 7 Plus back",
+   "iPhone 7 Plus rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone8",
@@ -1771,7 +3894,22 @@
    "iPhone 8 back",
    "iPhone 8"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone8"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 8",
+   "Apple iPhone 8",
+   "Apple iphone8"
+  ],
+  "bad_next": [
+   "pl"
+  ]
  },
  {
   "id": "phonelens-iphone8",
@@ -1786,7 +3924,22 @@
    "iPhone 8 rear camera",
    "iPhone 8 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone8"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 8 camera",
+   "iPhone 8 back",
+   "iPhone 8 rear"
+  ],
+  "bad_next": [
+   "pl"
+  ]
  },
  {
   "id": "cam-iphone8plus",
@@ -1800,7 +3953,20 @@
    "iPhone 8 Plus back",
    "iPhone 8 Plus"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone8plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 8 Plus",
+   "Apple iPhone 8 Plus",
+   "Apple iphone8plus"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone8plus",
@@ -1815,7 +3981,20 @@
    "iPhone 8 Plus rear camera",
    "iPhone 8 Plus back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone8plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 8 Plus camera",
+   "iPhone 8 Plus back",
+   "iPhone 8 Plus rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphonex",
@@ -1829,7 +4008,24 @@
    "iPhone X back",
    "iPhone X"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphonex"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone X",
+   "Apple iPhone X",
+   "Apple iphonex"
+  ],
+  "bad_next": [
+   "r",
+   "s",
+   "sm"
+  ]
  },
  {
   "id": "phonelens-iphonex",
@@ -1844,7 +4040,24 @@
    "iPhone X rear camera",
    "iPhone X back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphonex"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone X camera",
+   "iPhone X back",
+   "iPhone X rear"
+  ],
+  "bad_next": [
+   "r",
+   "s",
+   "sm"
+  ]
  },
  {
   "id": "cam-iphonexr",
@@ -1858,7 +4071,20 @@
    "iPhone XR back",
    "iPhone XR"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphonexr"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone XR",
+   "Apple iPhone XR",
+   "Apple iphonexr"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphonexr",
@@ -1873,7 +4099,20 @@
    "iPhone XR rear camera",
    "iPhone XR back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphonexr"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone XR camera",
+   "iPhone XR back",
+   "iPhone XR rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphonexs",
@@ -1887,7 +4126,22 @@
    "iPhone XS back",
    "iPhone XS"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphonexs"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone XS",
+   "Apple iPhone XS",
+   "Apple iphonexs"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "phonelens-iphonexs",
@@ -1902,7 +4156,22 @@
    "iPhone XS rear camera",
    "iPhone XS back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphonexs"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone XS camera",
+   "iPhone XS back",
+   "iPhone XS rear"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-iphonexsmax",
@@ -1916,7 +4185,20 @@
    "iPhone XS Max back",
    "iPhone XS Max"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphonexsmax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone XS Max",
+   "Apple iPhone XS Max",
+   "Apple iphonexsmax"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphonexsmax",
@@ -1931,7 +4213,20 @@
    "iPhone XS Max rear camera",
    "iPhone XS Max back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphonexsmax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone XS Max camera",
+   "iPhone XS Max back",
+   "iPhone XS Max rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone11",
@@ -1945,7 +4240,22 @@
    "iPhone 11 back",
    "iPhone 11"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone11"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 11",
+   "Apple iPhone 11",
+   "Apple iphone11"
+  ],
+  "bad_next": [
+   "pr"
+  ]
  },
  {
   "id": "phonelens-iphone11",
@@ -1960,7 +4270,22 @@
    "iPhone 11 rear camera",
    "iPhone 11 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone11"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 11 camera",
+   "iPhone 11 back",
+   "iPhone 11 rear"
+  ],
+  "bad_next": [
+   "pr"
+  ]
  },
  {
   "id": "cam-iphone11pro",
@@ -1974,7 +4299,22 @@
    "iPhone 11 Pro back",
    "iPhone 11 Pro"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone11pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 11 Pro",
+   "Apple iPhone 11 Pro",
+   "Apple iphone11pro"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "phonelens-iphone11pro",
@@ -1989,7 +4329,22 @@
    "iPhone 11 Pro rear camera",
    "iPhone 11 Pro back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone11pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 11 Pro camera",
+   "iPhone 11 Pro back",
+   "iPhone 11 Pro rear"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-iphone11promax",
@@ -2003,7 +4358,20 @@
    "iPhone 11 Pro Max back",
    "iPhone 11 Pro Max"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone11promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 11 Pro Max",
+   "Apple iPhone 11 Pro Max",
+   "Apple iphone11promax"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone11promax",
@@ -2018,7 +4386,20 @@
    "iPhone 11 Pro Max rear camera",
    "iPhone 11 Pro Max back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone11promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 11 Pro Max camera",
+   "iPhone 11 Pro Max back",
+   "iPhone 11 Pro Max rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphonese2ndgeneration",
@@ -2032,7 +4413,20 @@
    "iPhone SE (2nd generation) back",
    "iPhone SE (2nd generation)"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphonese2ndgeneration"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone SE (2nd generation)",
+   "Apple iPhone SE (2nd generation)",
+   "Apple iphonese2ndgeneration"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphonese2ndgeneration",
@@ -2047,7 +4441,20 @@
    "iPhone SE (2nd generation) rear camera",
    "iPhone SE (2nd generation) back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphonese2ndgeneration"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone SE (2nd generation) camera",
+   "iPhone SE (2nd generation) back",
+   "iPhone SE (2nd generation) rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone12mini",
@@ -2061,7 +4468,20 @@
    "iPhone 12 mini back",
    "iPhone 12 mini"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone12mini"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 12 mini",
+   "Apple iPhone 12 mini",
+   "Apple iphone12mini"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone12mini",
@@ -2076,7 +4496,20 @@
    "iPhone 12 mini rear camera",
    "iPhone 12 mini back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone12mini"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 12 mini camera",
+   "iPhone 12 mini back",
+   "iPhone 12 mini rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone12",
@@ -2090,7 +4523,23 @@
    "iPhone 12 back",
    "iPhone 12"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone12"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 12",
+   "Apple iPhone 12",
+   "Apple iphone12"
+  ],
+  "bad_next": [
+   "mi",
+   "pr"
+  ]
  },
  {
   "id": "phonelens-iphone12",
@@ -2105,7 +4554,23 @@
    "iPhone 12 rear camera",
    "iPhone 12 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone12"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 12 camera",
+   "iPhone 12 back",
+   "iPhone 12 rear"
+  ],
+  "bad_next": [
+   "mi",
+   "pr"
+  ]
  },
  {
   "id": "cam-iphone12pro",
@@ -2119,7 +4584,22 @@
    "iPhone 12 Pro back",
    "iPhone 12 Pro"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone12pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 12 Pro",
+   "Apple iPhone 12 Pro",
+   "Apple iphone12pro"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "phonelens-iphone12pro",
@@ -2134,7 +4614,22 @@
    "iPhone 12 Pro rear camera",
    "iPhone 12 Pro back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone12pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 12 Pro camera",
+   "iPhone 12 Pro back",
+   "iPhone 12 Pro rear"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-iphone12promax",
@@ -2148,7 +4643,20 @@
    "iPhone 12 Pro Max back",
    "iPhone 12 Pro Max"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone12promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 12 Pro Max",
+   "Apple iPhone 12 Pro Max",
+   "Apple iphone12promax"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone12promax",
@@ -2163,7 +4671,20 @@
    "iPhone 12 Pro Max rear camera",
    "iPhone 12 Pro Max back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone12promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 12 Pro Max camera",
+   "iPhone 12 Pro Max back",
+   "iPhone 12 Pro Max rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone13mini",
@@ -2177,7 +4698,20 @@
    "iPhone 13 mini back",
    "iPhone 13 mini"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone13mini"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 13 mini",
+   "Apple iPhone 13 mini",
+   "Apple iphone13mini"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone13mini",
@@ -2192,7 +4726,20 @@
    "iPhone 13 mini rear camera",
    "iPhone 13 mini back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone13mini"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 13 mini camera",
+   "iPhone 13 mini back",
+   "iPhone 13 mini rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone13",
@@ -2206,7 +4753,23 @@
    "iPhone 13 back",
    "iPhone 13"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone13"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 13",
+   "Apple iPhone 13",
+   "Apple iphone13"
+  ],
+  "bad_next": [
+   "mi",
+   "pr"
+  ]
  },
  {
   "id": "phonelens-iphone13",
@@ -2221,7 +4784,23 @@
    "iPhone 13 rear camera",
    "iPhone 13 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone13"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 13 camera",
+   "iPhone 13 back",
+   "iPhone 13 rear"
+  ],
+  "bad_next": [
+   "mi",
+   "pr"
+  ]
  },
  {
   "id": "cam-iphone13pro",
@@ -2235,7 +4814,22 @@
    "iPhone 13 Pro back",
    "iPhone 13 Pro"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone13pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 13 Pro",
+   "Apple iPhone 13 Pro",
+   "Apple iphone13pro"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "phonelens-iphone13pro",
@@ -2250,7 +4844,22 @@
    "iPhone 13 Pro rear camera",
    "iPhone 13 Pro back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone13pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 13 Pro camera",
+   "iPhone 13 Pro back",
+   "iPhone 13 Pro rear"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-iphone13promax",
@@ -2264,7 +4873,20 @@
    "iPhone 13 Pro Max back",
    "iPhone 13 Pro Max"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone13promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 13 Pro Max",
+   "Apple iPhone 13 Pro Max",
+   "Apple iphone13promax"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone13promax",
@@ -2279,7 +4901,20 @@
    "iPhone 13 Pro Max rear camera",
    "iPhone 13 Pro Max back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone13promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 13 Pro Max camera",
+   "iPhone 13 Pro Max back",
+   "iPhone 13 Pro Max rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphonese3rdgeneration",
@@ -2293,7 +4928,20 @@
    "iPhone SE (3rd generation) back",
    "iPhone SE (3rd generation)"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphonese3rdgeneration"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone SE (3rd generation)",
+   "Apple iPhone SE (3rd generation)",
+   "Apple iphonese3rdgeneration"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphonese3rdgeneration",
@@ -2308,7 +4956,20 @@
    "iPhone SE (3rd generation) rear camera",
    "iPhone SE (3rd generation) back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphonese3rdgeneration"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone SE (3rd generation) camera",
+   "iPhone SE (3rd generation) back",
+   "iPhone SE (3rd generation) rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone14",
@@ -2322,7 +4983,23 @@
    "iPhone 14 back",
    "iPhone 14"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone14"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 14",
+   "Apple iPhone 14",
+   "Apple iphone14"
+  ],
+  "bad_next": [
+   "pl",
+   "pr"
+  ]
  },
  {
   "id": "phonelens-iphone14",
@@ -2337,7 +5014,23 @@
    "iPhone 14 rear camera",
    "iPhone 14 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone14"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 14 camera",
+   "iPhone 14 back",
+   "iPhone 14 rear"
+  ],
+  "bad_next": [
+   "pl",
+   "pr"
+  ]
  },
  {
   "id": "cam-iphone14plus",
@@ -2351,7 +5044,20 @@
    "iPhone 14 Plus back",
    "iPhone 14 Plus"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone14plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 14 Plus",
+   "Apple iPhone 14 Plus",
+   "Apple iphone14plus"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone14plus",
@@ -2366,7 +5072,20 @@
    "iPhone 14 Plus rear camera",
    "iPhone 14 Plus back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone14plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 14 Plus camera",
+   "iPhone 14 Plus back",
+   "iPhone 14 Plus rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone14pro",
@@ -2380,7 +5099,22 @@
    "iPhone 14 Pro back",
    "iPhone 14 Pro"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone14pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 14 Pro",
+   "Apple iPhone 14 Pro",
+   "Apple iphone14pro"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "phonelens-iphone14pro",
@@ -2395,7 +5129,22 @@
    "iPhone 14 Pro rear camera",
    "iPhone 14 Pro back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone14pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 14 Pro camera",
+   "iPhone 14 Pro back",
+   "iPhone 14 Pro rear"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-iphone14promax",
@@ -2409,7 +5158,20 @@
    "iPhone 14 Pro Max back",
    "iPhone 14 Pro Max"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone14promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 14 Pro Max",
+   "Apple iPhone 14 Pro Max",
+   "Apple iphone14promax"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone14promax",
@@ -2424,7 +5186,20 @@
    "iPhone 14 Pro Max rear camera",
    "iPhone 14 Pro Max back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone14promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 14 Pro Max camera",
+   "iPhone 14 Pro Max back",
+   "iPhone 14 Pro Max rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone15",
@@ -2438,7 +5213,23 @@
    "iPhone 15 back",
    "iPhone 15"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone15"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 15",
+   "Apple iPhone 15",
+   "Apple iphone15"
+  ],
+  "bad_next": [
+   "pl",
+   "pr"
+  ]
  },
  {
   "id": "phonelens-iphone15",
@@ -2453,7 +5244,23 @@
    "iPhone 15 rear camera",
    "iPhone 15 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone15"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 15 camera",
+   "iPhone 15 back",
+   "iPhone 15 rear"
+  ],
+  "bad_next": [
+   "pl",
+   "pr"
+  ]
  },
  {
   "id": "cam-iphone15plus",
@@ -2467,7 +5274,20 @@
    "iPhone 15 Plus back",
    "iPhone 15 Plus"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone15plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 15 Plus",
+   "Apple iPhone 15 Plus",
+   "Apple iphone15plus"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone15plus",
@@ -2482,7 +5302,20 @@
    "iPhone 15 Plus rear camera",
    "iPhone 15 Plus back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone15plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 15 Plus camera",
+   "iPhone 15 Plus back",
+   "iPhone 15 Plus rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone15pro",
@@ -2496,7 +5329,22 @@
    "iPhone 15 Pro back",
    "iPhone 15 Pro"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone15pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 15 Pro",
+   "Apple iPhone 15 Pro",
+   "Apple iphone15pro"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "phonelens-iphone15pro",
@@ -2511,7 +5359,22 @@
    "iPhone 15 Pro rear camera",
    "iPhone 15 Pro back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone15pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 15 Pro camera",
+   "iPhone 15 Pro back",
+   "iPhone 15 Pro rear"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-iphone15promax",
@@ -2525,7 +5388,20 @@
    "iPhone 15 Pro Max back",
    "iPhone 15 Pro Max"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone15promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 15 Pro Max",
+   "Apple iPhone 15 Pro Max",
+   "Apple iphone15promax"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone15promax",
@@ -2540,7 +5416,20 @@
    "iPhone 15 Pro Max rear camera",
    "iPhone 15 Pro Max back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone15promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 15 Pro Max camera",
+   "iPhone 15 Pro Max back",
+   "iPhone 15 Pro Max rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone16",
@@ -2554,7 +5443,24 @@
    "iPhone 16 back",
    "iPhone 16"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone16"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16",
+   "Apple iPhone 16",
+   "Apple iphone16"
+  ],
+  "bad_next": [
+   "e",
+   "pl",
+   "pr"
+  ]
  },
  {
   "id": "phonelens-iphone16",
@@ -2569,7 +5475,24 @@
    "iPhone 16 rear camera",
    "iPhone 16 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone16"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16 camera",
+   "iPhone 16 back",
+   "iPhone 16 rear"
+  ],
+  "bad_next": [
+   "e",
+   "pl",
+   "pr"
+  ]
  },
  {
   "id": "cam-iphone16plus",
@@ -2583,7 +5506,20 @@
    "iPhone 16 Plus back",
    "iPhone 16 Plus"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone16plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16 Plus",
+   "Apple iPhone 16 Plus",
+   "Apple iphone16plus"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone16plus",
@@ -2598,7 +5534,20 @@
    "iPhone 16 Plus rear camera",
    "iPhone 16 Plus back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone16plus"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16 Plus camera",
+   "iPhone 16 Plus back",
+   "iPhone 16 Plus rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone16pro",
@@ -2612,7 +5561,22 @@
    "iPhone 16 Pro back",
    "iPhone 16 Pro"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone16pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16 Pro",
+   "Apple iPhone 16 Pro",
+   "Apple iphone16pro"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "phonelens-iphone16pro",
@@ -2627,7 +5591,22 @@
    "iPhone 16 Pro rear camera",
    "iPhone 16 Pro back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone16pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16 Pro camera",
+   "iPhone 16 Pro back",
+   "iPhone 16 Pro rear"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-iphone16promax",
@@ -2641,7 +5620,20 @@
    "iPhone 16 Pro Max back",
    "iPhone 16 Pro Max"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone16promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16 Pro Max",
+   "Apple iPhone 16 Pro Max",
+   "Apple iphone16promax"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone16promax",
@@ -2656,7 +5648,20 @@
    "iPhone 16 Pro Max rear camera",
    "iPhone 16 Pro Max back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone16promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16 Pro Max camera",
+   "iPhone 16 Pro Max back",
+   "iPhone 16 Pro Max rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone16e",
@@ -2670,7 +5675,20 @@
    "iPhone 16e back",
    "iPhone 16e"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone16e"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16e",
+   "Apple iPhone 16e",
+   "Apple iphone16e"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone16e",
@@ -2685,7 +5703,20 @@
    "iPhone 16e rear camera",
    "iPhone 16e back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone16e"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 16e camera",
+   "iPhone 16e back",
+   "iPhone 16e rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone17",
@@ -2699,7 +5730,22 @@
    "iPhone 17 back",
    "iPhone 17"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone17"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 17",
+   "Apple iPhone 17",
+   "Apple iphone17"
+  ],
+  "bad_next": [
+   "pr"
+  ]
  },
  {
   "id": "phonelens-iphone17",
@@ -2714,7 +5760,22 @@
    "iPhone 17 rear camera",
    "iPhone 17 back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone17"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 17 camera",
+   "iPhone 17 back",
+   "iPhone 17 rear"
+  ],
+  "bad_next": [
+   "pr"
+  ]
  },
  {
   "id": "cam-iphoneair",
@@ -2728,7 +5789,20 @@
    "iPhone Air back",
    "iPhone Air"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphoneair"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone Air",
+   "Apple iPhone Air",
+   "Apple iphoneair"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphoneair",
@@ -2743,7 +5817,20 @@
    "iPhone Air rear camera",
    "iPhone Air back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphoneair"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone Air camera",
+   "iPhone Air back",
+   "iPhone Air rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-iphone17pro",
@@ -2757,7 +5844,22 @@
    "iPhone 17 Pro back",
    "iPhone 17 Pro"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone17pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 17 Pro",
+   "Apple iPhone 17 Pro",
+   "Apple iphone17pro"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "phonelens-iphone17pro",
@@ -2772,7 +5874,22 @@
    "iPhone 17 Pro rear camera",
    "iPhone 17 Pro back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone17pro"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 17 Pro camera",
+   "iPhone 17 Pro back",
+   "iPhone 17 Pro rear"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-iphone17promax",
@@ -2786,7 +5903,20 @@
    "iPhone 17 Pro Max back",
    "iPhone 17 Pro Max"
   ],
-  "group": "iphone"
+  "group": "iphone",
+  "alts": [
+   "iphone17promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 17 Pro Max",
+   "Apple iPhone 17 Pro Max",
+   "Apple iphone17promax"
+  ],
+  "bad_next": []
  },
  {
   "id": "phonelens-iphone17promax",
@@ -2801,7 +5931,20 @@
    "iPhone 17 Pro Max rear camera",
    "iPhone 17 Pro Max back"
   ],
-  "group": "iphone-lens"
+  "group": "iphone-lens",
+  "alts": [
+   "iphone17promax"
+  ],
+  "brand_words": [
+   "iphone"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "iPhone 17 Pro Max camera",
+   "iPhone 17 Pro Max back",
+   "iPhone 17 Pro Max rear"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos1dxmarkii",
@@ -2814,7 +5957,26 @@
   "queries": [
    "Canon EOS-1D X Mark II"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "1dmarkii",
+   "canoneos1dxmarkii",
+   "eos1dxmarkii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS-1D X Mark II",
+   "Canon EOS-1D X Mark II",
+   "Canon 1dmarkii",
+   "Canon canoneos1dxmarkii",
+   "Canon eos1dxmarkii"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-canoneos1dxmarkiii",
@@ -2827,7 +5989,24 @@
   "queries": [
    "Canon EOS-1D X Mark III"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "1dmarkiii",
+   "canoneos1dxmarkiii",
+   "eos1dxmarkiii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS-1D X Mark III",
+   "Canon EOS-1D X Mark III",
+   "Canon 1dmarkiii",
+   "Canon canoneos1dxmarkiii",
+   "Canon eos1dxmarkiii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosr1",
@@ -2840,7 +6019,27 @@
   "queries": [
    "Canon EOS R1"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr1",
+   "eosr1",
+   "r1"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R1",
+   "Canon EOS R1",
+   "Canon canoneosr1",
+   "Canon eosr1",
+   "Canon r1"
+  ],
+  "bad_next": [
+   "0",
+   "00"
+  ]
  },
  {
   "id": "cam-canoneosr3",
@@ -2853,7 +6052,24 @@
   "queries": [
    "Canon EOS R3"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr3",
+   "eosr3",
+   "r3"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R3",
+   "Canon EOS R3",
+   "Canon canoneosr3",
+   "Canon eosr3",
+   "Canon r3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosr5",
@@ -2866,7 +6082,29 @@
   "queries": [
    "Canon EOS R5"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr5",
+   "eosr5",
+   "r5"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R5",
+   "Canon EOS R5",
+   "Canon canoneosr5",
+   "Canon eosr5",
+   "Canon r5"
+  ],
+  "bad_next": [
+   "0",
+   "0v",
+   "m2",
+   "ma"
+  ]
  },
  {
   "id": "cam-canoneosr5markii",
@@ -2880,7 +6118,24 @@
    "Canon EOS R5 Mark II",
    "Canon EOS R5m2"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr5m2",
+   "eosr5markii",
+   "r5markii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS R5 Mark II",
+   "Canon EOS R5 Mark II",
+   "Canon canoneosr5m2",
+   "Canon eosr5markii",
+   "Canon r5markii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosr6",
@@ -2893,7 +6148,28 @@
   "queries": [
    "Canon EOS R6"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr6",
+   "eosr6",
+   "r6"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R6",
+   "Canon EOS R6",
+   "Canon canoneosr6",
+   "Canon eosr6",
+   "Canon r6"
+  ],
+  "bad_next": [
+   "m2",
+   "m3",
+   "ma"
+  ]
  },
  {
   "id": "cam-canoneosr6markii",
@@ -2907,7 +6183,26 @@
    "Canon EOS R6 Mark II",
    "Canon EOS R6m2"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr6m2",
+   "eosr6markii",
+   "r6markii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS R6 Mark II",
+   "Canon EOS R6 Mark II",
+   "Canon canoneosr6m2",
+   "Canon eosr6markii",
+   "Canon r6markii"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-canoneosr6markiii",
@@ -2921,7 +6216,24 @@
    "Canon EOS R6 Mark III",
    "Canon EOS R6m3"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr6m3",
+   "eosr6markiii",
+   "r6markiii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS R6 Mark III",
+   "Canon EOS R6 Mark III",
+   "Canon canoneosr6m3",
+   "Canon eosr6markiii",
+   "Canon r6markiii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosr",
@@ -2934,7 +6246,35 @@
   "queries": [
    "Canon EOS R"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr",
+   "eosr"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R",
+   "Canon EOS R",
+   "Canon canoneosr",
+   "Canon eosr"
+  ],
+  "bad_next": [
+   "1",
+   "10",
+   "3",
+   "5",
+   "50",
+   "5m",
+   "6",
+   "6m",
+   "7",
+   "8",
+   "eb",
+   "p"
+  ]
  },
  {
   "id": "cam-canoneosrp",
@@ -2947,7 +6287,24 @@
   "queries": [
    "Canon EOS RP"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosrp",
+   "eosrp",
+   "rp"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS RP",
+   "Canon EOS RP",
+   "Canon canoneosrp",
+   "Canon eosrp",
+   "Canon rp"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosr8",
@@ -2960,7 +6317,24 @@
   "queries": [
    "Canon EOS R8"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr8",
+   "eosr8",
+   "r8"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R8",
+   "Canon EOS R8",
+   "Canon canoneosr8",
+   "Canon eosr8",
+   "Canon r8"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosr7",
@@ -2973,7 +6347,24 @@
   "queries": [
    "Canon EOS R7"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr7",
+   "eosr7",
+   "r7"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R7",
+   "Canon EOS R7",
+   "Canon canoneosr7",
+   "Canon eosr7",
+   "Canon r7"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosr10",
@@ -2986,7 +6377,26 @@
   "queries": [
    "Canon EOS R10"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr10",
+   "eosr10",
+   "r10"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R10",
+   "Canon EOS R10",
+   "Canon canoneosr10",
+   "Canon eosr10",
+   "Canon r10"
+  ],
+  "bad_next": [
+   "0"
+  ]
  },
  {
   "id": "cam-canoneosr50",
@@ -2999,7 +6409,26 @@
   "queries": [
    "Canon EOS R50"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr50",
+   "eosr50",
+   "r50"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R50",
+   "Canon EOS R50",
+   "Canon canoneosr50",
+   "Canon eosr50",
+   "Canon r50"
+  ],
+  "bad_next": [
+   "v"
+  ]
  },
  {
   "id": "cam-canoneosr100",
@@ -3012,7 +6441,24 @@
   "queries": [
    "Canon EOS R100"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr100",
+   "eosr100",
+   "r100"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R100",
+   "Canon EOS R100",
+   "Canon canoneosr100",
+   "Canon eosr100",
+   "Canon r100"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosr50v",
@@ -3025,7 +6471,24 @@
   "queries": [
    "Canon EOS R50 V"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosr50v",
+   "eosr50v",
+   "r50v"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS R50 V",
+   "Canon EOS R50 V",
+   "Canon canoneosr50v",
+   "Canon eosr50v",
+   "Canon r50v"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos5dmarkiv",
@@ -3038,7 +6501,24 @@
   "queries": [
    "Canon EOS 5D Mark IV"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "5dmarkiv",
+   "canoneos5dmarkiv",
+   "eos5dmarkiv"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS 5D Mark IV",
+   "Canon EOS 5D Mark IV",
+   "Canon 5dmarkiv",
+   "Canon canoneos5dmarkiv",
+   "Canon eos5dmarkiv"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos6dmarkii",
@@ -3051,7 +6531,24 @@
   "queries": [
    "Canon EOS 6D Mark II"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "6dmarkii",
+   "canoneos6dmarkii",
+   "eos6dmarkii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS 6D Mark II",
+   "Canon EOS 6D Mark II",
+   "Canon 6dmarkii",
+   "Canon canoneos6dmarkii",
+   "Canon eos6dmarkii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos90d",
@@ -3064,7 +6561,24 @@
   "queries": [
    "Canon EOS 90D"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "90d",
+   "canoneos90d",
+   "eos90d"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS 90D",
+   "Canon EOS 90D",
+   "Canon 90d",
+   "Canon canoneos90d",
+   "Canon eos90d"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos80d",
@@ -3077,7 +6591,24 @@
   "queries": [
    "Canon EOS 80D"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "80d",
+   "canoneos80d",
+   "eos80d"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS 80D",
+   "Canon EOS 80D",
+   "Canon 80d",
+   "Canon canoneos80d",
+   "Canon eos80d"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos77d",
@@ -3092,7 +6623,25 @@
    "Canon EOS 77D",
    "Canon EOS 9000D"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "77d",
+   "canoneos77d",
+   "canoneos9000d",
+   "eos77d"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS 77D",
+   "Canon EOS 77D",
+   "Canon 77d",
+   "Canon canoneos77d",
+   "Canon canoneos9000d"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos800d",
@@ -3109,7 +6658,26 @@
    "Canon EOS Rebel T7i",
    "Canon EOS Kiss X9i"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "800d",
+   "canoneos800d",
+   "canoneoskissx9i",
+   "canoneosrebelt7i",
+   "eos800d"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS 800D",
+   "Canon EOS 800D",
+   "Canon 800d",
+   "Canon canoneos800d",
+   "Canon canoneoskissx9i"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos850d",
@@ -3126,7 +6694,26 @@
    "Canon EOS Rebel T8i",
    "Canon EOS Kiss X10i"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "850d",
+   "canoneos850d",
+   "canoneoskissx10i",
+   "canoneosrebelt8i",
+   "eos850d"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS 850D",
+   "Canon EOS 850D",
+   "Canon 850d",
+   "Canon canoneos850d",
+   "Canon canoneoskissx10i"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneos250d",
@@ -3143,7 +6730,28 @@
    "Canon EOS Rebel SL3",
    "Canon EOS Kiss X10"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "250d",
+   "canoneos250d",
+   "canoneoskissx10",
+   "canoneosrebelsl3",
+   "eos250d"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS 250D",
+   "Canon EOS 250D",
+   "Canon 250d",
+   "Canon canoneos250d",
+   "Canon canoneoskissx10"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-canoneos2000d",
@@ -3160,7 +6768,28 @@
    "Canon EOS Rebel T7",
    "Canon EOS Kiss X90"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "2000d",
+   "canoneos2000d",
+   "canoneoskissx90",
+   "canoneosrebelt7",
+   "eos2000d"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS 2000D",
+   "Canon EOS 2000D",
+   "Canon 2000d",
+   "Canon canoneos2000d",
+   "Canon canoneoskissx90"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-canoneosm5",
@@ -3173,7 +6802,27 @@
   "queries": [
    "Canon EOS M5"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosm5",
+   "eosm5",
+   "m5"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS M5",
+   "Canon EOS M5",
+   "Canon canoneosm5",
+   "Canon eosm5",
+   "Canon m5"
+  ],
+  "bad_next": [
+   "0",
+   "0m"
+  ]
  },
  {
   "id": "cam-canoneosm6",
@@ -3186,7 +6835,26 @@
   "queries": [
    "Canon EOS M6"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosm6",
+   "eosm6",
+   "m6"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS M6",
+   "Canon EOS M6",
+   "Canon canoneosm6",
+   "Canon eosm6",
+   "Canon m6"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-canoneosm6markii",
@@ -3199,7 +6867,24 @@
   "queries": [
    "Canon EOS M6 Mark II"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosm6markii",
+   "eosm6markii",
+   "m6markii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS M6 Mark II",
+   "Canon EOS M6 Mark II",
+   "Canon canoneosm6markii",
+   "Canon eosm6markii",
+   "Canon m6markii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosm50",
@@ -3214,7 +6899,29 @@
    "Canon EOS M50",
    "Canon EOS Kiss M"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneoskissm",
+   "canoneosm50",
+   "eosm50",
+   "m50"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS M50",
+   "Canon EOS M50",
+   "Canon canoneoskissm",
+   "Canon canoneosm50",
+   "Canon eosm50"
+  ],
+  "bad_next": [
+   "2",
+   "m2",
+   "ma"
+  ]
  },
  {
   "id": "cam-canoneosm50markii",
@@ -3230,7 +6937,25 @@
    "Canon EOS M50m2",
    "Canon EOS Kiss M2"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneoskissm2",
+   "canoneosm50m2",
+   "eosm50markii",
+   "m50markii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "EOS M50 Mark II",
+   "Canon EOS M50 Mark II",
+   "Canon canoneoskissm2",
+   "Canon canoneosm50m2",
+   "Canon eosm50markii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosm200",
@@ -3243,7 +6968,24 @@
   "queries": [
    "Canon EOS M200"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosm200",
+   "eosm200",
+   "m200"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS M200",
+   "Canon EOS M200",
+   "Canon canoneosm200",
+   "Canon eosm200",
+   "Canon m200"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canoneosm100",
@@ -3256,7 +6998,24 @@
   "queries": [
    "Canon EOS M100"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canoneosm100",
+   "eosm100",
+   "m100"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "EOS M100",
+   "Canon EOS M100",
+   "Canon canoneosm100",
+   "Canon eosm100",
+   "Canon m100"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canonpowershotg7xmarkii",
@@ -3269,7 +7028,26 @@
   "queries": [
    "Canon PowerShot G7 X Mark II"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canonpowershotg7xmarkii",
+   "g7markii",
+   "powershotg7xmarkii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "PowerShot G7 X Mark II",
+   "Canon PowerShot G7 X Mark II",
+   "Canon canonpowershotg7xmarkii",
+   "Canon g7markii",
+   "Canon powershotg7xmarkii"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-canonpowershotg7xmarkiii",
@@ -3282,7 +7060,24 @@
   "queries": [
    "Canon PowerShot G7 X Mark III"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canonpowershotg7xmarkiii",
+   "g7markiii",
+   "powershotg7xmarkiii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "PowerShot G7 X Mark III",
+   "Canon PowerShot G7 X Mark III",
+   "Canon canonpowershotg7xmarkiii",
+   "Canon g7markiii",
+   "Canon powershotg7xmarkiii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canonpowershotg5xmarkii",
@@ -3295,7 +7090,24 @@
   "queries": [
    "Canon PowerShot G5 X Mark II"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canonpowershotg5xmarkii",
+   "g5markii",
+   "powershotg5xmarkii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "PowerShot G5 X Mark II",
+   "Canon PowerShot G5 X Mark II",
+   "Canon canonpowershotg5xmarkii",
+   "Canon g5markii",
+   "Canon powershotg5xmarkii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-canonpowershotg1xmarkiii",
@@ -3308,7 +7120,24 @@
   "queries": [
    "Canon PowerShot G1 X Mark III"
   ],
-  "group": "canon"
+  "group": "canon",
+  "alts": [
+   "canonpowershotg1xmarkiii",
+   "g1markiii",
+   "powershotg1xmarkiii"
+  ],
+  "brand_words": [
+   "canon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "PowerShot G1 X Mark III",
+   "Canon PowerShot G1 X Mark III",
+   "Canon canonpowershotg1xmarkiii",
+   "Canon g1markiii",
+   "Canon powershotg1xmarkiii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikonz9",
@@ -3322,7 +7151,22 @@
    "Nikon Z 9",
    "NIKON Z 9"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz9",
+   "z9"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 9",
+   "Nikon Z 9",
+   "Nikon nikonz9",
+   "Nikon z9"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikonz8",
@@ -3336,7 +7180,22 @@
    "Nikon Z 8",
    "NIKON Z 8"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz8",
+   "z8"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 8",
+   "Nikon Z 8",
+   "Nikon nikonz8",
+   "Nikon z8"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikonz7",
@@ -3350,7 +7209,25 @@
    "Nikon Z 7",
    "NIKON Z 7"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz7",
+   "z7"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 7",
+   "Nikon Z 7",
+   "Nikon nikonz7",
+   "Nikon z7"
+  ],
+  "bad_next": [
+   "2",
+   "ii"
+  ]
  },
  {
   "id": "cam-nikonz7ii",
@@ -3364,7 +7241,22 @@
    "Nikon Z 7II",
    "NIKON Z 7_2"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz72",
+   "z7ii"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 7II",
+   "Nikon Z 7II",
+   "Nikon nikonz72",
+   "Nikon z7ii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikonz6",
@@ -3378,7 +7270,26 @@
    "Nikon Z 6",
    "NIKON Z 6"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz6",
+   "z6"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 6",
+   "Nikon Z 6",
+   "Nikon nikonz6",
+   "Nikon z6"
+  ],
+  "bad_next": [
+   "2",
+   "3",
+   "ii"
+  ]
  },
  {
   "id": "cam-nikonz6ii",
@@ -3392,7 +7303,24 @@
    "Nikon Z 6II",
    "NIKON Z 6_2"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz62",
+   "z6ii"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 6II",
+   "Nikon Z 6II",
+   "Nikon nikonz62",
+   "Nikon z6ii"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-nikonz6iii",
@@ -3406,7 +7334,22 @@
    "Nikon Z 6III",
    "NIKON Z 6_3"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz63",
+   "z6iii"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 6III",
+   "Nikon Z 6III",
+   "Nikon nikonz63",
+   "Nikon z6iii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikonz5",
@@ -3420,7 +7363,28 @@
    "Nikon Z 5",
    "NIKON Z 5"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz5",
+   "z5"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 5",
+   "Nikon Z 5",
+   "Nikon nikonz5",
+   "Nikon z5"
+  ],
+  "bad_next": [
+   "0",
+   "02",
+   "0i",
+   "2",
+   "ii"
+  ]
  },
  {
   "id": "cam-nikonz5ii",
@@ -3435,7 +7399,22 @@
    "NIKON Z5_2",
    "NIKON Z 5_2"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz52",
+   "z5ii"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z5II",
+   "Nikon Z5II",
+   "Nikon nikonz52",
+   "Nikon z5ii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikonzf",
@@ -3449,7 +7428,24 @@
    "Nikon Z f",
    "NIKON Z f"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonzf",
+   "zf"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z f",
+   "Nikon Z f",
+   "Nikon nikonzf",
+   "Nikon zf"
+  ],
+  "bad_next": [
+   "c"
+  ]
  },
  {
   "id": "cam-nikonzfc",
@@ -3463,7 +7459,22 @@
    "Nikon Z fc",
    "NIKON Z fc"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonzfc",
+   "zfc"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z fc",
+   "Nikon Z fc",
+   "Nikon nikonzfc",
+   "Nikon zfc"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikonz50",
@@ -3477,7 +7488,25 @@
    "Nikon Z 50",
    "NIKON Z 50"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz50",
+   "z50"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 50",
+   "Nikon Z 50",
+   "Nikon nikonz50",
+   "Nikon z50"
+  ],
+  "bad_next": [
+   "2",
+   "ii"
+  ]
  },
  {
   "id": "cam-nikonz50ii",
@@ -3492,7 +7521,22 @@
    "NIKON Z50_2",
    "NIKON Z 50_2"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz502",
+   "z50ii"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z50II",
+   "Nikon Z50II",
+   "Nikon nikonz502",
+   "Nikon z50ii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikonz30",
@@ -3506,7 +7550,22 @@
    "Nikon Z 30",
    "NIKON Z 30"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "nikonz30",
+   "z30"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Z 30",
+   "Nikon Z 30",
+   "Nikon nikonz30",
+   "Nikon z30"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikond850",
@@ -3520,7 +7579,22 @@
    "Nikon D850",
    "NIKON D850"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "d850",
+   "nikond850"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D850",
+   "Nikon D850",
+   "Nikon d850",
+   "Nikon nikond850"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikond780",
@@ -3534,7 +7608,22 @@
    "Nikon D780",
    "NIKON D780"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "d780",
+   "nikond780"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D780",
+   "Nikon D780",
+   "Nikon d780",
+   "Nikon nikond780"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikond500",
@@ -3548,7 +7637,22 @@
    "Nikon D500",
    "NIKON D500"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "d500",
+   "nikond500"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D500",
+   "Nikon D500",
+   "Nikon d500",
+   "Nikon nikond500"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikond7500",
@@ -3562,7 +7666,22 @@
    "Nikon D7500",
    "NIKON D7500"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "d7500",
+   "nikond7500"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D7500",
+   "Nikon D7500",
+   "Nikon d7500",
+   "Nikon nikond7500"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikond5600",
@@ -3576,7 +7695,22 @@
    "Nikon D5600",
    "NIKON D5600"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "d5600",
+   "nikond5600"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D5600",
+   "Nikon D5600",
+   "Nikon d5600",
+   "Nikon nikond5600"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikond3500",
@@ -3590,7 +7724,22 @@
    "Nikon D3500",
    "NIKON D3500"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "d3500",
+   "nikond3500"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D3500",
+   "Nikon D3500",
+   "Nikon d3500",
+   "Nikon nikond3500"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikond6",
@@ -3604,7 +7753,22 @@
    "Nikon D6",
    "NIKON D6"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "d6",
+   "nikond6"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D6",
+   "Nikon D6",
+   "Nikon d6",
+   "Nikon nikond6"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikond5",
@@ -3618,7 +7782,25 @@
    "Nikon D5",
    "NIKON D5"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "d5",
+   "nikond5"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D5",
+   "Nikon D5",
+   "Nikon d5",
+   "Nikon nikond5"
+  ],
+  "bad_next": [
+   "00",
+   "60"
+  ]
  },
  {
   "id": "cam-nikoncoolpixp1000",
@@ -3632,7 +7814,22 @@
    "Nikon Coolpix P1000",
    "Nikon COOLPIX P1000"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "coolpixp1000",
+   "p1000"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Coolpix P1000",
+   "Nikon Coolpix P1000",
+   "Nikon coolpixp1000",
+   "Nikon p1000"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-nikoncoolpixp950",
@@ -3646,7 +7843,22 @@
    "Nikon Coolpix P950",
    "Nikon COOLPIX P950"
   ],
-  "group": "nikon"
+  "group": "nikon",
+  "alts": [
+   "coolpixp950",
+   "p950"
+  ],
+  "brand_words": [
+   "nikon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Coolpix P950",
+   "Nikon Coolpix P950",
+   "Nikon coolpixp950",
+   "Nikon p950"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha1",
@@ -3660,7 +7872,27 @@
    "Sony Alpha 1",
    "Sony ILCE-1"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "a1",
+   "alpha1",
+   "ilce1"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 1",
+   "Sony Alpha 1",
+   "Sony a1",
+   "Sony alpha1",
+   "Sony ilce1"
+  ],
+  "bad_next": [
+   "ii",
+   "m2"
+  ]
  },
  {
   "id": "cam-sonyalpha1ii",
@@ -3674,7 +7906,25 @@
    "Sony Alpha 1 II",
    "Sony ILCE-1M2"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "1ii",
+   "a1ii",
+   "alpha1ii",
+   "ilce1m2"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 1 II",
+   "Sony Alpha 1 II",
+   "Sony 1ii",
+   "Sony a1ii",
+   "Sony alpha1ii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha9",
@@ -3688,7 +7938,28 @@
    "Sony Alpha 9",
    "Sony ILCE-9"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "a9",
+   "alpha9",
+   "ilce9"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 9",
+   "Sony Alpha 9",
+   "Sony a9",
+   "Sony alpha9",
+   "Sony ilce9"
+  ],
+  "bad_next": [
+   "ii",
+   "m2",
+   "m3"
+  ]
  },
  {
   "id": "cam-sonyalpha9ii",
@@ -3702,7 +7973,27 @@
    "Sony Alpha 9 II",
    "Sony ILCE-9M2"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "9ii",
+   "a9ii",
+   "alpha9ii",
+   "ilce9m2"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 9 II",
+   "Sony Alpha 9 II",
+   "Sony 9ii",
+   "Sony a9ii",
+   "Sony alpha9ii"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-sonyalpha9iii",
@@ -3716,7 +8007,25 @@
    "Sony Alpha 9 III",
    "Sony ILCE-9M3"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "9iii",
+   "a9iii",
+   "alpha9iii",
+   "ilce9m3"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 9 III",
+   "Sony Alpha 9 III",
+   "Sony 9iii",
+   "Sony a9iii",
+   "Sony alpha9iii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7iii",
@@ -3730,7 +8039,25 @@
    "Sony Alpha 7 III",
    "Sony ILCE-7M3"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7iii",
+   "a7iii",
+   "alpha7iii",
+   "ilce7m3"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 7 III",
+   "Sony Alpha 7 III",
+   "Sony 7iii",
+   "Sony a7iii",
+   "Sony alpha7iii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7iv",
@@ -3744,7 +8071,25 @@
    "Sony Alpha 7 IV",
    "Sony ILCE-7M4"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7iv",
+   "a7iv",
+   "alpha7iv",
+   "ilce7m4"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 7 IV",
+   "Sony Alpha 7 IV",
+   "Sony 7iv",
+   "Sony a7iv",
+   "Sony alpha7iv"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7v",
@@ -3758,7 +8103,25 @@
    "Sony Alpha 7 V",
    "Sony ILCE-7M5"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7v",
+   "a7v",
+   "alpha7v",
+   "ilce7m5"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 7 V",
+   "Sony Alpha 7 V",
+   "Sony 7v",
+   "Sony a7v",
+   "Sony alpha7v"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7riii",
@@ -3774,7 +8137,26 @@
    "Sony ILCE-7RM3",
    "Sony ILCE-7RM3A"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7riii",
+   "a7riii",
+   "alpha7riii",
+   "ilce7rm3",
+   "ilce7rm3a"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 7R III",
+   "Sony Alpha 7R III",
+   "Sony 7riii",
+   "Sony a7riii",
+   "Sony alpha7riii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7riv",
@@ -3790,7 +8172,26 @@
    "Sony ILCE-7RM4",
    "Sony ILCE-7RM4A"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7riv",
+   "a7riv",
+   "alpha7riv",
+   "ilce7rm4",
+   "ilce7rm4a"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 7R IV",
+   "Sony Alpha 7R IV",
+   "Sony 7riv",
+   "Sony a7riv",
+   "Sony alpha7riv"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7rv",
@@ -3804,7 +8205,25 @@
    "Sony Alpha 7R V",
    "Sony ILCE-7RM5"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7rv",
+   "a7rv",
+   "alpha7rv",
+   "ilce7rm5"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 7R V",
+   "Sony Alpha 7R V",
+   "Sony 7rv",
+   "Sony a7rv",
+   "Sony alpha7rv"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7siii",
@@ -3818,7 +8237,25 @@
    "Sony Alpha 7S III",
    "Sony ILCE-7SM3"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7siii",
+   "a7siii",
+   "alpha7siii",
+   "ilce7sm3"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 7S III",
+   "Sony Alpha 7S III",
+   "Sony 7siii",
+   "Sony a7siii",
+   "Sony alpha7siii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7c",
@@ -3832,7 +8269,29 @@
    "Sony Alpha 7C",
    "Sony ILCE-7C"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7c",
+   "a7c",
+   "alpha7c",
+   "ilce7c"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 7C",
+   "Sony Alpha 7C",
+   "Sony 7c",
+   "Sony a7c",
+   "Sony alpha7c"
+  ],
+  "bad_next": [
+   "ii",
+   "m2",
+   "r"
+  ]
  },
  {
   "id": "cam-sonyalpha7cii",
@@ -3846,7 +8305,25 @@
    "Sony Alpha 7C II",
    "Sony ILCE-7CM2"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7cii",
+   "a7cii",
+   "alpha7cii",
+   "ilce7cm2"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "Alpha 7C II",
+   "Sony Alpha 7C II",
+   "Sony 7cii",
+   "Sony a7cii",
+   "Sony alpha7cii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha7cr",
@@ -3860,7 +8337,25 @@
    "Sony Alpha 7CR",
    "Sony ILCE-7CR"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "7cr",
+   "a7cr",
+   "alpha7cr",
+   "ilce7cr"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 7CR",
+   "Sony Alpha 7CR",
+   "Sony 7cr",
+   "Sony a7cr",
+   "Sony alpha7cr"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha6100",
@@ -3874,7 +8369,25 @@
    "Sony Alpha 6100",
    "Sony ILCE-6100"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "6100",
+   "a6100",
+   "alpha6100",
+   "ilce6100"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 6100",
+   "Sony Alpha 6100",
+   "Sony 6100",
+   "Sony a6100",
+   "Sony alpha6100"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha6300",
@@ -3888,7 +8401,25 @@
    "Sony Alpha 6300",
    "Sony ILCE-6300"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "6300",
+   "a6300",
+   "alpha6300",
+   "ilce6300"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 6300",
+   "Sony Alpha 6300",
+   "Sony 6300",
+   "Sony a6300",
+   "Sony alpha6300"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha6400",
@@ -3902,7 +8433,25 @@
    "Sony Alpha 6400",
    "Sony ILCE-6400"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "6400",
+   "a6400",
+   "alpha6400",
+   "ilce6400"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 6400",
+   "Sony Alpha 6400",
+   "Sony 6400",
+   "Sony a6400",
+   "Sony alpha6400"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha6500",
@@ -3916,7 +8465,25 @@
    "Sony Alpha 6500",
    "Sony ILCE-6500"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "6500",
+   "a6500",
+   "alpha6500",
+   "ilce6500"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 6500",
+   "Sony Alpha 6500",
+   "Sony 6500",
+   "Sony a6500",
+   "Sony alpha6500"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha6600",
@@ -3930,7 +8497,25 @@
    "Sony Alpha 6600",
    "Sony ILCE-6600"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "6600",
+   "a6600",
+   "alpha6600",
+   "ilce6600"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 6600",
+   "Sony Alpha 6600",
+   "Sony 6600",
+   "Sony a6600",
+   "Sony alpha6600"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyalpha6700",
@@ -3944,7 +8529,25 @@
    "Sony Alpha 6700",
    "Sony ILCE-6700"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "6700",
+   "a6700",
+   "alpha6700",
+   "ilce6700"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Alpha 6700",
+   "Sony Alpha 6700",
+   "Sony 6700",
+   "Sony a6700",
+   "Sony alpha6700"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyzve10",
@@ -3957,7 +8560,23 @@
   "queries": [
    "Sony ZV-E10"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "zve10"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "ZV-E10",
+   "Sony ZV-E10",
+   "Sony zve10"
+  ],
+  "bad_next": [
+   "ii",
+   "m2"
+  ]
  },
  {
   "id": "cam-sonyzve10ii",
@@ -3971,7 +8590,22 @@
    "Sony ZV-E10 II",
    "Sony ZV-E10M2"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "zve10ii",
+   "zve10m2"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "ZV-E10 II",
+   "Sony ZV-E10 II",
+   "Sony zve10ii",
+   "Sony zve10m2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyzve1",
@@ -3984,7 +8618,24 @@
   "queries": [
    "Sony ZV-E1"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "zve1"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "ZV-E1",
+   "Sony ZV-E1",
+   "Sony zve1"
+  ],
+  "bad_next": [
+   "0",
+   "0i",
+   "0m"
+  ]
  },
  {
   "id": "cam-sonyzv1",
@@ -3997,7 +8648,24 @@
   "queries": [
    "Sony ZV-1"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "zv1"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "ZV-1",
+   "Sony ZV-1",
+   "Sony zv1"
+  ],
+  "bad_next": [
+   "f",
+   "ii",
+   "m2"
+  ]
  },
  {
   "id": "cam-sonyzv1ii",
@@ -4011,7 +8679,22 @@
    "Sony ZV-1 II",
    "Sony ZV-1M2"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "zv1ii",
+   "zv1m2"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "ZV-1 II",
+   "Sony ZV-1 II",
+   "Sony zv1ii",
+   "Sony zv1m2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyzv1f",
@@ -4024,7 +8707,20 @@
   "queries": [
    "Sony ZV-1F"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "zv1f"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "ZV-1F",
+   "Sony ZV-1F",
+   "Sony zv1f"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyrx100v",
@@ -4040,7 +8736,27 @@
    "Sony DSC-RX100M5",
    "Sony DSC-RX100M5A"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "dscrx100m5",
+   "dscrx100m5a",
+   "rx100v"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "RX100 V",
+   "Sony RX100 V",
+   "Sony dscrx100m5",
+   "Sony dscrx100m5a",
+   "Sony rx100v"
+  ],
+  "bad_next": [
+   "i",
+   "ii"
+  ]
  },
  {
   "id": "cam-sonyrx100vi",
@@ -4054,7 +8770,24 @@
    "Sony RX100 VI",
    "Sony DSC-RX100M6"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "dscrx100m6",
+   "rx100vi"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "RX100 VI",
+   "Sony RX100 VI",
+   "Sony dscrx100m6",
+   "Sony rx100vi"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-sonyrx100vii",
@@ -4068,7 +8801,22 @@
    "Sony RX100 VII",
    "Sony DSC-RX100M7"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "dscrx100m7",
+   "rx100vii"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "RX100 VII",
+   "Sony RX100 VII",
+   "Sony dscrx100m7",
+   "Sony rx100vii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyrx10iv",
@@ -4082,7 +8830,22 @@
    "Sony RX10 IV",
    "Sony DSC-RX10M4"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "dscrx10m4",
+   "rx10iv"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "RX10 IV",
+   "Sony RX10 IV",
+   "Sony dscrx10m4",
+   "Sony rx10iv"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sonyrx1riii",
@@ -4096,7 +8859,22 @@
    "Sony RX1R III",
    "Sony DSC-RX1RM3"
   ],
-  "group": "sony"
+  "group": "sony",
+  "alts": [
+   "dscrx1rm3",
+   "rx1riii"
+  ],
+  "brand_words": [
+   "sony"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "RX1R III",
+   "Sony RX1R III",
+   "Sony dscrx1rm3",
+   "Sony rx1riii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxt2",
@@ -4109,7 +8887,27 @@
   "queries": [
    "Fujifilm X-T2"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t2",
+   "xt2"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T2",
+   "Fujifilm X-T2",
+   "Fujifilm t2",
+   "Fujifilm xt2"
+  ],
+  "bad_next": [
+   "0",
+   "00"
+  ]
  },
  {
   "id": "cam-fujifilmxt3",
@@ -4122,7 +8920,27 @@
   "queries": [
    "Fujifilm X-T3"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t3",
+   "xt3"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T3",
+   "Fujifilm X-T3",
+   "Fujifilm t3",
+   "Fujifilm xt3"
+  ],
+  "bad_next": [
+   "0",
+   "0i"
+  ]
  },
  {
   "id": "cam-fujifilmxt4",
@@ -4135,7 +8953,24 @@
   "queries": [
    "Fujifilm X-T4"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t4",
+   "xt4"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T4",
+   "Fujifilm X-T4",
+   "Fujifilm t4",
+   "Fujifilm xt4"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxt5",
@@ -4148,7 +8983,26 @@
   "queries": [
    "Fujifilm X-T5"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t5",
+   "xt5"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T5",
+   "Fujifilm X-T5",
+   "Fujifilm t5",
+   "Fujifilm xt5"
+  ],
+  "bad_next": [
+   "0"
+  ]
  },
  {
   "id": "cam-fujifilmxt20",
@@ -4161,7 +9015,26 @@
   "queries": [
    "Fujifilm X-T20"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t20",
+   "xt20"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T20",
+   "Fujifilm X-T20",
+   "Fujifilm t20",
+   "Fujifilm xt20"
+  ],
+  "bad_next": [
+   "0"
+  ]
  },
  {
   "id": "cam-fujifilmxt30",
@@ -4174,7 +9047,26 @@
   "queries": [
    "Fujifilm X-T30"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t30",
+   "xt30"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T30",
+   "Fujifilm X-T30",
+   "Fujifilm t30",
+   "Fujifilm xt30"
+  ],
+  "bad_next": [
+   "ii"
+  ]
  },
  {
   "id": "cam-fujifilmxt30ii",
@@ -4187,7 +9079,24 @@
   "queries": [
    "Fujifilm X-T30 II"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t30ii",
+   "xt30ii"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "X-T30 II",
+   "Fujifilm X-T30 II",
+   "Fujifilm t30ii",
+   "Fujifilm xt30ii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxt50",
@@ -4200,7 +9109,24 @@
   "queries": [
    "Fujifilm X-T50"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t50",
+   "xt50"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T50",
+   "Fujifilm X-T50",
+   "Fujifilm t50",
+   "Fujifilm xt50"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxt100",
@@ -4213,7 +9139,24 @@
   "queries": [
    "Fujifilm X-T100"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t100",
+   "xt100"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T100",
+   "Fujifilm X-T100",
+   "Fujifilm t100",
+   "Fujifilm xt100"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxt200",
@@ -4226,7 +9169,24 @@
   "queries": [
    "Fujifilm X-T200"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "t200",
+   "xt200"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-T200",
+   "Fujifilm X-T200",
+   "Fujifilm t200",
+   "Fujifilm xt200"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxh1",
@@ -4239,7 +9199,24 @@
   "queries": [
    "Fujifilm X-H1"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "h1",
+   "xh1"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-H1",
+   "Fujifilm X-H1",
+   "Fujifilm h1",
+   "Fujifilm xh1"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxh2",
@@ -4252,7 +9229,26 @@
   "queries": [
    "Fujifilm X-H2"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "h2",
+   "xh2"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-H2",
+   "Fujifilm X-H2",
+   "Fujifilm h2",
+   "Fujifilm xh2"
+  ],
+  "bad_next": [
+   "s"
+  ]
  },
  {
   "id": "cam-fujifilmxh2s",
@@ -4265,7 +9261,24 @@
   "queries": [
    "Fujifilm X-H2S"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "h2s",
+   "xh2s"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-H2S",
+   "Fujifilm X-H2S",
+   "Fujifilm h2s",
+   "Fujifilm xh2s"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxpro2",
@@ -4278,7 +9291,24 @@
   "queries": [
    "Fujifilm X-Pro2"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "pro2",
+   "xpro2"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-Pro2",
+   "Fujifilm X-Pro2",
+   "Fujifilm pro2",
+   "Fujifilm xpro2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxpro3",
@@ -4291,7 +9321,24 @@
   "queries": [
    "Fujifilm X-Pro3"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "pro3",
+   "xpro3"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-Pro3",
+   "Fujifilm X-Pro3",
+   "Fujifilm pro3",
+   "Fujifilm xpro3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxe3",
@@ -4304,7 +9351,24 @@
   "queries": [
    "Fujifilm X-E3"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "e3",
+   "xe3"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-E3",
+   "Fujifilm X-E3",
+   "Fujifilm e3",
+   "Fujifilm xe3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxe4",
@@ -4317,7 +9381,24 @@
   "queries": [
    "Fujifilm X-E4"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "e4",
+   "xe4"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-E4",
+   "Fujifilm X-E4",
+   "Fujifilm e4",
+   "Fujifilm xe4"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxe5",
@@ -4330,7 +9411,24 @@
   "queries": [
    "Fujifilm X-E5"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "e5",
+   "xe5"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-E5",
+   "Fujifilm X-E5",
+   "Fujifilm e5",
+   "Fujifilm xe5"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxs10",
@@ -4343,7 +9441,24 @@
   "queries": [
    "Fujifilm X-S10"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "s10",
+   "xs10"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-S10",
+   "Fujifilm X-S10",
+   "Fujifilm s10",
+   "Fujifilm xs10"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxs20",
@@ -4356,7 +9471,24 @@
   "queries": [
    "Fujifilm X-S20"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "s20",
+   "xs20"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-S20",
+   "Fujifilm X-S20",
+   "Fujifilm s20",
+   "Fujifilm xs20"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxm5",
@@ -4369,7 +9501,24 @@
   "queries": [
    "Fujifilm X-M5"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "m5",
+   "xm5"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "X-M5",
+   "Fujifilm X-M5",
+   "Fujifilm m5",
+   "Fujifilm xm5"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxa5",
@@ -4382,7 +9531,24 @@
   "queries": [
    "Fujifilm X-A5"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "a5",
+   "xa5"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-A5",
+   "Fujifilm X-A5",
+   "Fujifilm a5",
+   "Fujifilm xa5"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmxa7",
@@ -4395,7 +9561,24 @@
   "queries": [
    "Fujifilm X-A7"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "a7",
+   "xa7"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X-A7",
+   "Fujifilm X-A7",
+   "Fujifilm a7",
+   "Fujifilm xa7"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmx100f",
@@ -4408,7 +9591,22 @@
   "queries": [
    "Fujifilm X100F"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "x100f"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X100F",
+   "Fujifilm X100F",
+   "Fujifilm x100f"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmx100v",
@@ -4421,7 +9619,24 @@
   "queries": [
    "Fujifilm X100V"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "x100v"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X100V",
+   "Fujifilm X100V",
+   "Fujifilm x100v"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-fujifilmx100vi",
@@ -4434,7 +9649,22 @@
   "queries": [
    "Fujifilm X100VI"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "x100vi"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X100VI",
+   "Fujifilm X100VI",
+   "Fujifilm x100vi"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmgfx50s",
@@ -4447,7 +9677,22 @@
   "queries": [
    "Fujifilm GFX 50S"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "gfx50s"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "GFX 50S",
+   "Fujifilm GFX 50S",
+   "Fujifilm gfx50s"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmgfx50r",
@@ -4460,7 +9705,22 @@
   "queries": [
    "Fujifilm GFX 50R"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "gfx50r"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "GFX 50R",
+   "Fujifilm GFX 50R",
+   "Fujifilm gfx50r"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmgfx100",
@@ -4473,7 +9733,27 @@
   "queries": [
    "Fujifilm GFX100"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "gfx100"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "GFX100",
+   "Fujifilm GFX100",
+   "Fujifilm gfx100"
+  ],
+  "bad_next": [
+   "ii",
+   "rf",
+   "s",
+   "si"
+  ]
  },
  {
   "id": "cam-fujifilmgfx100s",
@@ -4486,7 +9766,24 @@
   "queries": [
    "Fujifilm GFX100S"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "gfx100s"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "GFX100S",
+   "Fujifilm GFX100S",
+   "Fujifilm gfx100s"
+  ],
+  "bad_next": [
+   "ii"
+  ]
  },
  {
   "id": "cam-fujifilmgfx100ii",
@@ -4499,7 +9796,22 @@
   "queries": [
    "Fujifilm GFX100 II"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "gfx100ii"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "GFX100 II",
+   "Fujifilm GFX100 II",
+   "Fujifilm gfx100ii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmgfx100sii",
@@ -4512,7 +9824,22 @@
   "queries": [
    "Fujifilm GFX100S II"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "gfx100sii"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "GFX100S II",
+   "Fujifilm GFX100S II",
+   "Fujifilm gfx100sii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-fujifilmgfx100rf",
@@ -4525,7 +9852,22 @@
   "queries": [
    "Fujifilm GFX100RF"
   ],
-  "group": "fujifilm"
+  "group": "fujifilm",
+  "alts": [
+   "gfx100rf"
+  ],
+  "brand_words": [
+   "fujifilm",
+   "fuji",
+   "fujinon"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "GFX100RF",
+   "Fujifilm GFX100RF",
+   "Fujifilm gfx100rf"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-omsystemom1",
@@ -4539,7 +9881,25 @@
    "OM System OM-1",
    "OM-1"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "om1"
+  ],
+  "brand_words": [
+   "omsystem",
+   "omd",
+   "olympus",
+   "om"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "OM-1",
+   "OM System OM-1",
+   "OM System om1"
+  ],
+  "bad_next": [
+   "ma"
+  ]
  },
  {
   "id": "cam-omsystemom1markii",
@@ -4553,7 +9913,23 @@
    "OM System OM-1 Mark II",
    "OM-1MarkII"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "om1markii"
+  ],
+  "brand_words": [
+   "omsystem",
+   "omd",
+   "olympus",
+   "om"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "OM-1 Mark II",
+   "OM System OM-1 Mark II",
+   "OM System om1markii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-omsystemom3",
@@ -4567,7 +9943,23 @@
    "OM System OM-3",
    "OM-3"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "om3"
+  ],
+  "brand_words": [
+   "omsystem",
+   "omd",
+   "olympus",
+   "om"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "OM-3",
+   "OM System OM-3",
+   "OM System om3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-omsystemom5",
@@ -4581,7 +9973,23 @@
    "OM System OM-5",
    "OM-5"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "om5"
+  ],
+  "brand_words": [
+   "omsystem",
+   "omd",
+   "olympus",
+   "om"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "OM-5",
+   "OM System OM-5",
+   "OM System om5"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympusomdem1markii",
@@ -4595,7 +10003,25 @@
    "Olympus OM-D E-M1 Mark II",
    "Olympus E-M1MarkII"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "em1markii",
+   "omdem1markii"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "OM-D E-M1 Mark II",
+   "Olympus OM-D E-M1 Mark II",
+   "Olympus em1markii",
+   "Olympus omdem1markii"
+  ],
+  "bad_next": [
+   "i"
+  ]
  },
  {
   "id": "cam-olympusomdem1markiii",
@@ -4609,7 +10035,23 @@
    "Olympus OM-D E-M1 Mark III",
    "Olympus E-M1MarkIII"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "em1markiii",
+   "omdem1markiii"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "OM-D E-M1 Mark III",
+   "Olympus OM-D E-M1 Mark III",
+   "Olympus em1markiii",
+   "Olympus omdem1markiii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympusomdem1x",
@@ -4623,7 +10065,23 @@
    "Olympus OM-D E-M1X",
    "Olympus E-M1X"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "em1x",
+   "omdem1x"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "OM-D E-M1X",
+   "Olympus OM-D E-M1X",
+   "Olympus em1x",
+   "Olympus omdem1x"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympusomdem5markiii",
@@ -4637,7 +10095,23 @@
    "Olympus OM-D E-M5 Mark III",
    "Olympus E-M5MarkIII"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "em5markiii",
+   "omdem5markiii"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "OM-D E-M5 Mark III",
+   "Olympus OM-D E-M5 Mark III",
+   "Olympus em5markiii",
+   "Olympus omdem5markiii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympusomdem10markiii",
@@ -4651,7 +10125,23 @@
    "Olympus OM-D E-M10 Mark III",
    "Olympus E-M10MarkIII"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "em10markiii",
+   "omdem10markiii"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "OM-D E-M10 Mark III",
+   "Olympus OM-D E-M10 Mark III",
+   "Olympus em10markiii",
+   "Olympus omdem10markiii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympusomdem10markiv",
@@ -4665,7 +10155,23 @@
    "Olympus OM-D E-M10 Mark IV",
    "Olympus E-M10MarkIV"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "em10markiv",
+   "omdem10markiv"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "OM-D E-M10 Mark IV",
+   "Olympus OM-D E-M10 Mark IV",
+   "Olympus em10markiv",
+   "Olympus omdem10markiv"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympuspenf",
@@ -4678,7 +10184,21 @@
   "queries": [
    "Olympus PEN-F"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "penf"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "PEN-F",
+   "Olympus PEN-F",
+   "Olympus penf"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympuspenepl9",
@@ -4692,7 +10212,23 @@
    "Olympus PEN E-PL9",
    "Olympus E-PL9"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "epl9",
+   "penepl9"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "PEN E-PL9",
+   "Olympus PEN E-PL9",
+   "Olympus epl9",
+   "Olympus penepl9"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympuspenepl10",
@@ -4706,7 +10242,23 @@
    "Olympus PEN E-PL10",
    "Olympus E-PL10"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "epl10",
+   "penepl10"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "PEN E-PL10",
+   "Olympus PEN E-PL10",
+   "Olympus epl10",
+   "Olympus penepl10"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympuspenep7",
@@ -4720,7 +10272,23 @@
    "Olympus PEN E-P7",
    "Olympus E-P7"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "ep7",
+   "penep7"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "PEN E-P7",
+   "Olympus PEN E-P7",
+   "Olympus ep7",
+   "Olympus penep7"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympustoughtg6",
@@ -4734,7 +10302,23 @@
    "Olympus Tough TG-6",
    "Olympus TG-6"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "tg6",
+   "toughtg6"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Tough TG-6",
+   "Olympus Tough TG-6",
+   "Olympus tg6",
+   "Olympus toughtg6"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-olympustoughtg7",
@@ -4748,7 +10332,23 @@
    "Olympus Tough TG-7",
    "Olympus TG-7"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "tg7",
+   "toughtg7"
+  ],
+  "brand_words": [
+   "olympus",
+   "omd"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Tough TG-7",
+   "Olympus Tough TG-7",
+   "Olympus tg7",
+   "Olympus toughtg7"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicaq2",
@@ -4762,7 +10362,22 @@
    "Leica Q2",
    "LEICA Q2"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicaq2",
+   "q2"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Q2",
+   "Leica Q2",
+   "Leica leicaq2",
+   "Leica q2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicaq3",
@@ -4776,7 +10391,24 @@
    "Leica Q3",
    "LEICA Q3"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicaq3",
+   "q3"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Q3",
+   "Leica Q3",
+   "Leica leicaq3",
+   "Leica q3"
+  ],
+  "bad_next": [
+   "43"
+  ]
  },
  {
   "id": "cam-leicaq343",
@@ -4790,7 +10422,22 @@
    "Leica Q3 43",
    "LEICA Q3 43"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicaq343",
+   "q343"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Q3 43",
+   "Leica Q3 43",
+   "Leica leicaq343",
+   "Leica q343"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicam10",
@@ -4804,7 +10451,25 @@
    "Leica M10",
    "LEICA M10"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicam10",
+   "m10"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "M10",
+   "Leica M10",
+   "Leica leicam10",
+   "Leica m10"
+  ],
+  "bad_next": [
+   "p",
+   "r"
+  ]
  },
  {
   "id": "cam-leicam10r",
@@ -4818,7 +10483,22 @@
    "Leica M10-R",
    "LEICA M10-R"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicam10r",
+   "m10r"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "M10-R",
+   "Leica M10-R",
+   "Leica leicam10r",
+   "Leica m10r"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicam10p",
@@ -4832,7 +10512,22 @@
    "Leica M10-P",
    "LEICA M10-P"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicam10p",
+   "m10p"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "M10-P",
+   "Leica M10-P",
+   "Leica leicam10p",
+   "Leica m10p"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicam11",
@@ -4846,7 +10541,24 @@
    "Leica M11",
    "LEICA M11"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicam11",
+   "m11"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "M11",
+   "Leica M11",
+   "Leica leicam11",
+   "Leica m11"
+  ],
+  "bad_next": [
+   "p"
+  ]
  },
  {
   "id": "cam-leicam11p",
@@ -4860,7 +10572,22 @@
    "Leica M11-P",
    "LEICA M11-P"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicam11p",
+   "m11p"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "M11-P",
+   "Leica M11-P",
+   "Leica leicam11p",
+   "Leica m11p"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicasl2",
@@ -4874,7 +10601,24 @@
    "Leica SL2",
    "LEICA SL2"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicasl2",
+   "sl2"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "SL2",
+   "Leica SL2",
+   "Leica leicasl2",
+   "Leica sl2"
+  ],
+  "bad_next": [
+   "s"
+  ]
  },
  {
   "id": "cam-leicasl2s",
@@ -4888,7 +10632,22 @@
    "Leica SL2-S",
    "LEICA SL2-S"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicasl2s",
+   "sl2s"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "SL2-S",
+   "Leica SL2-S",
+   "Leica leicasl2s",
+   "Leica sl2s"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicasl3",
@@ -4902,7 +10661,22 @@
    "Leica SL3",
    "LEICA SL3"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "leicasl3",
+   "sl3"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "SL3",
+   "Leica SL3",
+   "Leica leicasl3",
+   "Leica sl3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicacl",
@@ -4916,7 +10690,22 @@
    "Leica CL",
    "LEICA CL"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "cl",
+   "leicacl"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "CL",
+   "Leica CL",
+   "Leica cl",
+   "Leica leicacl"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicadlux7",
@@ -4930,7 +10719,22 @@
    "Leica D-Lux 7",
    "LEICA D-LUX 7"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "dlux7",
+   "leicadlux7"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D-Lux 7",
+   "Leica D-Lux 7",
+   "Leica dlux7",
+   "Leica leicadlux7"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-leicadlux8",
@@ -4944,7 +10748,22 @@
    "Leica D-Lux 8",
    "LEICA D-LUX 8"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "dlux8",
+   "leicadlux8"
+  ],
+  "brand_words": [
+   "leica"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "D-Lux 8",
+   "Leica D-Lux 8",
+   "Leica dlux8",
+   "Leica leicadlux8"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-ricohgriii",
@@ -4958,7 +10777,25 @@
    "Ricoh GR III",
    "RICOH GR III"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "griii",
+   "ricohgriii"
+  ],
+  "brand_words": [
+   "ricoh",
+   "gr"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "GR III",
+   "Ricoh GR III",
+   "Ricoh griii",
+   "Ricoh ricohgriii"
+  ],
+  "bad_next": [
+   "x"
+  ]
  },
  {
   "id": "cam-ricohgriiix",
@@ -4972,7 +10809,23 @@
    "Ricoh GR IIIx",
    "RICOH GR IIIx"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "griiix",
+   "ricohgriiix"
+  ],
+  "brand_words": [
+   "ricoh",
+   "gr"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "GR IIIx",
+   "Ricoh GR IIIx",
+   "Ricoh griiix",
+   "Ricoh ricohgriiix"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-ricohgriv",
@@ -4986,7 +10839,23 @@
    "Ricoh GR IV",
    "RICOH GR IV"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "griv",
+   "ricohgriv"
+  ],
+  "brand_words": [
+   "ricoh",
+   "gr"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "GR IV",
+   "Ricoh GR IV",
+   "Ricoh griv",
+   "Ricoh ricohgriv"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-pentaxk1markii",
@@ -5000,7 +10869,22 @@
    "Pentax K-1 Mark II",
    "PENTAX K-1 Mark II"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "k1markii",
+   "pentaxk1markii"
+  ],
+  "brand_words": [
+   "pentax"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "K-1 Mark II",
+   "Pentax K-1 Mark II",
+   "Pentax k1markii",
+   "Pentax pentaxk1markii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-pentaxk3markiii",
@@ -5014,7 +10898,22 @@
    "Pentax K-3 Mark III",
    "PENTAX K-3 Mark III"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "k3markiii",
+   "pentaxk3markiii"
+  ],
+  "brand_words": [
+   "pentax"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "K-3 Mark III",
+   "Pentax K-3 Mark III",
+   "Pentax k3markiii",
+   "Pentax pentaxk3markiii"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-pentaxkf",
@@ -5028,7 +10927,22 @@
    "Pentax KF",
    "PENTAX KF"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "kf",
+   "pentaxkf"
+  ],
+  "brand_words": [
+   "pentax"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "KF",
+   "Pentax KF",
+   "Pentax kf",
+   "Pentax pentaxkf"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-pentaxk70",
@@ -5042,7 +10956,22 @@
    "Pentax K-70",
    "PENTAX K-70"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "k70",
+   "pentaxk70"
+  ],
+  "brand_words": [
+   "pentax"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "K-70",
+   "Pentax K-70",
+   "Pentax k70",
+   "Pentax pentaxk70"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sigmafp",
@@ -5055,7 +10984,21 @@
   "queries": [
    "Sigma fp"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "fp"
+  ],
+  "brand_words": [
+   "sigma"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "fp",
+   "Sigma fp"
+  ],
+  "bad_next": [
+   "l"
+  ]
  },
  {
   "id": "cam-sigmafpl",
@@ -5068,7 +11011,20 @@
   "queries": [
    "Sigma fp L"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "fpl"
+  ],
+  "brand_words": [
+   "sigma"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "fp L",
+   "Sigma fp L",
+   "Sigma fpl"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-sigmabf",
@@ -5081,7 +11037,20 @@
   "queries": [
    "Sigma BF"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "bf"
+  ],
+  "brand_words": [
+   "sigma"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "BF",
+   "Sigma BF",
+   "Sigma bf"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-hasselbladx1d50c",
@@ -5094,7 +11063,20 @@
   "queries": [
    "Hasselblad X1D-50c"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "x1d50c"
+  ],
+  "brand_words": [
+   "hasselblad"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X1D-50c",
+   "Hasselblad X1D-50c",
+   "Hasselblad x1d50c"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-hasselbladx1dii50c",
@@ -5107,7 +11089,20 @@
   "queries": [
    "Hasselblad X1D II 50C"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "x1dii50c"
+  ],
+  "brand_words": [
+   "hasselblad"
+  ],
+  "roman": true,
+  "retry_queries": [
+   "X1D II 50C",
+   "Hasselblad X1D II 50C",
+   "Hasselblad x1dii50c"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-hasselbladx2d100c",
@@ -5120,7 +11115,20 @@
   "queries": [
    "Hasselblad X2D 100C"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "x2d100c"
+  ],
+  "brand_words": [
+   "hasselblad"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "X2D 100C",
+   "Hasselblad X2D 100C",
+   "Hasselblad x2d100c"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-hasselblad907x50c",
@@ -5134,7 +11142,22 @@
    "Hasselblad 907X 50C",
    "Hasselblad 907X"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "907x",
+   "907x50c"
+  ],
+  "brand_words": [
+   "hasselblad"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "907X 50C",
+   "Hasselblad 907X 50C",
+   "Hasselblad 907x",
+   "Hasselblad 907x50c"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-djimavic2pro",
@@ -5148,7 +11171,24 @@
    "DJI Mavic 2 Pro",
    "DJI L1D-20c"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "l1d20c",
+   "mavic2pro"
+  ],
+  "brand_words": [
+   "dji",
+   "mavic",
+   "phantom"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Mavic 2 Pro",
+   "DJI Mavic 2 Pro",
+   "DJI l1d20c",
+   "DJI mavic2pro"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-djimavic3",
@@ -5162,7 +11202,24 @@
    "DJI Mavic 3",
    "DJI L2D-20c"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "l2d20c",
+   "mavic3"
+  ],
+  "brand_words": [
+   "dji",
+   "mavic",
+   "phantom"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Mavic 3",
+   "DJI Mavic 3",
+   "DJI l2d20c",
+   "DJI mavic3"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-djimavicair2",
@@ -5176,7 +11233,24 @@
    "DJI Mavic Air 2",
    "DJI FC3170"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "fc3170",
+   "mavicair2"
+  ],
+  "brand_words": [
+   "dji",
+   "mavic",
+   "phantom"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Mavic Air 2",
+   "DJI Mavic Air 2",
+   "DJI fc3170",
+   "DJI mavicair2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-djiair2s",
@@ -5190,7 +11264,24 @@
    "DJI Air 2S",
    "DJI FC3411"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "air2s",
+   "fc3411"
+  ],
+  "brand_words": [
+   "dji",
+   "mavic",
+   "phantom"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Air 2S",
+   "DJI Air 2S",
+   "DJI air2s",
+   "DJI fc3411"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-djimini2",
@@ -5204,7 +11295,24 @@
    "DJI Mini 2",
    "DJI FC7303"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "fc7303",
+   "mini2"
+  ],
+  "brand_words": [
+   "dji",
+   "mavic",
+   "phantom"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Mini 2",
+   "DJI Mini 2",
+   "DJI fc7303",
+   "DJI mini2"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-djimini3pro",
@@ -5218,7 +11326,24 @@
    "DJI Mini 3 Pro",
    "DJI FC3582"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "fc3582",
+   "mini3pro"
+  ],
+  "brand_words": [
+   "dji",
+   "mavic",
+   "phantom"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Mini 3 Pro",
+   "DJI Mini 3 Pro",
+   "DJI fc3582",
+   "DJI mini3pro"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-djimini4pro",
@@ -5232,7 +11357,24 @@
    "DJI Mini 4 Pro",
    "DJI FC8482"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "fc8482",
+   "mini4pro"
+  ],
+  "brand_words": [
+   "dji",
+   "mavic",
+   "phantom"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Mini 4 Pro",
+   "DJI Mini 4 Pro",
+   "DJI fc8482",
+   "DJI mini4pro"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-djiphantom4pro",
@@ -5246,7 +11388,24 @@
    "DJI Phantom 4 Pro",
    "DJI FC6310"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "fc6310",
+   "phantom4pro"
+  ],
+  "brand_words": [
+   "dji",
+   "mavic",
+   "phantom"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "Phantom 4 Pro",
+   "DJI Phantom 4 Pro",
+   "DJI fc6310",
+   "DJI phantom4pro"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero5black",
@@ -5259,7 +11418,21 @@
   "queries": [
    "GoPro HERO5 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero5black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO5 Black",
+   "GoPro HERO5 Black",
+   "GoPro hero5black"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero6black",
@@ -5272,7 +11445,21 @@
   "queries": [
    "GoPro HERO6 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero6black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO6 Black",
+   "GoPro HERO6 Black",
+   "GoPro hero6black"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero7black",
@@ -5285,7 +11472,21 @@
   "queries": [
    "GoPro HERO7 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero7black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO7 Black",
+   "GoPro HERO7 Black",
+   "GoPro hero7black"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero8black",
@@ -5298,7 +11499,21 @@
   "queries": [
    "GoPro HERO8 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero8black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO8 Black",
+   "GoPro HERO8 Black",
+   "GoPro hero8black"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero9black",
@@ -5311,7 +11526,21 @@
   "queries": [
    "GoPro HERO9 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero9black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO9 Black",
+   "GoPro HERO9 Black",
+   "GoPro hero9black"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero10black",
@@ -5324,7 +11553,21 @@
   "queries": [
    "GoPro HERO10 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero10black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO10 Black",
+   "GoPro HERO10 Black",
+   "GoPro hero10black"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero11black",
@@ -5337,7 +11580,21 @@
   "queries": [
    "GoPro HERO11 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero11black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO11 Black",
+   "GoPro HERO11 Black",
+   "GoPro hero11black"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero12black",
@@ -5350,7 +11607,21 @@
   "queries": [
    "GoPro HERO12 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero12black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO12 Black",
+   "GoPro HERO12 Black",
+   "GoPro hero12black"
+  ],
+  "bad_next": []
  },
  {
   "id": "cam-goprohero13black",
@@ -5363,6 +11634,20 @@
   "queries": [
    "GoPro HERO13 Black"
   ],
-  "group": "other"
+  "group": "other",
+  "alts": [
+   "hero13black"
+  ],
+  "brand_words": [
+   "gopro",
+   "hero"
+  ],
+  "roman": false,
+  "retry_queries": [
+   "HERO13 Black",
+   "GoPro HERO13 Black",
+   "GoPro hero13black"
+  ],
+  "bad_next": []
  }
 ]

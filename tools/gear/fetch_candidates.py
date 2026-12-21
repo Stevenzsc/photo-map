@@ -55,16 +55,42 @@ def title_ok(title, entry, query):
             return False
     return True
 
-def search(entry):
+def lenient_ok(title, e):
+    t = squash(title.replace("File:", ""))
+    if any(b in t for b in BAD):
+        return False
+    if e["brand"] != "Apple" and not any(w in t for w in e.get("brand_words", [])):
+        return False
+    for a in e.get("alts", []):
+        start = 0
+        while True:
+            i = t.find(a, start)
+            if i < 0:
+                break
+            start = i + 1
+            if a[0].isdigit() and i > 0 and t[i - 1].isdigit():
+                continue
+            nxt = t[i + len(a):i + len(a) + 6]
+            if (nxt[:1].isdigit() and e["kind"] != "lens") or any(nxt.startswith(b) for b in e.get("bad_next", [])):
+                continue
+            if not e.get("roman") and not e.get("need_after") and (nxt.startswith("ii") or nxt.startswith("mk2") or nxt.startswith("markii")):
+                continue
+            if e.get("need_after") and e["need_after"] not in t[i + len(a):]:
+                continue
+            return True
+    return False
+
+def search(entry, retry=False):
     seen, found = set(), []
-    for q in entry["queries"]:
+    for q in (entry.get("retry_queries", []) if retry else entry["queries"]):
         r = api({"action": "query", "generator": "search", "gsrsearch": q + " filetype:bitmap", "gsrnamespace": "6",
                  "gsrlimit": "20", "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata", "iiurlwidth": "1400",
                  "iiextmetadatafilter": "LicenseShortName|Artist|UsageTerms"})
         pages = sorted(r.get("query", {}).get("pages", []), key=lambda p: p.get("index", 99))
         for p in pages:
             title = p["title"]
-            if title in seen or not title_ok(title, entry, q):
+            ok = lenient_ok(title, entry) if retry else title_ok(title, entry, q)
+            if title in seen or not ok:
                 continue
             info = (p.get("imageinfo") or [{}])[0]
             if info.get("mime") not in ("image/jpeg", "image/png"):
@@ -104,6 +130,8 @@ def main():
     catalog = json.load(open(sys.argv[1]))
     outdir = sys.argv[2]
     group = sys.argv[3] if len(sys.argv) > 3 else ""
+    retry = os.environ.get("RETRY_IDS", "")
+    retry_ids = set(retry.split(",")) if retry else set()
     os.makedirs(outdir, exist_ok=True)
     from rembg import new_session
     session = new_session(os.environ.get("REMBG_MODEL", "isnet-general-use"))
@@ -112,11 +140,13 @@ def main():
     if os.path.exists(resfile):
         results = json.load(open(resfile))
     for e in catalog:
-        if (group and e.get("group") != group) or e["id"] in results:
+        if retry_ids and e["id"] not in retry_ids:
+            continue
+        if (group and e.get("group") != group and not retry_ids) or e["id"] in results:
             continue
         cands = []
         try:
-            for i, c in enumerate(search(e)):
+            for i, c in enumerate(search(e, retry=bool(retry_ids))):
                 raw = Image.open(io.BytesIO(get(c["thumb"]))).convert("RGB")
                 raw.thumbnail((1400, 1400))
                 cut = cutout(raw, session)
