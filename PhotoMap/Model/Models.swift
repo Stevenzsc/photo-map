@@ -53,7 +53,7 @@ struct PhotoItem: Identifiable, Hashable {
         cameraBrand = GearNaming.brand(m.make)
         camera = GearNaming.cameraName(make: m.make, model: m.model)
         lens = GearNaming.lensName(model: m.lensModel)
-        lensBrand = lens.map { GearNaming.lensBrand(lensName: $0, lensMake: m.lensMake, cameraBrand: cameraBrand) }
+        lensBrand = lens.flatMap { GearNaming.lensBrand(lensName: $0, lensMake: m.lensMake, cameraBrand: cameraBrand) }
     }
 }
 
